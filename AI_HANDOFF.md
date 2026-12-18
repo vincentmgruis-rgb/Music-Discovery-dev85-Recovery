@@ -1,14 +1,108 @@
-## Current release: 1.6.1-dev.85
-
-* Artist encyclopedia: 174 profiles and 301 typed relationships.
-* Dev.79 adds The Beatles, Led Zeppelin, Pink Floyd, Bruce Springsteen, Fleetwood Mac, Eagles, Guns N’ Roses, Green Day, Oasis and Coldplay. Earlier dev.77 and dev.78 additions remain included.
-* New batch ledger: `data/artist\\\_expansion\\\_batches/2026-12-18-dev77-batch.json`; regression test: `tests/check\\\_dev77.js`.
-* Canonical artist sources: `data/artist\\\_profiles.json` and `data/artist\\\_relationships.json`; generated mirrors: `app/artist\\\_profiles.js` and `app/artist\\\_relationships.js`. Edit the JSON sources and regenerate with `node scripts/build\\\_artist\\\_data.js`.
-* African and Latin American artist expansion remains reserved for the final major phase.
-* Album histories remain 396; Rock Canon exact-match coverage remains 127/180.
-* `npm run build` and `npm test` include the dev.77 cumulative regression check. Browser manual QA and independent live verification of all source URLs remain separate tasks.
+\## Current release: 1.6.1-dev.85
 
 
+
+\### Working baseline
+
+\- Active development repository: `Music-Discovery-dev85-Recovery`, branch `main`.
+
+\- Preserve dev.71 and v1.5.0 as historical references. Do not overwrite them.
+
+
+
+\### Verified dataset totals
+
+\- Artist profiles: \*\*231\*\*
+
+\- Typed artist relationships: \*\*345\*\*
+
+\- Album histories: \*\*396\*\*
+
+\- Researched styles: \*\*230\*\*
+
+
+
+\### dev.85 artist additions
+
+\- Arctic Monkeys
+
+\- blink-182
+
+\- My Chemical Romance
+
+\- Fall Out Boy
+
+\- Nine Inch Nails
+
+\- Deftones
+
+\- Avicii
+
+
+
+Foo Fighters already existed and must not be duplicated.
+
+
+
+\### Key project files
+
+\- `README.md`
+
+\- `CHANGELOG.md`
+
+\- `TEST\_REPORT\_v1.6.1-dev.85.md`
+
+\- `MANUAL\_TEST\_CHECKLIST\_v1.6.1-dev.85.md`
+
+\- `package.json` and `package-lock.json`
+
+\- `Music-Discovery-v1.6.1-dev.85-offline.html`
+
+\- `data/artist\_profiles.json`
+
+\- `data/artist\_relationships.json`
+
+\- `data/album\_history.json`
+
+\- `data/style\_research.json`
+
+\- `data/artist\_expansion\_batches/2026-12-18-dev85-mainstream-batch.json`
+
+\- `tests/check\_dev85.js`
+
+
+
+\### Build and test status
+
+\- `npm run build` is recorded as passing in the existing test report.
+
+\- The complete automated test suite still needs a clean verification.
+
+\- Run `npm ci` from the repository root, then `npm test`.
+
+\- `jsdom` is declared in `package.json` and `package-lock.json`; a previous missing-module error indicates dependencies were not installed in that environment.
+
+\- Browser manual QA and independent verification of external source URLs remain outstanding.
+
+
+
+\### Recovery and reconciliation
+
+\- The recovery repository is the active working source of truth.
+
+\- Comparison with dev.71 found 298 exact Git blob objects preserved, although some files were reorganized.
+
+\- The canonical datasets and current README, CHANGELOG, and test report agree on the totals above.
+
+\- Continue checking dev.71 and v1.5.0 for unique material. Do not assume a file is missing merely because its path changed.
+
+
+
+\### Remaining release work
+
+1\. Complete the comparison against dev.71 and v1.5.0.
+
+2
 
 ## Current release: 1.6.1-dev.76
 
