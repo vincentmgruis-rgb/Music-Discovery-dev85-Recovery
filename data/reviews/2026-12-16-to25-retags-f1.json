@@ -1,0 +1,47 @@
+[
+ {
+  "key": "Below the Salt|Steeleye Span",
+  "styles": "brfolk folkrock trad",
+  "conf": "medium",
+  "why": "Fits Traditional & Old-Time; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "False Lankum|Lankum",
+  "styles": "celtic darkfolk trad",
+  "conf": "high",
+  "why": "Fits Traditional & Old-Time; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Murder Ballads|Nick Cave and the Bad Seeds",
+  "styles": "goth gothc darkfolk",
+  "conf": "high",
+  "why": "Fits Dark & Gothic Folk; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Fleet Foxes|Fleet Foxes",
+  "styles": "indfolk chfolk",
+  "conf": "high",
+  "why": "Fits Chamber & Baroque Folk; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Carrie & Lowell|Sufjan Stevens",
+  "styles": "indfolk chfolk",
+  "conf": "high",
+  "why": "Fits Chamber & Baroque Folk; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]

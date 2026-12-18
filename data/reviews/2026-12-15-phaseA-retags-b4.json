@@ -1,0 +1,38 @@
+[
+ {
+  "key": "It'll End in Tears|This Mortal Coil",
+  "styles": "goth dream ambpop",
+  "conf": "high",
+  "why": "Slow, reverb-drenched songs dissolved into atmosphere; core ambient pop (key artist Cocteau Twins' Elizabeth Fraser sings).",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ },
+ {
+  "key": "Have You in My Wilderness|Julia Holter",
+  "styles": "chpop artpop ambpop",
+  "conf": "medium",
+  "why": "Airy, spacious art-pop songs that sit between pop and ambient.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ },
+ {
+  "key": "Histoire de Melody Nelson|Serge Gainsbourg",
+  "styles": "artpop chpop euro",
+  "conf": "high",
+  "why": "A landmark of French chanson; European song as the style defines it.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ },
+ {
+  "key": "Geogaddi|Boards of Canada",
+  "styles": "idm down electronica loops",
+  "conf": "medium",
+  "why": "Warped, decaying tape textures and nostalgia: a touchstone for hauntology.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ }
+]

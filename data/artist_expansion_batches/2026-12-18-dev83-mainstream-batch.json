@@ -1,0 +1,66 @@
+{
+  "release": "1.6.1-dev.83",
+  "date": "2026-12-18",
+  "strategy": "Mainstream-first expansion; defer obscure/specialist and African/Latin American acts.",
+  "addedArtists": [
+    "The Weeknd",
+    "Kendrick Lamar",
+    "Nicki Minaj",
+    "Post Malone",
+    "Miley Cyrus",
+    "Harry Styles",
+    "Olivia Rodrigo",
+    "Sabrina Carpenter",
+    "Lana Del Rey",
+    "The Killers"
+  ],
+  "addedRelationships": [
+    {
+      "from": "The Weeknd",
+      "to": "Daft Punk",
+      "type": "collaboration"
+    },
+    {
+      "from": "Kendrick Lamar",
+      "to": "SZA",
+      "type": "collaboration"
+    },
+    {
+      "from": "Nicki Minaj",
+      "to": "Drake",
+      "type": "collaboration"
+    },
+    {
+      "from": "Post Malone",
+      "to": "21 Savage",
+      "type": "collaboration"
+    },
+    {
+      "from": "Miley Cyrus",
+      "to": "Dolly Parton",
+      "type": "collaboration"
+    },
+    {
+      "from": "Harry Styles",
+      "to": "One Direction",
+      "type": "member"
+    },
+    {
+      "from": "Olivia Rodrigo",
+      "to": "Dan Nigro",
+      "type": "producer"
+    },
+    {
+      "from": "Lana Del Rey",
+      "to": "The Weeknd",
+      "type": "collaboration"
+    }
+  ],
+  "totals": {
+    "artistProfiles": 214,
+    "artistRelationships": 339,
+    "albumHistories": 396,
+    "researchedStyles": 230
+  },
+  "notes": "Pathway sequences are intentionally empty pending exact album-history matches. Career-period recording lists are suggested listening entry points."
+}

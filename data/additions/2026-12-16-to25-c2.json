@@ -1,0 +1,1203 @@
+[
+ {
+  "row": [
+   "The Carter Family: 1927–1934",
+   "The Carter Family",
+   2001,
+   "chill",
+   "country",
+   "Box set of the Carter Family's foundational early recordings.",
+   "a quiet afternoon",
+   1,
+   3,
+   "oldtime",
+   "Listen to Maybelle Carter's guitar style."
+  ],
+  "tracks": [
+   "Wildwood Flower",
+   "Can the Circle Be Unbroken (Bye and Bye)"
+  ],
+  "conf": "low",
+  "why": "Representative Old-Time & Early Country record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Freight Train Boogie",
+   "The Delmore Brothers",
+   1993,
+   "energetic",
+   "country",
+   "The Delmore Brothers' 1940s boogie-tinged harmony sides.",
+   "an afternoon",
+   0,
+   2,
+   "oldtime",
+   "Notice the early boogie rhythm."
+  ],
+  "tracks": [
+   "Freight Train Boogie",
+   "Blues Stay Away from Me"
+  ],
+  "conf": "low",
+  "why": "Representative Old-Time & Early Country record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Sail Away Ladies",
+   "Tommy Jarrell",
+   1976,
+   "energetic",
+   "country",
+   "Round Peak fiddler's old-time tunes.",
+   "a barn dance",
+   0,
+   2,
+   "oldtime",
+   "Listen to the droning fiddle."
+  ],
+  "tracks": [
+   "Sail Away Ladies",
+   "Breaking Up Christmas"
+  ],
+  "conf": "low",
+  "why": "Representative Old-Time & Early Country record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The New Lost City Ramblers",
+   "The New Lost City Ramblers",
+   1958,
+   "energetic",
+   "country",
+   "Revivalists recreating 1920s string-band music.",
+   "an afternoon",
+   0,
+   2,
+   "oldtime",
+   "Compare with the original 1920s recordings."
+  ],
+  "tracks": [
+   "Battleship of Maine",
+   "Take a Drink on Me"
+  ],
+  "conf": "low",
+  "why": "Representative Old-Time & Early Country record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The High Lonesome Sound",
+   "Roscoe Holcomb",
+   1965,
+   "moody",
+   "country",
+   "Kentucky singer whose voice named the 'high lonesome sound'.",
+   "a quiet evening",
+   1,
+   2,
+   "oldtime",
+   "Notice his high, piercing voice."
+  ],
+  "tracks": [
+   "Graveyard Blues",
+   "Little Birdie"
+  ],
+  "conf": "medium",
+  "why": "Representative Old-Time & Early Country record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "My Epitaph",
+   "Ola Belle Reed",
+   1976,
+   "chill",
+   "country",
+   "Appalachian singer-songwriter's banjo songs.",
+   "a quiet afternoon",
+   0,
+   2,
+   "oldtime",
+   "Listen to her clawhammer banjo."
+  ],
+  "tracks": [
+   "I've Endured",
+   "My Epitaph"
+  ],
+  "conf": "low",
+  "why": "Representative Old-Time & Early Country record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Webb!",
+   "Webb Pierce",
+   1959,
+   "chill",
+   "country",
+   "Webb Pierce's honky-tonk hits.",
+   "a dance hall night",
+   0,
+   2,
+   "honky",
+   "Notice the pedal steel."
+  ],
+  "tracks": [
+   "There Stands the Glass",
+   "Slowly"
+  ],
+  "conf": "low",
+  "why": "Representative Honky-Tonk & Classic Country record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Take This Job and Shove It",
+   "Johnny Paycheck",
+   1977,
+   "energetic",
+   "country",
+   "Johnny Paycheck's working-man honky-tonk.",
+   "a Friday evening",
+   0,
+   2,
+   "honky outlaw",
+   "Listen to the defiant title song."
+  ],
+  "tracks": [
+   "Take This Job and Shove It",
+   "Colorado Kool-Aid"
+  ],
+  "conf": "medium",
+  "why": "Representative Honky-Tonk & Classic Country record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Your Place or Mine",
+   "Gary Stewart",
+   1977,
+   "energetic",
+   "country",
+   "Gary Stewart's wild-voiced honky-tonk rock.",
+   "a bar night",
+   0,
+   2,
+   "honky",
+   "Notice his trembling voice."
+  ],
+  "tracks": [
+   "Your Place or Mine",
+   "Quits"
+  ],
+  "conf": "low",
+  "why": "Representative Honky-Tonk & Classic Country record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "We Only Make Believe",
+   "Conway Twitty & Loretta Lynn",
+   1971,
+   "chill",
+   "country",
+   "Conway and Loretta's first duet album.",
+   "a quiet evening",
+   0,
+   2,
+   "honky",
+   "Listen to the duet harmonies."
+  ],
+  "tracks": [
+   "After the Fire Is Gone",
+   "It's Only Make Believe"
+  ],
+  "conf": "low",
+  "why": "Representative Honky-Tonk & Classic Country record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "That Lonesome Song",
+   "Jamey Johnson",
+   2008,
+   "moody",
+   "country",
+   "Jamey Johnson's dark, traditional honky-tonk.",
+   "a late night",
+   0,
+   2,
+   "honky outlaw",
+   "Notice the slow, heavy mood."
+  ],
+  "tracks": [
+   "In Color",
+   "High Cost of Living"
+  ],
+  "conf": "medium",
+  "why": "Representative Honky-Tonk & Classic Country record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Midnight Jamboree",
+   "Ernest Tubb",
+   1960,
+   "chill",
+   "country",
+   "Ernest Tubb's honky-tonk named after his radio show.",
+   "a dance hall night",
+   0,
+   2,
+   "honky",
+   "Listen to his relaxed voice."
+  ],
+  "tracks": [
+   "Walking the Floor Over You",
+   "Waltz Across Texas"
+  ],
+  "conf": "low",
+  "why": "Representative Honky-Tonk & Classic Country record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Return of the Gunfighter",
+   "Marty Robbins",
+   1963,
+   "chill",
+   "country",
+   "Marty Robbins's third set of cowboy ballads.",
+   "a desert drive",
+   0,
+   2,
+   "western",
+   "Follow the cowboy stories."
+  ],
+  "tracks": [
+   "Prairie Fire",
+   "Doggone Cowboy"
+  ],
+  "conf": "low",
+  "why": "Representative Western & Western Swing record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Continental Stomp",
+   "Hot Club of Cowtown",
+   2003,
+   "energetic",
+   "country",
+   "Austin trio's Western swing and gypsy jazz.",
+   "a dance night",
+   0,
+   2,
+   "western",
+   "Notice the fiddle and jazz guitar."
+  ],
+  "tracks": [
+   "Continental Stomp",
+   "Ida Red"
+  ],
+  "conf": "low",
+  "why": "Representative Western & Western Swing record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Saddle Songs",
+   "Don Edwards",
+   1986,
+   "chill",
+   "country",
+   "Cowboy singer's traditional trail songs.",
+   "a campfire evening",
+   0,
+   2,
+   "western",
+   "Listen to the simple guitar."
+  ],
+  "tracks": [
+   "Night Rider's Lament",
+   "Coyotes"
+  ],
+  "conf": "low",
+  "why": "Representative Western & Western Swing record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Hair in My Eyes Like a Highland Steer",
+   "Corb Lund",
+   2005,
+   "energetic",
+   "country",
+   "Alberta songwriter's ranch-life country.",
+   "a ranch evening",
+   0,
+   2,
+   "western",
+   "Notice the funny ranch stories."
+  ],
+  "tracks": [
+   "Truth Comes Out",
+   "Hair in My Eyes Like a Highland Steer"
+  ],
+  "conf": "low",
+  "why": "Representative Western & Western Swing record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Spadella!",
+   "Spade Cooley",
+   1994,
+   "energetic",
+   "country",
+   "Collected 1940s Western swing from Spade Cooley's band.",
+   "a dance night",
+   0,
+   2,
+   "western",
+   "Listen to the big swing band."
+  ],
+  "tracks": [
+   "Shame on You",
+   "Spadella"
+  ],
+  "conf": "low",
+  "why": "Representative Western & Western Swing record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Then and Now",
+   "Doc & Merle Watson",
+   1973,
+   "chill",
+   "country",
+   "Doc Watson and son Merle's Grammy-winning album.",
+   "a quiet afternoon",
+   0,
+   2,
+   "blue",
+   "Notice the father-son picking."
+  ],
+  "tracks": [
+   "Bottle of Wine",
+   "Milk Cow Blues"
+  ],
+  "conf": "low",
+  "why": "Representative Bluegrass record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Folk Songs and Bluegrass",
+   "The Country Gentlemen",
+   1961,
+   "energetic",
+   "country",
+   "Washington DC band's progressive bluegrass.",
+   "an afternoon",
+   0,
+   2,
+   "blue",
+   "Listen to the harmonies."
+  ],
+  "tracks": [
+   "Handsome Molly",
+   "Paul and Silas"
+  ],
+  "conf": "low",
+  "why": "Representative Bluegrass record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Act 1",
+   "The Seldom Scene",
+   1972,
+   "chill",
+   "country",
+   "Seldom Scene's progressive bluegrass debut.",
+   "a quiet evening",
+   0,
+   2,
+   "blue",
+   "Notice the dobro and harmonies."
+  ],
+  "tracks": [
+   "Raised by the Railroad Line",
+   "Want of a Woman"
+  ],
+  "conf": "low",
+  "why": "Representative Bluegrass record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Patsy Cline",
+   "Patsy Cline",
+   1957,
+   "chill",
+   "country",
+   "Patsy Cline's debut with Walkin' After Midnight.",
+   "a quiet evening",
+   0,
+   2,
+   "nash",
+   "Listen to her powerful voice."
+  ],
+  "tracks": [
+   "Walkin' After Midnight",
+   "A Poor Man's Roses"
+  ],
+  "conf": "medium",
+  "why": "Representative Nashville Sound & Countrypolitan record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Lonely and Blue",
+   "Roy Orbison",
+   1961,
+   "moody",
+   "country",
+   "Roy Orbison's debut Monument album.",
+   "a late night",
+   0,
+   2,
+   "nash",
+   "Notice his operatic voice."
+  ],
+  "tracks": [
+   "Only the Lonely (Know the Way I Feel)",
+   "Blue Angel"
+  ],
+  "conf": "medium",
+  "why": "Representative Nashville Sound & Countrypolitan record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Detroit City and Other Hits",
+   "Bobby Bare",
+   1963,
+   "chill",
+   "country",
+   "Bobby Bare's homesick countrypolitan.",
+   "an evening",
+   0,
+   2,
+   "nash",
+   "Listen to the story of Detroit City."
+  ],
+  "tracks": [
+   "Detroit City",
+   "Shame on Me"
+  ],
+  "conf": "low",
+  "why": "Representative Nashville Sound & Countrypolitan record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Rose Garden",
+   "Lynn Anderson",
+   1970,
+   "chill",
+   "country",
+   "Lynn Anderson's crossover hit album.",
+   "an afternoon",
+   0,
+   2,
+   "nash",
+   "Notice the pop production."
+  ],
+  "tracks": [
+   "Rose Garden",
+   "Nothing Between Us"
+  ],
+  "conf": "low",
+  "why": "Representative Nashville Sound & Countrypolitan record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Oh Lonesome Me",
+   "Don Gibson",
+   1958,
+   "chill",
+   "country",
+   "Don Gibson's early Nashville Sound hits.",
+   "a quiet evening",
+   0,
+   2,
+   "nash",
+   "Listen to the Chet Atkins production."
+  ],
+  "tracks": [
+   "Oh Lonesome Me",
+   "I Can't Stop Loving You"
+  ],
+  "conf": "medium",
+  "why": "Representative Nashville Sound & Countrypolitan record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Open Up Your Heart",
+   "Buck Owens and His Buckaroos",
+   1966,
+   "energetic",
+   "country",
+   "Buck Owens's chart-topping Bakersfield album.",
+   "a road trip",
+   0,
+   2,
+   "baker",
+   "Notice the twangy Telecasters."
+  ],
+  "tracks": [
+   "Open Up Your Heart",
+   "No More Me and You"
+  ],
+  "conf": "low",
+  "why": "Representative Bakersfield Sound record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Pride in What I Am",
+   "Merle Haggard and The Strangers",
+   1969,
+   "chill",
+   "country",
+   "Merle Haggard's reflective working-man album.",
+   "a quiet evening",
+   0,
+   2,
+   "baker",
+   "Listen to the lyrics."
+  ],
+  "tracks": [
+   "I Can't Be Myself",
+   "Pride in What I Am"
+  ],
+  "conf": "low",
+  "why": "Representative Bakersfield Sound record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "A Portrait of Merle Haggard",
+   "Merle Haggard and The Strangers",
+   1969,
+   "chill",
+   "country",
+   "Merle Haggard's album with Hungry Eyes.",
+   "an evening",
+   0,
+   2,
+   "baker",
+   "Notice the story in Hungry Eyes."
+  ],
+  "tracks": [
+   "Hungry Eyes",
+   "Workin' Man Blues"
+  ],
+  "conf": "medium",
+  "why": "Representative Bakersfield Sound record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Big City",
+   "Merle Haggard",
+   1981,
+   "chill",
+   "country",
+   "Merle Haggard's early-'80s classic.",
+   "a quiet evening",
+   0,
+   2,
+   "baker",
+   "Listen to the title song."
+  ],
+  "tracks": [
+   "Big City",
+   "Are the Good Times Really Over (I Wish a Buck Was Still Silver)"
+  ],
+  "conf": "medium",
+  "why": "Representative Bakersfield Sound record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "It's Such a Pretty World Today",
+   "Wynn Stewart",
+   1967,
+   "chill",
+   "country",
+   "Bakersfield pioneer Wynn Stewart's hit album.",
+   "a sunny afternoon",
+   0,
+   2,
+   "baker",
+   "Notice the Bakersfield sound."
+  ],
+  "tracks": [
+   "It's Such a Pretty World Today",
+   "Long Time Gone"
+  ],
+  "conf": "low",
+  "why": "Representative Bakersfield Sound record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Words and Music Country Style",
+   "Tommy Collins",
+   1957,
+   "energetic",
+   "country",
+   "Bakersfield pioneer Tommy Collins's early hits.",
+   "an afternoon",
+   0,
+   2,
+   "baker",
+   "Listen to the bright guitar."
+  ],
+  "tracks": [
+   "You Better Not Do That",
+   "Whatcha Gonna Do Now"
+  ],
+  "conf": "low",
+  "why": "Representative Bakersfield Sound record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "If There Was a Way",
+   "Dwight Yoakam",
+   1990,
+   "chill",
+   "country",
+   "Dwight Yoakam's fourth album.",
+   "a road trip",
+   0,
+   2,
+   "baker",
+   "Notice the honky-tonk swing."
+  ],
+  "tracks": [
+   "Turn It On, Turn It Up, Turn Me Loose",
+   "You're the One"
+  ],
+  "conf": "low",
+  "why": "Representative Bakersfield Sound record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Gone",
+   "Dwight Yoakam",
+   1995,
+   "energetic",
+   "country",
+   "Dwight Yoakam's adventurous, '60s-pop-tinged album.",
+   "a drive",
+   0,
+   2,
+   "baker",
+   "Listen to the pop influences."
+  ],
+  "tracks": [
+   "Gone (That'll Be Me)",
+   "Nothing"
+  ],
+  "conf": "low",
+  "why": "Representative Bakersfield Sound record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Buck Owens",
+   "Buck Owens",
+   1961,
+   "energetic",
+   "country",
+   "Buck Owens's debut album.",
+   "an afternoon",
+   0,
+   2,
+   "baker",
+   "Notice the shuffle beat."
+  ],
+  "tracks": [
+   "Under Your Spell Again",
+   "Above and Beyond"
+  ],
+  "conf": "low",
+  "why": "Representative Bakersfield Sound record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Mysterious Rhinestone Cowboy",
+   "David Allan Coe",
+   1974,
+   "moody",
+   "country",
+   "David Allan Coe's outlaw debut.",
+   "a late night",
+   0,
+   2,
+   "outlaw",
+   "Listen to the rough storytelling."
+  ],
+  "tracks": [
+   "Atlanta Song",
+   "Would You Lay with Me (In a Field of Stone)"
+  ],
+  "conf": "low",
+  "why": "Representative Outlaw Country record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Great Tompall and His Outlaw Band",
+   "Tompall Glaser",
+   1976,
+   "energetic",
+   "country",
+   "Tompall Glaser's outlaw album.",
+   "a bar night",
+   0,
+   2,
+   "outlaw",
+   "Notice the loose band."
+  ],
+  "tracks": [
+   "Put Another Log on the Fire",
+   "T for Texas"
+  ],
+  "conf": "low",
+  "why": "Representative Outlaw Country record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "I'm Jessi Colter",
+   "Jessi Colter",
+   1975,
+   "chill",
+   "country",
+   "Jessi Colter's hit album with I'm Not Lisa.",
+   "a quiet evening",
+   0,
+   2,
+   "outlaw",
+   "Listen to her piano."
+  ],
+  "tracks": [
+   "I'm Not Lisa",
+   "What Happened to Blue Eyes"
+  ],
+  "conf": "medium",
+  "why": "Representative Outlaw Country record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "This Time",
+   "Waylon Jennings",
+   1974,
+   "chill",
+   "country",
+   "Waylon's album co-produced with Willie Nelson.",
+   "an evening",
+   0,
+   2,
+   "outlaw",
+   "Notice the deep groove."
+  ],
+  "tracks": [
+   "This Time",
+   "Pick Up the Tempo"
+  ],
+  "conf": "medium",
+  "why": "Representative Outlaw Country record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "West Texas Waltzes and Dust-Blown Tractor Tunes",
+   "Butch Hancock",
+   1978,
+   "chill",
+   "country",
+   "Flatlander Butch Hancock's solo debut.",
+   "a dusty afternoon",
+   0,
+   2,
+   "texas",
+   "Listen to the poetic lyrics."
+  ],
+  "tracks": [
+   "Dry Land Farm",
+   "West Texas Waltz"
+  ],
+  "conf": "low",
+  "why": "Representative Texas Songwriters record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Ain't Living Long Like This",
+   "Rodney Crowell",
+   1978,
+   "energetic",
+   "country",
+   "Rodney Crowell's debut with the Hot Band.",
+   "a road trip",
+   0,
+   2,
+   "texas",
+   "Notice the songwriting."
+  ],
+  "tracks": [
+   "Ain't Living Long Like This",
+   "Leaving Louisiana in the Broad Daylight"
+  ],
+  "conf": "medium",
+  "why": "Representative Texas Songwriters record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Last of the Red Hot Burritos",
+   "The Flying Burrito Brothers",
+   1972,
+   "energetic",
+   "country",
+   "Live Burritos with bluegrass players.",
+   "a party",
+   0,
+   2,
+   "cosmic",
+   "Listen to the bluegrass fiddle."
+  ],
+  "tracks": [
+   "Devil in Disguise",
+   "Orange Blossom Special"
+  ],
+  "conf": "low",
+  "why": "Representative Cosmic & Country Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Quarter Moon in a Ten Cent Town",
+   "Emmylou Harris",
+   1978,
+   "chill",
+   "country",
+   "Emmylou's album with Easy from Now On.",
+   "an evening",
+   0,
+   2,
+   "cosmic",
+   "Notice her clear voice."
+  ],
+  "tracks": [
+   "Easy from Now On",
+   "Two More Bottles of Wine"
+  ],
+  "conf": "medium",
+  "why": "Representative Cosmic & Country Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Comes a Time",
+   "Neil Young",
+   1978,
+   "chill",
+   "country",
+   "Neil Young's gentle, country-tinged album.",
+   "a quiet afternoon",
+   0,
+   2,
+   "cosmic",
+   "Listen to the acoustic guitars and fiddles."
+  ],
+  "tracks": [
+   "Comes a Time",
+   "Four Strong Winds",
+   "Lotta Love"
+  ],
+  "conf": "high",
+  "why": "Representative Cosmic & Country Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Local Gentry",
+   "Bobbie Gentry",
+   1968,
+   "chill",
+   "country",
+   "Bobbie Gentry's second album.",
+   "a quiet evening",
+   0,
+   2,
+   "csoul",
+   "Notice the Southern storytelling."
+  ],
+  "tracks": [
+   "Recollection",
+   "Sittin' Pretty"
+  ],
+  "conf": "low",
+  "why": "Representative Country Soul & Southern Gothic record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Tony Joe White",
+   "Tony Joe White",
+   1971,
+   "moody",
+   "country",
+   "Tony Joe White's swampy fourth album.",
+   "a hot night",
+   0,
+   2,
+   "csoul",
+   "Listen to the swampy groove."
+  ],
+  "tracks": [
+   "The Daddy",
+   "Traveling Bone"
+  ],
+  "conf": "low",
+  "why": "Representative Country Soul & Southern Gothic record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Old 8x10",
+   "Randy Travis",
+   1988,
+   "chill",
+   "country",
+   "Randy Travis's hit second album.",
+   "a quiet evening",
+   0,
+   2,
+   "neotrad",
+   "Notice his deep voice."
+  ],
+  "tracks": [
+   "Deeper Than the Holler",
+   "Honky Tonk Moon"
+  ],
+  "conf": "medium",
+  "why": "Representative Neo-Traditional record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Here in the Real World",
+   "Alan Jackson",
+   1990,
+   "chill",
+   "country",
+   "Alan Jackson's traditionalist debut.",
+   "an evening",
+   0,
+   2,
+   "neotrad",
+   "Listen to the simple arrangements."
+  ],
+  "tracks": [
+   "Here in the Real World",
+   "Chasin' That Neon Rainbow"
+  ],
+  "conf": "medium",
+  "why": "Representative Neo-Traditional record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Honky Tonk Angel",
+   "Patty Loveless",
+   1988,
+   "chill",
+   "country",
+   "Patty Loveless's breakthrough album.",
+   "an evening",
+   0,
+   2,
+   "neotrad",
+   "Notice her soulful voice."
+  ],
+  "tracks": [
+   "Timber, I'm Falling in Love",
+   "Blue Side of Town"
+  ],
+  "conf": "low",
+  "why": "Representative Neo-Traditional record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Mosaic",
+   "Wovenhand",
+   2006,
+   "moody",
+   "country",
+   "Wovenhand's dark, spiritual folk-country.",
+   "a dark night",
+   0,
+   2,
+   "gothc",
+   "Listen to the banjo drones."
+  ],
+  "tracks": [
+   "Winter Shaker",
+   "Breathing Bull"
+  ],
+  "conf": "low",
+  "why": "Representative Gothic Country & Cowboy Noir record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Cipher",
+   "Slim Cessna's Auto Club",
+   2008,
+   "energetic",
+   "country",
+   "Denver band's revival-tent gothic country.",
+   "a dark night",
+   0,
+   2,
+   "gothc",
+   "Notice the preaching style."
+  ],
+  "tracks": [
+   "That Fiddle Down",
+   "Jesus Is in My Body, My Body Has Been Used"
+  ],
+  "conf": "low",
+  "why": "Representative Gothic Country & Cowboy Noir record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]

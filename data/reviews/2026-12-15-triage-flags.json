@@ -1,0 +1,1254 @@
+[
+ {
+  "key": "The Miseducation of Lauryn Hill|Lauryn Hill",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Lewis Taylor|Lewis Taylor",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Circles|Mac Miller",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Songs in A Minor|Alicia Keys",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Chicago Plays the Stones|Various Artists",
+  "conf": "medium",
+  "why": "Compilation, so the artist-consistency check does not apply.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Hunky Dory|David Bowie",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Homogenic|Björk",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "RENAISSANCE|Beyoncé",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Aja|Steely Dan",
+  "styles": "jazzrock softrock",
+  "conf": "high",
+  "ev": "https://en.wikipedia.org/wiki/Aja_(album)",
+  "why": "Sophisti-Pop is the mid-'80s style that Aja helped inspire rather than an example of it. Wikipedia lists jazz rock first; Soft Rock & Yacht stays.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Ray of Light|Madonna",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "I'm Your Man|Leonard Cohen",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Back to Black|Amy Winehouse",
+  "genre": "rnb",
+  "styles": "retrosoul popsoul",
+  "conf": "high",
+  "ev": "https://en.wikipedia.org/wiki/Back_to_Black",
+  "why": "The Dance-Pop tag did not fit this retro-soul record. Wikipedia lists soul and R&B first, and the Retro & Blue-Eyed Soul style names Amy Winehouse. Pop still shows as a crossover genre.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Thriller|Michael Jackson",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Foxbase Alpha|Saint Etienne",
+  "styles": "dpop ipop",
+  "conf": "medium",
+  "why": "Bedroom pop describes home-recorded music from the 2010s on. Saint Etienne's 1991 debut is indie dance and indie pop, so Indie Pop replaces it.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Arrival|ABBA",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Post|Björk",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Erotica|Madonna",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Another Green World|Brian Eno",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Automatic for the People|R.E.M.",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Through Zero|Elder",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Blonde on Blonde|Bob Dylan",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Second Song|Neil Young & The Chrome Hearts",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Crosby, Stills & Nash|Crosby, Stills & Nash",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Perfecth|Queens of the Stone Age",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Magazine|YHWH Nailgun",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Déjà Vu|Crosby, Stills, Nash & Young",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "For Your Pleasure|Roxy Music",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Highway 61 Revisited|Bob Dylan",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Nuggets: Original Artyfacts from the First Psychedelic Era|Various Artists",
+  "conf": "medium",
+  "why": "Compilation, so the artist-consistency check does not apply.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Innuendo|Queen",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Flood|Boris",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Bringing It All Back Home|Bob Dylan",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "High Visceral (Part One)|Psychedelic Porn Crumpets",
+  "conf": "medium",
+  "why": "Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Artaud|Pescado Rabioso",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Desatormentándonos|Pescado Rabioso",
+  "conf": "medium",
+  "why": "Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Amorica.|The Black Crowes",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "A Third of a Lifetime|Three Man Army",
+  "conf": "medium",
+  "why": "Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Cargo|Cargo",
+  "conf": "medium",
+  "why": "Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Trettioåriga Kriget|Trettioåriga Kriget",
+  "conf": "medium",
+  "why": "Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Blue Öyster Cult|Blue Öyster Cult",
+  "conf": "medium",
+  "why": "Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Toad|Toad",
+  "conf": "medium",
+  "why": "Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Pescado 2|Pescado Rabioso",
+  "conf": "medium",
+  "why": "Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Red|King Crimson",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Ragged Glory|Neil Young & Crazy Horse",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Pappo's Blues|Pappo's Blues",
+  "conf": "medium",
+  "why": "Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "The Southern Harmony and Musical Companion|The Black Crowes",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Space Ritual|Hawkwind",
+  "styles": "heavypsy spacerock",
+  "conf": "medium",
+  "why": "Stoner rock grew out of records like this in the early '90s; Heavy Psych and Space Rock describe the album itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Badmotorfinger|Soundgarden",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Facelift|Alice in Chains",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Sabbath Bloody Sabbath|Black Sabbath",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself. Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Sabotage|Black Sabbath",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Heavy Rocks|Boris",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Gun|Gun",
+  "conf": "medium",
+  "why": "Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Irish Coffee|Irish Coffee",
+  "conf": "medium",
+  "why": "Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Tomorrow Blue|Toad",
+  "conf": "medium",
+  "why": "Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Luzbelito|Patricio Rey y sus Redonditos de Ricota",
+  "conf": "medium",
+  "why": "Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Spinetta y los Socios del Desierto|Spinetta y los Socios del Desierto",
+  "conf": "medium",
+  "why": "Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Stray|Stray",
+  "conf": "medium",
+  "why": "Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Ciudad de Brahman|Natas",
+  "conf": "medium",
+  "why": "Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Currents|Tame Impala",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Lost Weekend|Phoebe Bridgers",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Role Model Hermit|mary in the junkyard",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Punisher|Phoebe Bridgers",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Preacher's Daughter|Ethel Cain",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Ants From Up There|Black Country, New Road",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Nothing's About to Happen to Me|Mitski",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Nixon|Lambchop",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Her Majesty the Decemberists|The Decemberists",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Either/Or|Elliott Smith",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "American Football|American Football",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Whatever People Say I Am, That's What I'm Not|Arctic Monkeys",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Eureka|Jim O'Rourke",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Red Apple Falls|Smog",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "XO|Elliott Smith",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Diary|Sunny Day Real Estate",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Prelude to Ecstasy|The Last Dinner Party",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "GOLDSTAR|The Sophs",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Raw Power|Iggy & The Stooges",
+  "conf": "medium",
+  "why": "Action Rock is defined here as built on MC5 and Stooges riffs and Motörhead speed, and its key artists include MC5 and Motörhead, so the tag is kept for these forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "White Light/White Heat|The Velvet Underground",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself. An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Dogrel|Fontaines D.C.",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "The Raincoats|The Raincoats",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "16 Lovers Lane|The Go-Betweens",
+  "genre": "indie",
+  "conf": "high",
+  "ev": "https://en.wikipedia.org/wiki/16_Lovers_Lane",
+  "why": "Jangle pop and indie rock with no punk or post-punk style tag. Jangle pop is filed under Indie here, as with The Smiths.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Starfish|The Church",
+  "genre": "indie",
+  "conf": "high",
+  "why": "Jangle and neo-psychedelic guitar pop with no punk or post-punk style tag. Jangle pop is filed under Indie here.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Liberty Belle and the Black Diamond Express|The Go-Betweens",
+  "genre": "indie",
+  "conf": "high",
+  "why": "Jangle-pop record with no punk or post-punk style tag. Jangle pop is filed under Indie here, as with The Smiths.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "High Land, Hard Rain|Aztec Camera",
+  "genre": "indie",
+  "conf": "high",
+  "ev": "https://en.wikipedia.org/wiki/High_Land,_Hard_Rain",
+  "why": "Wikipedia lists jangle pop, indie pop and sophisti-pop. Its only style tag is Jangle Pop, filed under Indie here.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Pacific Street|The Pale Fountains",
+  "genre": "indie",
+  "conf": "high",
+  "why": "Jangle and baroque guitar pop with no punk or post-punk style tag. Jangle pop is filed under Indie here.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Lazy Ways|Marine Girls",
+  "genre": "indie",
+  "conf": "high",
+  "why": "Indie pop and jangle with no punk style tag. Both of its styles are filed under Indie here.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Reckoning|R.E.M.",
+  "genre": "indie",
+  "conf": "high",
+  "ev": "https://en.wikipedia.org/wiki/Reckoning_(R.E.M._album)",
+  "why": "Wikipedia lists jangle pop first. Its only style tag is Jangle Pop, which is filed under Indie here. Murmur keeps Punk because it also carries a post-punk tag.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Odyshape|The Raincoats",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Kick Out the Jams|MC5",
+  "conf": "medium",
+  "why": "Action Rock is defined here as built on MC5 and Stooges riffs and Motörhead speed, and its key artists include MC5 and Motörhead, so the tag is kept for these forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Black Sabbath|Black Sabbath",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners. Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Paranoid|Black Sabbath",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners. Several style tags checked and kept.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Necropolitan|Green Lung",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Blues for the Red Sun|Kyuss",
+  "genre": "hardrock",
+  "conf": "high",
+  "ev": "https://en.wikipedia.org/wiki/Blues_for_the_Red_Sun",
+  "why": "Wikipedia lists stoner rock first. Its styles are Stoner & Desert Rock and Heavy Psych, both under Hard Rock, and the stoner style names Kyuss as a key artist.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Dungeon Vision|Earth Tongue",
+  "genre": "hardrock",
+  "conf": "medium",
+  "why": "Its only style is Stoner & Desert Rock, which is filed under Hard Rock. Not checked against a source; 2026 release taken from the chart data.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Overkill|Motörhead",
+  "conf": "medium",
+  "why": "Action Rock is defined here as built on MC5 and Stooges riffs and Motörhead speed, and its key artists include MC5 and Motörhead, so the tag is kept for these forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Welcome to Sky Valley|Kyuss",
+  "genre": "hardrock",
+  "conf": "high",
+  "ev": "https://en.wikipedia.org/wiki/Welcome_to_Sky_Valley",
+  "why": "Wikipedia lists stoner rock first. Its styles are Stoner & Desert Rock and Heavy Psych, both under Hard Rock.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Pink|Boris",
+  "conf": "medium",
+  "ev": "https://en.wikipedia.org/wiki/Pink_(Boris_album)",
+  "why": "Wikipedia lists metal and stoner metal, so Metal stays primary. Stoner & Desert Rock is the nearest style here, so Hard Rock shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Vol. 4|Black Sabbath",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Master of Reality|Black Sabbath",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Ace of Spades|Motörhead",
+  "conf": "medium",
+  "why": "Action Rock is defined here as built on MC5 and Stooges riffs and Motörhead speed, and its key artists include MC5 and Motörhead, so the tag is kept for these forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "No Bad Memories|The Avalanches",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Sound of Silver|LCD Soundsystem",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Violator|Depeche Mode",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "XTRMNTR|Primal Scream",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Vespertine|Björk",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "LCD Soundsystem|LCD Soundsystem",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Music for the Masses|Depeche Mode",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Upstairs at Eric's|Yazoo",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "This Is Happening|LCD Soundsystem",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Get Mean|Boy Harsher",
+  "conf": "medium",
+  "why": "Deliberate cross-filing; the style's own genre now shows as a crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "These Are the Vistas|The Bad Plus",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "folklore|Taylor Swift",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "For Emma, Forever Ago|Bon Iver",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Blue|Joni Mitchell",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Crushing|Julia Jacklin",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Hejira|Joni Mitchell",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "blómi|Susanne Sundfør",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Picaresque|The Decemberists",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "John Prine|John Prine",
+  "genre": "folk",
+  "g2": [
+   "country"
+  ],
+  "conf": "high",
+  "ev": "https://en.wikipedia.org/wiki/John_Prine_(album)",
+  "why": "Wikipedia lists folk then country, and its style is Singer-Songwriter (a Folk style). Country is kept as an explicit crossover.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Bright Flight|Silver Jews",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Ride Lonesome|Beck",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Being There|Wilco",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Up on the Sun|Meat Puppets",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "COWBOY CARTER|Beyoncé",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Florida Water Blues|Twisted Teens",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "The Delta Sweete|Bobbie Gentry",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "American Band|Drive-By Truckers",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "O Brother, Where Art Thou?|Various Artists",
+  "conf": "medium",
+  "why": "Compilation, so the artist-consistency check does not apply.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "The Magnolia Electric Co|Songs: Ohia",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Thursday Afternoon|Brian Eno",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Renascent|The Durutti Column",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Sowiesoso|Cluster",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "From Gardens Where We Feel Secure|Virginia Astley",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "The Plateaux of Mirror|Harold Budd & Brian Eno",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Selected Ambient Works Volume II|Aphex Twin",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Evening Star|Fripp & Eno",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Pop|Gas",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Suspiria|Thom Yorke",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Stories From Time and Space|Hawkwind",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Wind|Gigi Masin",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "The Pavilion of Dreams|Harold Budd",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "The Sinking of the Titanic|Gavin Bryars",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Discreet Music|Brian Eno",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "The Pearl|Harold Budd & Brian Eno",
+  "conf": "medium",
+  "why": "An early or foundational record for its style; the style's description here covers its forerunners.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "In C|Terry Riley",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Caetano Veloso|Caetano Veloso",
+  "conf": "high",
+  "why": "Separate releases with similar titles, not a duplicate.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "ORQUÍDEAS|Kali Uchis",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Hosono House|Haruomi Hosono",
+  "conf": "medium",
+  "why": "The artist's catalogue spans genres; this album's primary genre fits the record itself.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Tropicália ou Panis et Circencis|Various Artists",
+  "conf": "medium",
+  "why": "Compilation, so the artist-consistency check does not apply.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Untitled (Rise)|SAULT",
+  "conf": "high",
+  "why": "Separate releases with similar titles, not a duplicate.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Untitled (Black Is)|SAULT",
+  "conf": "high",
+  "why": "Separate releases with similar titles, not a duplicate.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Caetano Veloso (A Little More Blue)|Caetano Veloso",
+  "conf": "high",
+  "why": "Separate releases with similar titles, not a duplicate.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ }
+]

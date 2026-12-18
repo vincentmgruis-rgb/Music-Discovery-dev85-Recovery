@@ -1,0 +1,74 @@
+[
+ {
+  "key": "Phaedra|Tangerine Dream",
+  "styles": "berlin pioneer",
+  "conf": "high",
+  "why": "Fits Synth Pioneers & Kosmische; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Rubycon|Tangerine Dream",
+  "styles": "berlin pioneer",
+  "conf": "medium",
+  "why": "Fits Synth Pioneers & Kosmische; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Selected Ambient Works Volume II|Aphex Twin",
+  "styles": "amb drone ambtech",
+  "conf": "high",
+  "why": "Fits Ambient Techno & Ambient House; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Pop|Gas",
+  "styles": "amb ambtech",
+  "conf": "high",
+  "why": "Fits Ambient Techno & Ambient House; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Chill Out|The KLF",
+  "styles": "amb ambtech",
+  "conf": "high",
+  "why": "Fits Ambient Techno & Ambient House; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Substrata|Biosphere",
+  "styles": "darkamb ambtech",
+  "conf": "high",
+  "why": "Fits Ambient Techno & Ambient House; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Microgravity|Biosphere",
+  "styles": "darkamb ambtech",
+  "conf": "low",
+  "why": "Fits Ambient Techno & Ambient House; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "James Blake|James Blake",
+  "styles": "altrnb ukg",
+  "conf": "high",
+  "why": "Fits UK Garage, Dubstep & Bass; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]

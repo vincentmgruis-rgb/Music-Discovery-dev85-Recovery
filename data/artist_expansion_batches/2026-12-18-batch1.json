@@ -1,0 +1,96 @@
+{
+  "release": "1.6.1-dev.75",
+  "batch": "Artist encyclopedia expansion 1",
+  "addedProfiles": [
+    "The Velvet Underground",
+    "The Doors",
+    "The Byrds",
+    "Grateful Dead",
+    "Creedence Clearwater Revival",
+    "Ramones",
+    "Television",
+    "Joy Division",
+    "The Smiths",
+    "Pixies",
+    "Roxy Music",
+    "Serge Gainsbourg",
+    "Yellow Magic Orchestra",
+    "Os Mutantes"
+  ],
+  "profileCountBefore": 112,
+  "profileCountAfter": 126,
+  "newRelationshipCount": 15,
+  "researchPolicy": "Historical chronology and scene/influence claims use the cited sources. Editorial musical analysis is distinguished from documented history. Contextual parallels are not represented as direct influence.",
+  "sourcesByArtist": {
+    "The Velvet Underground": [
+      "https://rockhall.com/inductees/velvet-underground/",
+      "https://www.allmusic.com/artist/the-velvet-underground-mn0000840402/biography",
+      "https://www.britannica.com/topic/the-Velvet-Underground"
+    ],
+    "The Doors": [
+      "https://thedoors.com/the-band",
+      "https://rockhall.com/inductees/doors/",
+      "https://www.allmusic.com/artist/the-doors-mn000013965/biography"
+    ],
+    "The Byrds": [
+      "https://rockhall.com/inductees/byrds/",
+      "https://www.allmusic.com/artist/the-byrds-mn0000631774/biography",
+      "https://www.britannica.com/topic/the-Byrds"
+    ],
+    "Grateful Dead": [
+      "https://www.dead.net/biography",
+      "https://rockhall.com/inductees/grateful-dead/",
+      "https://www.allmusic.com/artist/grateful-dead-mn0000988447/biography"
+    ],
+    "Creedence Clearwater Revival": [
+      "https://rockhall.com/inductees/creedence-clearwater-revival/",
+      "https://concord.com/artist/creedence-clearwater-revival/",
+      "https://www.allmusic.com/artist/creedence-clearwater-revival-mn000011192/biography"
+    ],
+    "Ramones": [
+      "https://rockhall.com/inductees/ramones/",
+      "https://www.allmusic.com/artist/ramones-mn0000490004/biography",
+      "https://www.britannica.com/topic/Ramones"
+    ],
+    "Television": [
+      "https://www.allmusic.com/artist/television-mn0000019701/biography",
+      "https://www.ebsco.com/research-starters/music/television-music-group",
+      "https://www.highroadtouring.com/artists/television/"
+    ],
+    "Joy Division": [
+      "https://rockhall.com/inductees/joy-division-new-order/",
+      "https://library.rockhall.com/joy_division-new_order",
+      "https://www.allmusic.com/artist/joy-division-mn0000292243/biography"
+    ],
+    "The Smiths": [
+      "https://www.officialsmiths.co.uk/about",
+      "https://www.roughtrade.com/en-us/artist/the-smiths",
+      "https://www.allmusic.com/artist/the-smiths-mn0000491233/biography"
+    ],
+    "Pixies": [
+      "https://www.allmusic.com/artist/pixies-mn0000895136/biography",
+      "https://4ad.com/artists/pixies",
+      "https://www.mmone.org/pixies/"
+    ],
+    "Roxy Music": [
+      "https://www.roxymusic.co.uk/pages/about",
+      "https://rockhall.com/inductees/roxy-music/",
+      "https://www.allmusic.com/artist/roxy-music-mn0000858827/biography"
+    ],
+    "Serge Gainsbourg": [
+      "https://www.universalmusic.fr/artistes/20000103696",
+      "https://www.larousse.fr/encyclopedie/personnage/Serge_Gainsbourg/155189",
+      "https://www.allmusic.com/artist/serge-gainsbourg-mn0000749904/biography"
+    ],
+    "Yellow Magic Orchestra": [
+      "https://www.universal-music.co.jp/ymo/biography/",
+      "https://www.laphil.com/people/yellow-magic-orchestra",
+      "https://www.onamrecords.com/artists/yellow-magic-orchestra"
+    ],
+    "Os Mutantes": [
+      "https://www.luakabop.com/artists/os-mutantes",
+      "https://www.universalmusic.fr/artistes/20000145588",
+      "https://www.allmusic.com/artist/os-mutantes-mn0000890871/biography"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+[
+ {
+  "key": "Oxygène|Jean-Michel Jarre",
+  "styles": "berlin modular pioneer",
+  "conf": "high",
+  "why": "A founding home-studio synthesizer album of the '70s; synth pioneer.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ },
+ {
+  "key": "Dance Mania|Tito Puente",
+  "styles": "salsa latinj",
+  "conf": "high",
+  "why": "Tito Puente's mambo big band: jazz with Afro-Cuban rhythms.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ },
+ {
+  "key": "Wave|Antônio Carlos Jobim",
+  "styles": "bossa latinj",
+  "conf": "high",
+  "why": "Jobim's bossa nova instrumentals with a jazz band and strings; Latin jazz & bossa.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ }
+]

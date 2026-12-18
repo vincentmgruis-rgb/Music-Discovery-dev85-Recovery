@@ -1,0 +1,139 @@
+{
+  "version": "1.6.1-dev.76",
+  "method": "Research album histories in genre batches. Count only exact title + artist + year matches in the canonical catalog. Each history must distinguish context, legacy and reception and carry source links. AOTY community charts are discovery signals, not authoritative historical sources.",
+  "currentBatch": {
+    "genre": "Rock",
+    "status": "in progress",
+    "newAlbumHistories": 10,
+    "newTitles": [
+      "\"Heroes\"",
+      "On the Beach",
+      "The Wall",
+      "White Blood Cells",
+      "Jar of Flies",
+      "Artaud",
+      "El Jardín de los Presentes",
+      "Neu! 75",
+      "Faust IV",
+      "Nuggets: Original Artyfacts from the First Psychedelic Era"
+    ],
+    "note": "Eleventh Rock research batch. Added ten exact title + artist + year histories spanning the Berlin-era art rock of David Bowie, Neil Young’s 1970s singer-songwriter work, Pink Floyd’s concept-album era, 1990s alternative rock and grunge, Argentine rock, German experimental rock, and the foundational garage-rock anthology."
+  },
+  "genres": [
+    {
+      "genre": "Hip Hop",
+      "canonicalAlbumCount": 134,
+      "status": "complete",
+      "histories": 134,
+      "researchedAlbums": 134,
+      "remaining": 0
+    },
+    {
+      "genre": "R&B",
+      "canonicalAlbumCount": 105,
+      "status": "queued after Hard Rock"
+    },
+    {
+      "genre": "Pop",
+      "canonicalAlbumCount": 66,
+      "status": "queued"
+    },
+    {
+      "genre": "Rock",
+      "canonicalAlbumCount": 180,
+      "status": "in progress",
+      "histories": 127,
+      "researchedAlbums": 127,
+      "remaining": 53,
+      "note": "Coverage recalculated by exact title + artist + year matches in the 180-album Rock Canon after dev.73 batch 11; 127 of 180 histories now have qualifying research."
+    },
+    {
+      "genre": "Hard Rock",
+      "canonicalAlbumCount": 102,
+      "status": "queued after Rock"
+    },
+    {
+      "genre": "Indie",
+      "canonicalAlbumCount": 51,
+      "status": "queued"
+    },
+    {
+      "genre": "Punk",
+      "canonicalAlbumCount": 105,
+      "status": "queued"
+    },
+    {
+      "genre": "Metal",
+      "canonicalAlbumCount": 82,
+      "status": "queued"
+    },
+    {
+      "genre": "Electronic",
+      "canonicalAlbumCount": 78,
+      "status": "queued"
+    },
+    {
+      "genre": "Jazz",
+      "canonicalAlbumCount": 97,
+      "status": "queued"
+    },
+    {
+      "genre": "Folk",
+      "canonicalAlbumCount": 49,
+      "status": "queued"
+    },
+    {
+      "genre": "Country",
+      "canonicalAlbumCount": 63,
+      "status": "queued"
+    },
+    {
+      "genre": "Ambient",
+      "canonicalAlbumCount": 46,
+      "status": "queued"
+    },
+    {
+      "genre": "Classical",
+      "canonicalAlbumCount": 90,
+      "status": "queued"
+    },
+    {
+      "genre": "Global",
+      "canonicalAlbumCount": 114,
+      "status": "queued"
+    }
+  ],
+  "overallNote": "Hip Hop research is complete at 134/134 exact-match histories. Rock research is in progress: 127/180 histories complete, 53 remain. Dev.73 adds ten exact-match histories across art rock, singer-songwriter, progressive rock, alternative rock, grunge, Argentine rock, Krautrock and garage-rock history. Continue Rock before Hard Rock; Hard Rock remains queued after Rock; R&B follows Hard Rock. Dev.74 adds five foundational British rock artist dossiers; Rock Canon exact-match history coverage remains 127/180 (53 remaining). Dev.75 adds 14 researched artist dossiers and 15 sourced artist relationships, bringing the artist encyclopedia to 126 profiles and 247 relationships; Rock Canon history coverage remains 127/180 (53 remaining).",
+  "latestArtistBatch": {
+    "status": "completed",
+    "newArtistProfiles": 14,
+    "artists": [
+      "The Velvet Underground",
+      "The Doors",
+      "The Byrds",
+      "Grateful Dead",
+      "Creedence Clearwater Revival",
+      "Ramones",
+      "Television",
+      "Joy Division",
+      "The Smiths",
+      "Pixies",
+      "Roxy Music",
+      "Serge Gainsbourg",
+      "Yellow Magic Orchestra",
+      "Os Mutantes"
+    ],
+    "note": "Dev.75 broadens the artist encyclopedia across American folk/psychedelic/roots rock, New York punk and art-punk, Manchester post-punk and indie, British art rock, French chanson/pop, Japanese electronic pop and Brazilian Tropicália. Each dossier includes sourced biography, milestones, five research dimensions, three career periods, catalog-grounded listening pathways and active-listening questions. Fifteen contextual/collaboration/member-transition artist relationships were added; stylistic parallels are not mislabeled as direct influence."
+  },
+  "artistEncyclopedia": {
+    "profiles": 144,
+    "relationships": 267,
+    "latestBatch": "2026-12-17-dev76-batch.json",
+    "latestAdditions": 18,
+    "deferredRegions": [
+      "African music",
+      "Latin American music"
+    ],
+    "note": "Artist encyclopedia expansion continues through American alternative, British post-punk, European electronic music, soul/R&B and metal. African and Latin American traditions are intentionally reserved for the final major expansion phase."
+  }
+}

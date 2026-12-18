@@ -1,0 +1,29 @@
+[
+ {
+  "key": "Getz/Gilberto|Stan Getz & João Gilberto",
+  "styles": "bossa latinj",
+  "conf": "high",
+  "why": "Fits Latin Jazz & Bossa; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Elis & Tom|Elis Regina & Antônio Carlos Jobim",
+  "styles": "bossa latinj vocal",
+  "conf": "high",
+  "why": "Fits Latin Jazz & Bossa, Vocal Jazz; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Le Pas du Chat Noir|Anouar Brahem",
+  "styles": "mena ecm",
+  "conf": "medium",
+  "why": "Fits ECM & Chamber Jazz; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]

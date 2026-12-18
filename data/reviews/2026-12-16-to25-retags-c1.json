@@ -1,0 +1,83 @@
+[
+ {
+  "key": "Basket of Light|Pentangle",
+  "styles": "brfolk trad",
+  "conf": "medium",
+  "why": "Fits Traditional & Old-Time; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Liege & Lief|Fairport Convention",
+  "styles": "brfolk folkrock trad",
+  "conf": "high",
+  "why": "Fits Traditional & Old-Time; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Stand by Your Man|Tammy Wynette",
+  "styles": "nash honky",
+  "conf": "high",
+  "why": "Fits Honky-Tonk & Classic Country; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Hillbilly Deluxe|Dwight Yoakam",
+  "styles": "baker neotrad",
+  "conf": "medium",
+  "why": "Fits Neo-Traditional; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Car Wheels on a Gravel Road|Lucinda Williams",
+  "styles": "altc texas cosmic",
+  "conf": "high",
+  "why": "Fits Texas Songwriters, Cosmic & Country Rock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Sweetheart of the Rodeo|The Byrds",
+  "styles": "roots cosmic",
+  "conf": "high",
+  "why": "Fits Cosmic & Country Rock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "No Depression|Uncle Tupelo",
+  "styles": "altc cosmic",
+  "conf": "high",
+  "why": "Fits Cosmic & Country Rock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Harvest|Neil Young",
+  "styles": "roots folkrock cosmic",
+  "conf": "high",
+  "why": "Fits Cosmic & Country Rock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "American Recordings|Johnny Cash",
+  "styles": "outlaw gothc",
+  "conf": "high",
+  "why": "Fits Gothic Country & Cowboy Noir; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]

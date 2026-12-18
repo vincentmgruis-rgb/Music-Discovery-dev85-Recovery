@@ -1,0 +1,18 @@
+{
+  "release": "1.6.1-dev.80",
+  "date": "2026-12-18",
+  "focus": "Widely recognized mainstream artists and high-utility encyclopedia entries; obscure/specialist artists and African/Latin American expansions remain deferred.",
+  "artists": [
+    "U2",
+    "Red Hot Chili Peppers",
+    "Elton John",
+    "ABBA",
+    "Whitney Houston",
+    "Beyoncé",
+    "Taylor Swift",
+    "Eminem",
+    "Drake"
+  ],
+  "relationships_added": 8,
+  "notes": "Nine profiles were added with sourced milestones, five research dimensions, three career periods and listening prompts. Pathway sequences use only album histories already present in the catalog; where the catalog has no matching album history, pathways are left unpopulated rather than inventing catalog entries."
+}

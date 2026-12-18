@@ -1,0 +1,3448 @@
+[
+ {
+  "row": [
+   "The Sun Rises in the East",
+   "Jeru the Damaja",
+   1994,
+   "moody",
+   "hiphop",
+   "Jeru over DJ Premier's sparse, jazzy beats.",
+   "a cold walk",
+   1,
+   2,
+   "hardcorehh ec",
+   "Listen to Premier's minimal loops."
+  ],
+  "tracks": [
+   "Come Clean",
+   "D. Original"
+  ],
+  "conf": "high",
+  "why": "Representative Hardcore Hip Hop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Wild Honey",
+   "The Beach Boys",
+   1967,
+   "chill",
+   "pop",
+   "The Beach Boys' short, soulful post-Smile album.",
+   "a lazy afternoon",
+   0,
+   1,
+   "s60",
+   "Listen to Carl Wilson's soul singing on Darlin'."
+  ],
+  "tracks": [
+   "Darlin'",
+   "Wild Honey"
+  ],
+  "conf": "high",
+  "why": "Representative '60s & Sunshine Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Song Cycle",
+   "Van Dyke Parks",
+   1968,
+   "dreamy",
+   "pop",
+   "Dense, orchestral Americana from Brian Wilson's Smile collaborator.",
+   "a Sunday afternoon",
+   0,
+   2,
+   "s60 psych",
+   "Notice the unusual orchestral arrangements."
+  ],
+  "tracks": [
+   "Vine Street",
+   "Palm Desert"
+  ],
+  "conf": "medium",
+  "why": "Representative '60s & Sunshine Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Face to Face",
+   "The Kinks",
+   1966,
+   "chill",
+   "rock",
+   "Ray Davies's first album of sharp character songs.",
+   "an afternoon",
+   0,
+   2,
+   "brinv",
+   "Listen for the English social observation."
+  ],
+  "tracks": [
+   "Sunny Afternoon",
+   "Dandy",
+   "Rainy Day in June"
+  ],
+  "conf": "high",
+  "why": "Representative British Invasion & '60s Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Arthur (Or the Decline and Fall of the British Empire)",
+   "The Kinks",
+   1969,
+   "chill",
+   "rock",
+   "The Kinks' concept album about an English family.",
+   "a Sunday afternoon",
+   0,
+   2,
+   "brinv",
+   "Follow the story of Arthur's family."
+  ],
+  "tracks": [
+   "Victoria",
+   "Shangri-La"
+  ],
+  "conf": "high",
+  "why": "Representative British Invasion & '60s Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Who Sell Out",
+   "The Who",
+   1967,
+   "energetic",
+   "rock",
+   "The Who's pirate-radio concept album with fake adverts.",
+   "a road trip",
+   1,
+   2,
+   "brinv psych",
+   "Notice the jingles between songs."
+  ],
+  "tracks": [
+   "I Can See for Miles",
+   "Tattoo"
+  ],
+  "conf": "high",
+  "why": "Representative British Invasion & '60s Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Tommy",
+   "The Who",
+   1969,
+   "energetic",
+   "rock",
+   "The Who's rock opera about a deaf, dumb and blind boy.",
+   "a long evening",
+   1,
+   3,
+   "brinv",
+   "Follow the story across the double album."
+  ],
+  "tracks": [
+   "Pinball Wizard",
+   "I'm Free",
+   "We're Not Gonna Take It"
+  ],
+  "conf": "high",
+  "why": "Representative British Invasion & '60s Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Animals",
+   "The Animals",
+   1964,
+   "moody",
+   "rock",
+   "Newcastle band's blues-heavy debut.",
+   "a dark evening",
+   0,
+   2,
+   "brinv",
+   "Listen to Eric Burdon's deep voice."
+  ],
+  "tracks": [
+   "The House of the Rising Sun",
+   "Boom Boom"
+  ],
+  "conf": "medium",
+  "why": "Representative British Invasion & '60s Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Begin Here",
+   "The Zombies",
+   1965,
+   "chill",
+   "rock",
+   "The Zombies' jazzy beat-group debut.",
+   "a rainy afternoon",
+   0,
+   2,
+   "brinv",
+   "Notice Rod Argent's keyboard."
+  ],
+  "tracks": [
+   "She's Not There",
+   "Summertime"
+  ],
+  "conf": "medium",
+  "why": "Representative British Invasion & '60s Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Ogdens' Nut Gone Flake",
+   "Small Faces",
+   1968,
+   "energetic",
+   "rock",
+   "Mod band's psychedelic album in a round tobacco-tin sleeve.",
+   "an afternoon",
+   1,
+   2,
+   "brinv psych",
+   "Listen to the spoken story on side two."
+  ],
+  "tracks": [
+   "Lazy Sunday",
+   "Afterglow of Your Love"
+  ],
+  "conf": "high",
+  "why": "Representative British Invasion & '60s Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Evolution",
+   "The Hollies",
+   1967,
+   "dreamy",
+   "rock",
+   "The Hollies' harmony-rich psychedelic pop.",
+   "a sunny morning",
+   0,
+   2,
+   "brinv psych",
+   "Notice the three-part harmonies."
+  ],
+  "tracks": [
+   "Carrie Anne",
+   "Then the Heartaches Begin"
+  ],
+  "conf": "medium",
+  "why": "Representative British Invasion & '60s Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "S.F. Sorrow",
+   "The Pretty Things",
+   1968,
+   "dreamy",
+   "rock",
+   "One of the first rock operas, a psychedelic story of one man's life.",
+   "a rainy evening",
+   0,
+   2,
+   "brinv psych",
+   "Follow the story of Sebastian Sorrow."
+  ],
+  "tracks": [
+   "S.F. Sorrow Is Born",
+   "Baron Saturday"
+  ],
+  "conf": "medium",
+  "why": "Representative British Invasion & '60s Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Angry Young Them",
+   "Them",
+   1965,
+   "energetic",
+   "rock",
+   "Van Morrison's Belfast R&B band.",
+   "a night drive",
+   0,
+   2,
+   "brinv garage",
+   "Listen to Van Morrison's raw shouting."
+  ],
+  "tracks": [
+   "Gloria",
+   "Mystic Eyes"
+  ],
+  "conf": "medium",
+  "why": "Representative British Invasion & '60s Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Help!",
+   "The Beatles",
+   1965,
+   "energetic",
+   "rock",
+   "Soundtrack album with Yesterday and Ticket to Ride.",
+   "a morning walk",
+   1,
+   2,
+   "brinv",
+   "Notice the string quartet on Yesterday."
+  ],
+  "tracks": [
+   "Help!",
+   "Ticket to Ride",
+   "Yesterday"
+  ],
+  "conf": "high",
+  "why": "Representative British Invasion & '60s Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "With the Beatles",
+   "The Beatles",
+   1963,
+   "energetic",
+   "rock",
+   "The Beatles' second album of originals and Motown covers.",
+   "a morning",
+   0,
+   2,
+   "brinv",
+   "Compare their originals with the Motown covers."
+  ],
+  "tracks": [
+   "All My Loving",
+   "Please Mister Postman"
+  ],
+  "conf": "high",
+  "why": "Representative British Invasion & '60s Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Beatles for Sale",
+   "The Beatles",
+   1964,
+   "chill",
+   "rock",
+   "A tired, folkier Beatles album.",
+   "a quiet evening",
+   0,
+   2,
+   "brinv",
+   "Listen to the country influence."
+  ],
+  "tracks": [
+   "No Reply",
+   "I'm a Loser",
+   "Eight Days a Week"
+  ],
+  "conf": "medium",
+  "why": "Representative British Invasion & '60s Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Between the Buttons",
+   "The Rolling Stones",
+   1967,
+   "chill",
+   "rock",
+   "The Stones' most English-pop album.",
+   "a grey afternoon",
+   0,
+   2,
+   "brinv",
+   "Notice the music-hall influence."
+  ],
+  "tracks": [
+   "Ruby Tuesday",
+   "Let's Spend the Night Together"
+  ],
+  "conf": "medium",
+  "why": "Representative British Invasion & '60s Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Five Faces of Manfred Mann",
+   "Manfred Mann",
+   1964,
+   "energetic",
+   "rock",
+   "Jazzy R&B from the London beat boom.",
+   "a night out",
+   0,
+   2,
+   "brinv",
+   "Listen to the jazz-influenced organ."
+  ],
+  "tracks": [
+   "Smokestack Lightning",
+   "Hoochie Coochie"
+  ],
+  "conf": "low",
+  "why": "Representative British Invasion & '60s Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Boom",
+   "The Sonics",
+   1966,
+   "energetic",
+   "rock",
+   "Tacoma's loud, distorted proto-punk garage band.",
+   "a loud drive",
+   0,
+   2,
+   "garage",
+   "Listen to how distorted the recording is."
+  ],
+  "tracks": [
+   "Cinderella",
+   "Shot Down"
+  ],
+  "conf": "high",
+  "why": "Representative Garage Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "De Stijl",
+   "The White Stripes",
+   2000,
+   "energetic",
+   "rock",
+   "The White Stripes' second album, blues and art-school simplicity.",
+   "an afternoon",
+   0,
+   2,
+   "garage",
+   "Listen to the slide guitar."
+  ],
+  "tracks": [
+   "Apple Blossom",
+   "Death Letter"
+  ],
+  "conf": "medium",
+  "why": "Representative Garage Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Rubber Factory",
+   "The Black Keys",
+   2004,
+   "energetic",
+   "rock",
+   "Ohio duo's fuzzy blues-rock recorded in an old factory.",
+   "a road trip",
+   0,
+   2,
+   "garage",
+   "Notice the fuzzy guitar tone."
+  ],
+  "tracks": [
+   "10 A.M. Automatic",
+   "Girl Is on My Mind"
+  ],
+  "conf": "medium",
+  "why": "Representative Garage Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Manipulator",
+   "Ty Segall",
+   2014,
+   "energetic",
+   "rock",
+   "Ty Segall's polished glam-garage double album.",
+   "an afternoon drive",
+   0,
+   2,
+   "garage psych",
+   "Listen to the glam influence."
+  ],
+  "tracks": [
+   "Manipulator",
+   "The Singer"
+  ],
+  "conf": "medium",
+  "why": "Representative Garage Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Mink Rat or Rabbit",
+   "The Detroit Cobras",
+   1998,
+   "energetic",
+   "rock",
+   "Detroit band covering obscure soul and R&B as garage rock.",
+   "a party",
+   0,
+   1,
+   "garage",
+   "Notice how the soul covers become raw rock."
+  ],
+  "tracks": [
+   "Ya Ya Ya (Looking for My Baby)",
+   "Bad Girl"
+  ],
+  "conf": "medium",
+  "why": "Representative Garage Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Seeds",
+   "The Seeds",
+   1966,
+   "energetic",
+   "rock",
+   "LA garage band with the snarling Pushin' Too Hard.",
+   "a drive",
+   0,
+   2,
+   "garage",
+   "Listen to the simple, repeated organ riff."
+  ],
+  "tracks": [
+   "Pushin' Too Hard",
+   "Can't Seem to Make You Mine"
+  ],
+  "conf": "medium",
+  "why": "Representative Garage Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Kingsmen in Person",
+   "The Kingsmen",
+   1963,
+   "energetic",
+   "rock",
+   "Garage band debut featuring the famous Louie Louie.",
+   "a party",
+   0,
+   1,
+   "garage",
+   "Notice the slurred singing on Louie Louie."
+  ],
+  "tracks": [
+   "Louie Louie"
+  ],
+  "conf": "medium",
+  "why": "Representative Garage Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Monster Movie",
+   "Can",
+   1969,
+   "energetic",
+   "rock",
+   "Can's debut with American singer Malcolm Mooney.",
+   "a night drive",
+   1,
+   2,
+   "kraut",
+   "Listen to the long, hypnotic Yoo Doo Right."
+  ],
+  "tracks": [
+   "Father Cannot Yell",
+   "Yoo Doo Right"
+  ],
+  "conf": "high",
+  "why": "Representative Krautrock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Soon Over Babaluma",
+   "Can",
+   1974,
+   "dreamy",
+   "rock",
+   "Can's smooth, spacious post-Damo Suzuki album.",
+   "a late evening",
+   0,
+   2,
+   "kraut",
+   "Notice the violin and smooth grooves."
+  ],
+  "tracks": [
+   "Dizzy Dizzy",
+   "Quantum Physics"
+  ],
+  "conf": "medium",
+  "why": "Representative Krautrock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Neu! 2",
+   "Neu!",
+   1973,
+   "energetic",
+   "rock",
+   "Neu!'s second album, half of it sped-up and slowed-down remixes.",
+   "a road trip",
+   0,
+   2,
+   "kraut",
+   "Notice the steady motorik beat."
+  ],
+  "tracks": [
+   "Für Immer",
+   "Lila Engel"
+  ],
+  "conf": "medium",
+  "why": "Representative Krautrock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Musik von Harmonia",
+   "Harmonia",
+   1974,
+   "dreamy",
+   "rock",
+   "Supergroup of Cluster and Neu!'s Michael Rother.",
+   "a quiet afternoon",
+   1,
+   2,
+   "kraut",
+   "Listen to the gentle drum machines."
+  ],
+  "tracks": [
+   "Watussi",
+   "Sehr kosmisch"
+  ],
+  "conf": "high",
+  "why": "Representative Krautrock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Faust",
+   "Faust",
+   1971,
+   "moody",
+   "rock",
+   "Faust's collage-like debut on clear vinyl.",
+   "a strange evening",
+   0,
+   2,
+   "kraut",
+   "Listen to the tape edits and collage."
+  ],
+  "tracks": [
+   "Why Don't You Eat Carrots?",
+   "Miss Fortune"
+  ],
+  "conf": "medium",
+  "why": "Representative Krautrock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Faust Tapes",
+   "Faust",
+   1973,
+   "moody",
+   "rock",
+   "Cut-up collection of Faust experiments sold cheaply in the UK.",
+   "an afternoon of experiments",
+   0,
+   2,
+   "kraut",
+   "Notice how fragments are cut together."
+  ],
+  "tracks": [
+   "J'ai mal aux dents"
+  ],
+  "conf": "medium",
+  "why": "Representative Krautrock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Yeti",
+   "Amon Düül II",
+   1970,
+   "energetic",
+   "rock",
+   "Munich commune band's sprawling psychedelic double album.",
+   "a long evening",
+   1,
+   3,
+   "kraut psych",
+   "Listen to the long jams on side three."
+  ],
+  "tracks": [
+   "Archangels Thunderbird",
+   "Soap Shop Rock"
+  ],
+  "conf": "high",
+  "why": "Representative Krautrock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Ash Ra Tempel",
+   "Ash Ra Tempel",
+   1971,
+   "dreamy",
+   "rock",
+   "Manuel Göttsching's cosmic debut with Klaus Schulze.",
+   "a late night",
+   0,
+   2,
+   "kraut spacerock",
+   "Notice how side two drifts with no beat."
+  ],
+  "tracks": [
+   "Amboss",
+   "Traummaschine"
+  ],
+  "conf": "medium",
+  "why": "Representative Krautrock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "La Düsseldorf",
+   "La Düsseldorf",
+   1976,
+   "energetic",
+   "rock",
+   "Klaus Dinger's post-Neu! band with crowd noise and motorik beats.",
+   "a drive",
+   0,
+   2,
+   "kraut",
+   "Listen to the motorik beat and crowd sounds."
+  ],
+  "tracks": [
+   "Düsseldorf",
+   "Silver Cloud"
+  ],
+  "conf": "medium",
+  "why": "Representative Krautrock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "UFO",
+   "Guru Guru",
+   1970,
+   "energetic",
+   "rock",
+   "Heavy, noisy krautrock trio.",
+   "a loud night",
+   0,
+   2,
+   "kraut",
+   "Notice the noisy guitar improvisation."
+  ],
+  "tracks": [
+   "Stone In",
+   "UFO"
+  ],
+  "conf": "low",
+  "why": "Representative Krautrock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Slider",
+   "T. Rex",
+   1972,
+   "energetic",
+   "rock",
+   "Marc Bolan at the height of T. Rextasy.",
+   "a sunny afternoon",
+   1,
+   2,
+   "glam",
+   "Listen to the boogie riffs."
+  ],
+  "tracks": [
+   "Metal Guru",
+   "Telegram Sam"
+  ],
+  "conf": "high",
+  "why": "Representative Glam Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Aladdin Sane",
+   "David Bowie",
+   1973,
+   "energetic",
+   "rock",
+   "Bowie's American-tour album with Mike Garson's piano.",
+   "a night out",
+   1,
+   2,
+   "glam",
+   "Notice the wild piano on the title song."
+  ],
+  "tracks": [
+   "The Jean Genie",
+   "Panic in Detroit",
+   "Aladdin Sane (1913-1938-197?)"
+  ],
+  "conf": "high",
+  "why": "Representative Glam Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Roxy Music",
+   "Roxy Music",
+   1972,
+   "energetic",
+   "rock",
+   "Roxy Music's arty, futuristic debut with Brian Eno.",
+   "a night out",
+   1,
+   2,
+   "glam",
+   "Listen to Eno's synth noises."
+  ],
+  "tracks": [
+   "Re-Make/Re-Model",
+   "Ladytron"
+  ],
+  "conf": "high",
+  "why": "Representative Glam Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Desolation Boulevard",
+   "The Sweet",
+   1974,
+   "energetic",
+   "rock",
+   "The Sweet's harder glam with Ballroom Blitz.",
+   "a party",
+   0,
+   2,
+   "glam",
+   "Notice the stomping drums."
+  ],
+  "tracks": [
+   "The Ballroom Blitz",
+   "Fox on the Run"
+  ],
+  "conf": "high",
+  "why": "Representative Glam Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "All the Young Dudes",
+   "Mott the Hoople",
+   1972,
+   "energetic",
+   "rock",
+   "Bowie-produced album with his gift of the title song.",
+   "an evening",
+   1,
+   2,
+   "glam",
+   "Listen to the singalong chorus of the title song."
+  ],
+  "tracks": [
+   "All the Young Dudes",
+   "Sweet Jane"
+  ],
+  "conf": "high",
+  "why": "Representative Glam Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Slayed?",
+   "Slade",
+   1972,
+   "energetic",
+   "rock",
+   "Slade's loud, misspelled glam stomp.",
+   "a party",
+   0,
+   2,
+   "glam",
+   "Notice Noddy Holder's shouting voice."
+  ],
+  "tracks": [
+   "Mama Weer All Crazee Now",
+   "Gudbuy T'Jane"
+  ],
+  "conf": "medium",
+  "why": "Representative Glam Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Kimono My House",
+   "Sparks",
+   1974,
+   "energetic",
+   "rock",
+   "Sparks's operatic, witty glam rock.",
+   "an afternoon",
+   1,
+   2,
+   "glam",
+   "Listen to Russell Mael's falsetto."
+  ],
+  "tracks": [
+   "This Town Ain't Big Enough for Both of Us",
+   "Amateur Hour"
+  ],
+  "conf": "high",
+  "why": "Representative Glam Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Nuthin' Fancy",
+   "Lynyrd Skynyrd",
+   1975,
+   "energetic",
+   "rock",
+   "Skynyrd's third album with Saturday Night Special.",
+   "a road trip",
+   0,
+   2,
+   "srock",
+   "Listen to the three guitars."
+  ],
+  "tracks": [
+   "Saturday Night Special",
+   "Railroad Song"
+  ],
+  "conf": "medium",
+  "why": "Representative Southern Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Allman Brothers Band",
+   "The Allman Brothers Band",
+   1969,
+   "moody",
+   "rock",
+   "The Allmans' bluesy debut.",
+   "a hot afternoon",
+   0,
+   2,
+   "srock",
+   "Listen to Duane Allman's slide guitar."
+  ],
+  "tracks": [
+   "Whipping Post",
+   "Dreams"
+  ],
+  "conf": "high",
+  "why": "Representative Southern Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Decoration Day",
+   "Drive-By Truckers",
+   2003,
+   "moody",
+   "rock",
+   "Drive-By Truckers with a young Jason Isbell.",
+   "a long drive",
+   0,
+   2,
+   "srock",
+   "Notice the three songwriters' different voices."
+  ],
+  "tracks": [
+   "Outfit",
+   "Sink Hole"
+  ],
+  "conf": "medium",
+  "why": "Representative Southern Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Sailin' Shoes",
+   "Little Feat",
+   1972,
+   "chill",
+   "rock",
+   "Little Feat's swampy second album with Willin'.",
+   "a lazy afternoon",
+   0,
+   2,
+   "srock",
+   "Listen to Lowell George's slide guitar."
+  ],
+  "tracks": [
+   "Willin'",
+   "Easy to Slip"
+  ],
+  "conf": "medium",
+  "why": "Representative Southern Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Shake Your Money Maker",
+   "The Black Crowes",
+   1990,
+   "energetic",
+   "rock",
+   "Atlanta band's '70s-style Southern rock debut.",
+   "a road trip",
+   0,
+   2,
+   "srock",
+   "Notice the Stones and Faces influence."
+  ],
+  "tracks": [
+   "She Talks to Angels",
+   "Hard to Handle",
+   "Jealous Again"
+  ],
+  "conf": "high",
+  "why": "Representative Southern Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Desperado",
+   "Eagles",
+   1973,
+   "chill",
+   "rock",
+   "Eagles' cowboy-outlaw concept album.",
+   "a sunset drive",
+   0,
+   2,
+   "calrock",
+   "Listen to the piano ballad Desperado."
+  ],
+  "tracks": [
+   "Desperado",
+   "Tequila Sunrise"
+  ],
+  "conf": "high",
+  "why": "Representative California & Soft Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "One of These Nights",
+   "Eagles",
+   1975,
+   "chill",
+   "rock",
+   "Eagles move toward soul and rock.",
+   "a night drive",
+   0,
+   2,
+   "calrock",
+   "Notice the R&B bass of the title song."
+  ],
+  "tracks": [
+   "One of These Nights",
+   "Take It to the Limit",
+   "Lyin' Eyes"
+  ],
+  "conf": "high",
+  "why": "Representative California & Soft Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "On the Border",
+   "Eagles",
+   1974,
+   "chill",
+   "rock",
+   "Eagles' rockier third album with Best of My Love.",
+   "an afternoon drive",
+   0,
+   2,
+   "calrock",
+   "Compare the rock songs with Best of My Love."
+  ],
+  "tracks": [
+   "Best of My Love",
+   "Already Gone"
+  ],
+  "conf": "medium",
+  "why": "Representative California & Soft Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "For Everyman",
+   "Jackson Browne",
+   1973,
+   "chill",
+   "rock",
+   "Jackson Browne's reflective second album.",
+   "a quiet evening",
+   0,
+   2,
+   "calrock",
+   "Listen to the lyrics."
+  ],
+  "tracks": [
+   "These Days",
+   "Take It Easy"
+  ],
+  "conf": "medium",
+  "why": "Representative California & Soft Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Pretender",
+   "Jackson Browne",
+   1976,
+   "moody",
+   "rock",
+   "Jackson Browne's album after personal tragedy.",
+   "a reflective evening",
+   0,
+   2,
+   "calrock",
+   "Notice the mood of the title song."
+  ],
+  "tracks": [
+   "The Pretender",
+   "Here Come Those Tears Again"
+  ],
+  "conf": "high",
+  "why": "Representative California & Soft Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Toulouse Street",
+   "The Doobie Brothers",
+   1972,
+   "energetic",
+   "rock",
+   "Doobie Brothers' breakthrough with Listen to the Music.",
+   "a sunny drive",
+   0,
+   2,
+   "calrock",
+   "Listen to the acoustic strumming."
+  ],
+  "tracks": [
+   "Listen to the Music",
+   "Jesus Is Just Alright"
+  ],
+  "conf": "medium",
+  "why": "Representative California & Soft Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Takin' It to the Streets",
+   "The Doobie Brothers",
+   1976,
+   "chill",
+   "rock",
+   "Michael McDonald joins and the Doobies turn soulful.",
+   "an evening",
+   0,
+   2,
+   "calrock softrock",
+   "Notice McDonald's electric piano."
+  ],
+  "tracks": [
+   "Takin' It to the Streets",
+   "It Keeps You Runnin'"
+  ],
+  "conf": "medium",
+  "why": "Representative California & Soft Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Hasten Down the Wind",
+   "Linda Ronstadt",
+   1976,
+   "chill",
+   "rock",
+   "Linda Ronstadt singing songs by Karla Bonoff and others.",
+   "a quiet evening",
+   0,
+   2,
+   "calrock",
+   "Notice her phrasing."
+  ],
+  "tracks": [
+   "That'll Be the Day",
+   "Hasten Down the Wind"
+  ],
+  "conf": "low",
+  "why": "Representative California & Soft Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Sittin' In",
+   "Loggins and Messina",
+   1972,
+   "chill",
+   "rock",
+   "Easy-going country-rock duo's debut.",
+   "a lazy afternoon",
+   0,
+   2,
+   "calrock",
+   "Notice the country influence."
+  ],
+  "tracks": [
+   "Danny's Song",
+   "Vahevala"
+  ],
+  "conf": "medium",
+  "why": "Representative California & Soft Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Excitable Boy",
+   "Warren Zevon",
+   1978,
+   "energetic",
+   "rock",
+   "Warren Zevon's dark, funny hit album.",
+   "a night drive",
+   0,
+   2,
+   "calrock",
+   "Listen to the dark jokes on Werewolves of London."
+  ],
+  "tracks": [
+   "Werewolves of London",
+   "Lawyers, Guns and Money"
+  ],
+  "conf": "high",
+  "why": "Representative California & Soft Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Mirage",
+   "Fleetwood Mac",
+   1982,
+   "chill",
+   "rock",
+   "Fleetwood Mac's smooth post-Tusk album.",
+   "an afternoon",
+   0,
+   2,
+   "calrock softrock",
+   "Notice the soft production."
+  ],
+  "tracks": [
+   "Hold Me",
+   "Gypsy"
+  ],
+  "conf": "medium",
+  "why": "Representative California & Soft Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Bella Donna",
+   "Stevie Nicks",
+   1981,
+   "dreamy",
+   "rock",
+   "Stevie Nicks's solo debut.",
+   "a night drive",
+   0,
+   2,
+   "calrock",
+   "Listen to the duet with Tom Petty."
+  ],
+  "tracks": [
+   "Edge of Seventeen",
+   "Stop Draggin' My Heart Around"
+  ],
+  "conf": "high",
+  "why": "Representative California & Soft Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Wild, the Innocent & the E Street Shuffle",
+   "Bruce Springsteen",
+   1973,
+   "energetic",
+   "rock",
+   "Springsteen's jazzy, sprawling second album.",
+   "a summer night",
+   0,
+   2,
+   "heartland",
+   "Listen to the long story songs."
+  ],
+  "tracks": [
+   "Rosalita (Come Out Tonight)",
+   "4th of July, Asbury Park (Sandy)"
+  ],
+  "conf": "high",
+  "why": "Representative Heartland Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Southern Accents",
+   "Tom Petty and the Heartbreakers",
+   1985,
+   "moody",
+   "rock",
+   "Tom Petty's album about the South.",
+   "a drive",
+   0,
+   2,
+   "heartland",
+   "Notice the psychedelic touch of Don't Come Around Here No More."
+  ],
+  "tracks": [
+   "Don't Come Around Here No More",
+   "Rebels"
+  ],
+  "conf": "medium",
+  "why": "Representative Heartland Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Hard Promises",
+   "Tom Petty and the Heartbreakers",
+   1981,
+   "chill",
+   "rock",
+   "Tom Petty's album with The Waiting.",
+   "an afternoon drive",
+   0,
+   2,
+   "heartland",
+   "Listen to the jangly guitars."
+  ],
+  "tracks": [
+   "The Waiting",
+   "Insider"
+  ],
+  "conf": "medium",
+  "why": "Representative Heartland Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Uh-Huh",
+   "John Cougar Mellencamp",
+   1983,
+   "energetic",
+   "rock",
+   "Mellencamp's raw Indiana rock with Pink Houses.",
+   "a road trip",
+   0,
+   2,
+   "heartland",
+   "Notice the small-town lyrics."
+  ],
+  "tracks": [
+   "Pink Houses",
+   "Crumblin' Down"
+  ],
+  "conf": "medium",
+  "why": "Representative Heartland Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Stranger in Town",
+   "Bob Seger & The Silver Bullet Band",
+   1978,
+   "energetic",
+   "rock",
+   "Bob Seger's hit album with Hollywood Nights.",
+   "a highway drive",
+   0,
+   2,
+   "heartland",
+   "Listen to the storytelling."
+  ],
+  "tracks": [
+   "Hollywood Nights",
+   "Still the Same",
+   "Old Time Rock and Roll"
+  ],
+  "conf": "high",
+  "why": "Representative Heartland Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Volume Two",
+   "Soft Machine",
+   1969,
+   "energetic",
+   "rock",
+   "Canterbury band's playful, jazzy suite.",
+   "an afternoon",
+   0,
+   2,
+   "jazzrock",
+   "Listen to Robert Wyatt's playful vocals."
+  ],
+  "tracks": [
+   "As Long as He Lies Perfectly Still",
+   "Hibou, Anemone and Bear"
+  ],
+  "conf": "medium",
+  "why": "Representative Jazz Rock & Canterbury record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "For Girls Who Grow Plump in the Night",
+   "Caravan",
+   1973,
+   "chill",
+   "rock",
+   "Caravan's tuneful Canterbury album.",
+   "a lazy afternoon",
+   0,
+   2,
+   "jazzrock",
+   "Notice the viola and gentle melodies."
+  ],
+  "tracks": [
+   "Memory Lain, Hugh / Headloss",
+   "L'Auberge du Sanglier"
+  ],
+  "conf": "medium",
+  "why": "Representative Jazz Rock & Canterbury record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Hatfield and the North",
+   "Hatfield and the North",
+   1974,
+   "chill",
+   "rock",
+   "Canterbury supergroup's whimsical jazz rock.",
+   "an afternoon",
+   0,
+   2,
+   "jazzrock",
+   "Listen to the jokey song titles and complex music."
+  ],
+  "tracks": [
+   "Big Jobs (Poo Poo Extract)",
+   "Son of 'There's No Place Like Homerton'"
+  ],
+  "conf": "medium",
+  "why": "Representative Jazz Rock & Canterbury record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Rotters' Club",
+   "Hatfield and the North",
+   1975,
+   "chill",
+   "rock",
+   "Hatfield's second album with the long Mumps suite.",
+   "a long afternoon",
+   1,
+   2,
+   "jazzrock",
+   "Notice the Northettes' backing vocals."
+  ],
+  "tracks": [
+   "Share It",
+   "Mumps"
+  ],
+  "conf": "medium",
+  "why": "Representative Jazz Rock & Canterbury record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Matching Mole",
+   "Matching Mole",
+   1972,
+   "dreamy",
+   "rock",
+   "Robert Wyatt's band after Soft Machine.",
+   "a quiet evening",
+   0,
+   2,
+   "jazzrock",
+   "Listen to O Caroline's simple love song."
+  ],
+  "tracks": [
+   "O Caroline",
+   "Signed Curtain"
+  ],
+  "conf": "medium",
+  "why": "Representative Jazz Rock & Canterbury record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Apostrophe (')",
+   "Frank Zappa",
+   1974,
+   "energetic",
+   "rock",
+   "Zappa's funny, funky jazz-rock hit.",
+   "an afternoon",
+   0,
+   2,
+   "jazzrock",
+   "Notice the comic story of Don't Eat the Yellow Snow."
+  ],
+  "tracks": [
+   "Don't Eat the Yellow Snow",
+   "Cosmik Debris"
+  ],
+  "conf": "high",
+  "why": "Representative Jazz Rock & Canterbury record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Grand Wazoo",
+   "Frank Zappa",
+   1972,
+   "energetic",
+   "rock",
+   "Zappa's big-band jazz rock.",
+   "an evening",
+   0,
+   2,
+   "jazzrock",
+   "Listen to the big brass section."
+  ],
+  "tracks": [
+   "The Grand Wazoo",
+   "Blessed Relief"
+  ],
+  "conf": "medium",
+  "why": "Representative Jazz Rock & Canterbury record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Low Spark of High Heeled Boys",
+   "Traffic",
+   1971,
+   "chill",
+   "rock",
+   "Traffic's long, jazzy jams.",
+   "a late night",
+   0,
+   2,
+   "jazzrock",
+   "Notice how the title song stretches out."
+  ],
+  "tracks": [
+   "The Low Spark of High Heeled Boys",
+   "Rock & Roll Stew"
+  ],
+  "conf": "high",
+  "why": "Representative Jazz Rock & Canterbury record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Chicago Transit Authority",
+   "Chicago",
+   1969,
+   "energetic",
+   "rock",
+   "Chicago's horn-heavy rock debut.",
+   "a road trip",
+   0,
+   3,
+   "jazzrock",
+   "Listen to the brass section."
+  ],
+  "tracks": [
+   "25 or 6 to 4",
+   "Beginnings"
+  ],
+  "conf": "medium",
+  "why": "Representative Jazz Rock & Canterbury record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Child Is Father to the Man",
+   "Blood, Sweat & Tears",
+   1968,
+   "chill",
+   "rock",
+   "Al Kooper's horn-rock debut.",
+   "an evening",
+   0,
+   2,
+   "jazzrock",
+   "Notice how horns meet rock songs."
+  ],
+  "tracks": [
+   "I Love You More Than You'll Ever Know",
+   "Without Her"
+  ],
+  "conf": "medium",
+  "why": "Representative Jazz Rock & Canterbury record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Leg End",
+   "Henry Cow",
+   1973,
+   "moody",
+   "rock",
+   "Henry Cow's complex avant-garde jazz rock.",
+   "an evening of focused listening",
+   0,
+   2,
+   "jazzrock",
+   "Notice the complex, written passages."
+  ],
+  "tracks": [
+   "Nirvana for Mice",
+   "Teenbeat"
+  ],
+  "conf": "medium",
+  "why": "Representative Jazz Rock & Canterbury record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "National Health",
+   "National Health",
+   1978,
+   "chill",
+   "rock",
+   "Late Canterbury band's long, intricate pieces.",
+   "a focused afternoon",
+   0,
+   2,
+   "jazzrock",
+   "Listen to the long compositions."
+  ],
+  "tracks": [
+   "Tenemos Roads",
+   "Brujo"
+  ],
+  "conf": "low",
+  "why": "Representative Jazz Rock & Canterbury record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Radio City",
+   "Big Star",
+   1974,
+   "energetic",
+   "rock",
+   "Big Star's raggedy second album with September Gurls.",
+   "a summer drive",
+   1,
+   2,
+   "powerpop",
+   "Notice the jangly guitars of September Gurls."
+  ],
+  "tracks": [
+   "September Gurls",
+   "Back of a Car"
+  ],
+  "conf": "high",
+  "why": "Representative Power Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Cheap Trick at Budokan",
+   "Cheap Trick",
+   1978,
+   "energetic",
+   "rock",
+   "Live album recorded before screaming Japanese fans.",
+   "a party",
+   1,
+   2,
+   "powerpop",
+   "Listen to the crowd screaming."
+  ],
+  "tracks": [
+   "I Want You to Want Me",
+   "Surrender"
+  ],
+  "conf": "high",
+  "why": "Representative Power Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Cheap Trick",
+   "Cheap Trick",
+   1977,
+   "energetic",
+   "rock",
+   "Cheap Trick's heavy, strange debut.",
+   "a drive",
+   0,
+   2,
+   "powerpop",
+   "Notice the hard guitars."
+  ],
+  "tracks": [
+   "He's a Whore",
+   "ELO Kiddies"
+  ],
+  "conf": "medium",
+  "why": "Representative Power Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Raspberries",
+   "Raspberries",
+   1972,
+   "energetic",
+   "rock",
+   "Ohio band's Beatles-style debut with Go All the Way.",
+   "a summer afternoon",
+   0,
+   2,
+   "powerpop",
+   "Listen to the Beatles-style harmonies."
+  ],
+  "tracks": [
+   "Go All the Way",
+   "Don't Want to Say Goodbye"
+  ],
+  "conf": "medium",
+  "why": "Representative Power Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "No Dice",
+   "Badfinger",
+   1970,
+   "chill",
+   "rock",
+   "Badfinger's album with No Matter What and the original Without You.",
+   "a sunny afternoon",
+   0,
+   2,
+   "powerpop",
+   "Compare Without You with the later hit cover."
+  ],
+  "tracks": [
+   "No Matter What",
+   "Without You"
+  ],
+  "conf": "high",
+  "why": "Representative Power Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Stands for Decibels",
+   "The dB's",
+   1981,
+   "energetic",
+   "rock",
+   "North Carolina band's clever power pop.",
+   "a morning",
+   0,
+   2,
+   "powerpop",
+   "Notice the quirky song structures."
+  ],
+  "tracks": [
+   "Black and White",
+   "Big Brown Eyes"
+  ],
+  "conf": "medium",
+  "why": "Representative Power Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Frosting on the Beater",
+   "The Posies",
+   1993,
+   "energetic",
+   "rock",
+   "Seattle band's loud power pop.",
+   "a drive",
+   0,
+   2,
+   "powerpop",
+   "Listen to the harmonies over loud guitars."
+  ],
+  "tracks": [
+   "Dream All Day",
+   "Solar Sister"
+  ],
+  "conf": "medium",
+  "why": "Representative Power Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Grand Prix",
+   "Teenage Fanclub",
+   1995,
+   "chill",
+   "rock",
+   "Teenage Fanclub's polished, harmony-rich album.",
+   "a sunny afternoon",
+   0,
+   2,
+   "powerpop",
+   "Notice the three songwriters."
+  ],
+  "tracks": [
+   "Sparky's Dream",
+   "Neil Jung"
+  ],
+  "conf": "high",
+  "why": "Representative Power Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Songs from Northern Britain",
+   "Teenage Fanclub",
+   1997,
+   "chill",
+   "rock",
+   "Teenage Fanclub's gentle, warm album.",
+   "a quiet morning",
+   0,
+   2,
+   "powerpop",
+   "Listen to the warm harmonies."
+  ],
+  "tracks": [
+   "Ain't That Enough",
+   "I Don't Want Control of You"
+  ],
+  "conf": "medium",
+  "why": "Representative Power Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Girlfriend",
+   "Matthew Sweet",
+   1991,
+   "energetic",
+   "rock",
+   "Matthew Sweet's breakup album with great guitarists.",
+   "a drive",
+   1,
+   2,
+   "powerpop",
+   "Notice Richard Lloyd's guitar solos."
+  ],
+  "tracks": [
+   "Girlfriend",
+   "I've Been Waiting"
+  ],
+  "conf": "high",
+  "why": "Representative Power Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Welcome Interstate Managers",
+   "Fountains of Wayne",
+   2003,
+   "energetic",
+   "rock",
+   "Witty suburban power pop with Stacy's Mom.",
+   "a road trip",
+   0,
+   2,
+   "powerpop",
+   "Listen to the funny lyrics."
+  ],
+  "tracks": [
+   "Stacy's Mom",
+   "Hackensack"
+  ],
+  "conf": "medium",
+  "why": "Representative Power Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Jesus of Cool",
+   "Nick Lowe",
+   1978,
+   "energetic",
+   "rock",
+   "Nick Lowe's clever pub-rock-to-pop debut.",
+   "an afternoon",
+   0,
+   2,
+   "powerpop",
+   "Notice the wit in the lyrics."
+  ],
+  "tracks": [
+   "I Love the Sound of Breaking Glass",
+   "Heart of the City"
+  ],
+  "conf": "medium",
+  "why": "Representative Power Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Get the Knack",
+   "The Knack",
+   1979,
+   "energetic",
+   "rock",
+   "LA band's hit debut with My Sharona.",
+   "a party",
+   0,
+   2,
+   "powerpop",
+   "Listen to the drum beat of My Sharona."
+  ],
+  "tracks": [
+   "My Sharona",
+   "Good Girls Don't"
+  ],
+  "conf": "medium",
+  "why": "Representative Power Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Louder Than Love",
+   "Soundgarden",
+   1989,
+   "energetic",
+   "rock",
+   "Soundgarden's first major-label album.",
+   "a loud afternoon",
+   0,
+   2,
+   "grunge",
+   "Listen to the sludgy riffs."
+  ],
+  "tracks": [
+   "Hands All Over",
+   "Loud Love"
+  ],
+  "conf": "medium",
+  "why": "Representative Grunge record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Bleach",
+   "Nirvana",
+   1989,
+   "energetic",
+   "rock",
+   "Nirvana's raw Sub Pop debut.",
+   "a loud drive",
+   0,
+   2,
+   "grunge",
+   "Notice how sludgy it is compared with Nevermind."
+  ],
+  "tracks": [
+   "About a Girl",
+   "Negative Creep",
+   "School"
+  ],
+  "conf": "high",
+  "why": "Representative Grunge record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Vitalogy",
+   "Pearl Jam",
+   1994,
+   "energetic",
+   "rock",
+   "Pearl Jam's rawer, stranger third album.",
+   "a drive",
+   0,
+   2,
+   "grunge",
+   "Listen to the punk energy of Spin the Black Circle."
+  ],
+  "tracks": [
+   "Corduroy",
+   "Better Man",
+   "Spin the Black Circle"
+  ],
+  "conf": "high",
+  "why": "Representative Grunge record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Alice in Chains",
+   "Alice in Chains",
+   1995,
+   "moody",
+   "rock",
+   "The bleak 'tripod' album.",
+   "a grey day",
+   0,
+   2,
+   "grunge",
+   "Listen to the slow, heavy songs."
+  ],
+  "tracks": [
+   "Grind",
+   "Heaven Beside You"
+  ],
+  "conf": "medium",
+  "why": "Representative Grunge record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Superfuzz Bigmuff",
+   "Mudhoney",
+   1988,
+   "energetic",
+   "rock",
+   "Mudhoney's fuzzy EP that defined the Sub Pop sound.",
+   "a loud afternoon",
+   1,
+   1,
+   "grunge",
+   "Listen to the fuzz-pedal distortion."
+  ],
+  "tracks": [
+   "Touch Me I'm Sick",
+   "Need"
+  ],
+  "conf": "high",
+  "why": "Representative Grunge record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Every Good Boy Deserves Fudge",
+   "Mudhoney",
+   1991,
+   "energetic",
+   "rock",
+   "Mudhoney's garage-y second album.",
+   "a party",
+   0,
+   2,
+   "grunge",
+   "Notice the organ and garage influence."
+  ],
+  "tracks": [
+   "Let It Slide",
+   "Good Enough"
+  ],
+  "conf": "medium",
+  "why": "Representative Grunge record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Sweet Oblivion",
+   "Screaming Trees",
+   1992,
+   "moody",
+   "rock",
+   "Mark Lanegan's deep voice over psychedelic grunge.",
+   "a night drive",
+   0,
+   2,
+   "grunge",
+   "Listen to Lanegan's voice."
+  ],
+  "tracks": [
+   "Nearly Lost You",
+   "Dollar Bill"
+  ],
+  "conf": "medium",
+  "why": "Representative Grunge record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Above",
+   "Mad Season",
+   1995,
+   "moody",
+   "rock",
+   "Seattle supergroup with Layne Staley.",
+   "a rainy night",
+   0,
+   2,
+   "grunge",
+   "Listen to the bluesy guitar."
+  ],
+  "tracks": [
+   "River of Deceit",
+   "Wake Up"
+  ],
+  "conf": "medium",
+  "why": "Representative Grunge record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Pretty on the Inside",
+   "Hole",
+   1991,
+   "energetic",
+   "rock",
+   "Hole's abrasive, Kim Gordon-produced debut.",
+   "a loud afternoon",
+   0,
+   2,
+   "grunge",
+   "Listen to Courtney Love's screaming."
+  ],
+  "tracks": [
+   "Teenage Whore",
+   "Garbadge Man"
+  ],
+  "conf": "medium",
+  "why": "Representative Grunge record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Frogstomp",
+   "Silverchair",
+   1995,
+   "energetic",
+   "rock",
+   "Australian teenagers' grunge debut.",
+   "a workout",
+   0,
+   2,
+   "grunge",
+   "Notice the heavy riff of Tomorrow."
+  ],
+  "tracks": [
+   "Tomorrow",
+   "Israel's Son"
+  ],
+  "conf": "medium",
+  "why": "Representative Grunge record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Dry as a Bone",
+   "Green River",
+   1987,
+   "energetic",
+   "rock",
+   "Seattle band whose members formed Mudhoney and Pearl Jam.",
+   "a loud afternoon",
+   0,
+   1,
+   "grunge",
+   "Listen to the early Seattle sound."
+  ],
+  "tracks": [
+   "This Town",
+   "Unwind"
+  ],
+  "conf": "medium",
+  "why": "Representative Grunge record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Great Escape",
+   "Blur",
+   1995,
+   "energetic",
+   "rock",
+   "Blur's satirical album of English characters.",
+   "a city walk",
+   0,
+   2,
+   "britpop",
+   "Notice the character songs."
+  ],
+  "tracks": [
+   "Country House",
+   "The Universal",
+   "Charmless Man"
+  ],
+  "conf": "high",
+  "why": "Representative Britpop & Baggy record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Modern Life Is Rubbish",
+   "Blur",
+   1993,
+   "energetic",
+   "rock",
+   "Blur's reinvention as an English band, the start of Britpop.",
+   "a morning walk",
+   1,
+   2,
+   "britpop",
+   "Listen for English everyday life in the lyrics."
+  ],
+  "tracks": [
+   "For Tomorrow",
+   "Chemical World"
+  ],
+  "conf": "high",
+  "why": "Representative Britpop & Baggy record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Blur",
+   "Blur",
+   1997,
+   "energetic",
+   "rock",
+   "Blur's lo-fi, American-indie-influenced album.",
+   "an afternoon",
+   0,
+   2,
+   "britpop",
+   "Compare this with their earlier Britpop."
+  ],
+  "tracks": [
+   "Song 2",
+   "Beetlebum"
+  ],
+  "conf": "high",
+  "why": "Representative Britpop & Baggy record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "His 'n' Hers",
+   "Pulp",
+   1994,
+   "moody",
+   "rock",
+   "Pulp's breakthrough album of awkward romance.",
+   "an evening",
+   0,
+   2,
+   "britpop",
+   "Listen to Jarvis Cocker's storytelling."
+  ],
+  "tracks": [
+   "Babies",
+   "Do You Remember the First Time?"
+  ],
+  "conf": "high",
+  "why": "Representative Britpop & Baggy record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "A Northern Soul",
+   "The Verve",
+   1995,
+   "moody",
+   "rock",
+   "The Verve's psychedelic second album.",
+   "a late night",
+   0,
+   2,
+   "britpop",
+   "Notice the long guitar textures."
+  ],
+  "tracks": [
+   "History",
+   "On Your Own"
+  ],
+  "conf": "medium",
+  "why": "Representative Britpop & Baggy record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Suede",
+   "Suede",
+   1993,
+   "energetic",
+   "rock",
+   "Suede's glamorous debut, an early Britpop marker.",
+   "a night out",
+   1,
+   2,
+   "britpop",
+   "Listen to the glam guitar of Bernard Butler."
+  ],
+  "tracks": [
+   "Animal Nitrate",
+   "The Drowners"
+  ],
+  "conf": "high",
+  "why": "Representative Britpop & Baggy record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Coming Up",
+   "Suede",
+   1996,
+   "energetic",
+   "rock",
+   "Suede's poppy, hit-filled album.",
+   "a party",
+   0,
+   2,
+   "britpop",
+   "Notice the bright pop choruses."
+  ],
+  "tracks": [
+   "Trash",
+   "Beautiful Ones"
+  ],
+  "conf": "high",
+  "why": "Representative Britpop & Baggy record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "I Should Coco",
+   "Supergrass",
+   1995,
+   "energetic",
+   "rock",
+   "Teenage energy and Alright.",
+   "a summer day",
+   0,
+   2,
+   "britpop",
+   "Listen to the piano bounce of Alright."
+  ],
+  "tracks": [
+   "Alright",
+   "Caught by the Fuzz"
+  ],
+  "conf": "high",
+  "why": "Representative Britpop & Baggy record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "1977",
+   "Ash",
+   1996,
+   "energetic",
+   "rock",
+   "Northern Irish teenagers' punky pop debut.",
+   "a summer afternoon",
+   0,
+   2,
+   "britpop",
+   "Notice the punk energy."
+  ],
+  "tracks": [
+   "Girl from Mars",
+   "Goldfinger"
+  ],
+  "conf": "medium",
+  "why": "Representative Britpop & Baggy record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Everything Must Go",
+   "Manic Street Preachers",
+   1996,
+   "energetic",
+   "rock",
+   "Manics' anthemic album after Richey Edwards disappeared.",
+   "a reflective drive",
+   1,
+   2,
+   "britpop",
+   "Listen to the big strings."
+  ],
+  "tracks": [
+   "A Design for Life",
+   "Everything Must Go"
+  ],
+  "conf": "high",
+  "why": "Representative Britpop & Baggy record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Moseley Shoals",
+   "Ocean Colour Scene",
+   1996,
+   "chill",
+   "rock",
+   "Birmingham band's '60s-influenced album.",
+   "a sunny afternoon",
+   0,
+   2,
+   "britpop",
+   "Notice the '60s mod influence."
+  ],
+  "tracks": [
+   "The Day We Caught the Train",
+   "The Riverboat Song"
+  ],
+  "conf": "medium",
+  "why": "Representative Britpop & Baggy record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Tellin' Stories",
+   "The Charlatans",
+   1997,
+   "energetic",
+   "rock",
+   "The Charlatans' organ-led Britpop peak.",
+   "a summer afternoon",
+   0,
+   2,
+   "britpop",
+   "Listen to the Hammond organ."
+  ],
+  "tracks": [
+   "North Country Boy",
+   "One to Another"
+  ],
+  "conf": "medium",
+  "why": "Representative Britpop & Baggy record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "K",
+   "Kula Shaker",
+   1996,
+   "energetic",
+   "rock",
+   "Indian-influenced psychedelic Britpop.",
+   "an afternoon",
+   0,
+   2,
+   "britpop psych",
+   "Notice the Indian instruments."
+  ],
+  "tracks": [
+   "Govinda",
+   "Hey Dude"
+  ],
+  "conf": "medium",
+  "why": "Representative Britpop & Baggy record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Definitely Maybe",
+   "Oasis",
+   1994,
+   "energetic",
+   "rock",
+   "Oasis's loud, confident debut.",
+   "a night out",
+   1,
+   2,
+   "britpop",
+   "Listen to the wall of guitars."
+  ],
+  "tracks": [
+   "Live Forever",
+   "Supersonic",
+   "Slide Away"
+  ],
+  "conf": "high",
+  "why": "Representative Britpop & Baggy record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The La's",
+   "The La's",
+   1990,
+   "chill",
+   "rock",
+   "Liverpool band's jangly one-off classic with There She Goes.",
+   "a sunny morning",
+   1,
+   2,
+   "britpop powerpop",
+   "Notice the jangly guitars."
+  ],
+  "tracks": [
+   "There She Goes",
+   "Timeless Melody"
+  ],
+  "conf": "high",
+  "why": "Representative Britpop & Baggy record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Come On Die Young",
+   "Mogwai",
+   1999,
+   "moody",
+   "rock",
+   "Mogwai's slow, quiet second album.",
+   "a late night",
+   0,
+   2,
+   "postrock",
+   "Listen to how quiet and slow it is."
+  ],
+  "tracks": [
+   "Christmas Steps",
+   "Cody"
+  ],
+  "conf": "medium",
+  "why": "Representative Post-Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Earth Is Not a Cold Dead Place",
+   "Explosions in the Sky",
+   2003,
+   "dreamy",
+   "rock",
+   "Texas band's emotional instrumental crescendos.",
+   "a reflective walk",
+   1,
+   2,
+   "postrock",
+   "Notice the long builds."
+  ],
+  "tracks": [
+   "Your Hand in Mine",
+   "First Breath After Coma"
+  ],
+  "conf": "high",
+  "why": "Representative Post-Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "( )",
+   "Sigur Rós",
+   2002,
+   "dreamy",
+   "rock",
+   "Sigur Rós's untitled album sung in invented language.",
+   "a cold night",
+   0,
+   2,
+   "postrock",
+   "Listen to the made-up language."
+  ],
+  "tracks": [
+   "Untitled #1 (Vaka)",
+   "Untitled #8 (Popplagið)"
+  ],
+  "conf": "high",
+  "why": "Representative Post-Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "TNT",
+   "Tortoise",
+   1998,
+   "chill",
+   "rock",
+   "Chicago band's jazzy, electronic post-rock.",
+   "a calm afternoon",
+   0,
+   2,
+   "postrock",
+   "Notice the vibraphone and jazz influence."
+  ],
+  "tracks": [
+   "TNT",
+   "Ten-Day Interval"
+  ],
+  "conf": "medium",
+  "why": "Representative Post-Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Hex",
+   "Bark Psychosis",
+   1994,
+   "dreamy",
+   "rock",
+   "The album that prompted the term post-rock.",
+   "a night walk",
+   1,
+   2,
+   "postrock",
+   "Listen to the quiet, jazzy space."
+  ],
+  "tracks": [
+   "Absent Friend",
+   "Big Shot"
+  ],
+  "conf": "medium",
+  "why": "Representative Post-Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Favourite Worst Nightmare",
+   "Arctic Monkeys",
+   2007,
+   "energetic",
+   "rock",
+   "Arctic Monkeys' fast, heavy second album.",
+   "a workout",
+   0,
+   2,
+   "modernrock",
+   "Notice the fast drums."
+  ],
+  "tracks": [
+   "Brianstorm",
+   "Fluorescent Adolescent",
+   "505"
+  ],
+  "conf": "high",
+  "why": "Representative Modern Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Room on Fire",
+   "The Strokes",
+   2003,
+   "energetic",
+   "rock",
+   "The Strokes' tight follow-up to Is This It.",
+   "a city night",
+   0,
+   2,
+   "modernrock",
+   "Listen to the interlocking guitars."
+  ],
+  "tracks": [
+   "Reptilia",
+   "12:51"
+  ],
+  "conf": "high",
+  "why": "Representative Modern Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Origin of Symmetry",
+   "Muse",
+   2001,
+   "energetic",
+   "rock",
+   "Muse's operatic, riff-heavy second album.",
+   "a workout",
+   1,
+   2,
+   "modernrock",
+   "Notice Matt Bellamy's falsetto."
+  ],
+  "tracks": [
+   "Plug In Baby",
+   "New Born",
+   "Bliss"
+  ],
+  "conf": "high",
+  "why": "Representative Modern Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Black Holes and Revelations",
+   "Muse",
+   2006,
+   "energetic",
+   "rock",
+   "Muse's sci-fi stadium rock.",
+   "a night drive",
+   0,
+   2,
+   "modernrock",
+   "Listen to the galloping rhythm of Knights of Cydonia."
+  ],
+  "tracks": [
+   "Supermassive Black Hole",
+   "Starlight",
+   "Knights of Cydonia"
+  ],
+  "conf": "high",
+  "why": "Representative Modern Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Wasting Light",
+   "Foo Fighters",
+   2011,
+   "energetic",
+   "rock",
+   "Foo Fighters recorded on tape in Dave Grohl's garage.",
+   "a workout",
+   0,
+   2,
+   "modernrock",
+   "Notice the raw analog sound."
+  ],
+  "tracks": [
+   "Rope",
+   "Walk"
+  ],
+  "conf": "medium",
+  "why": "Representative Modern Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Foo Fighters",
+   "Foo Fighters",
+   1995,
+   "energetic",
+   "rock",
+   "Dave Grohl's one-man debut after Nirvana.",
+   "a drive",
+   0,
+   2,
+   "modernrock",
+   "Listen to the catchy riffs."
+  ],
+  "tracks": [
+   "This Is a Call",
+   "Big Me",
+   "I'll Stick Around"
+  ],
+  "conf": "high",
+  "why": "Forerunner of Modern Rock: Dave Grohl's 1995 debut set the template for the 2000s radio rock the style covers; added to bring the style to 25 albums. Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Youth and Young Manhood",
+   "Kings of Leon",
+   2003,
+   "energetic",
+   "rock",
+   "Kings of Leon's scruffy Southern garage debut.",
+   "a road trip",
+   0,
+   2,
+   "modernrock",
+   "Notice Caleb's slurred singing."
+  ],
+  "tracks": [
+   "Molly's Chambers",
+   "Red Morning Light"
+  ],
+  "conf": "medium",
+  "why": "Representative Modern Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Brothers",
+   "The Black Keys",
+   2010,
+   "energetic",
+   "rock",
+   "The Black Keys' soulful breakthrough.",
+   "a drive",
+   0,
+   2,
+   "modernrock",
+   "Notice the falsetto on Everlasting Light."
+  ],
+  "tracks": [
+   "Tighten Up",
+   "Howlin' for You"
+  ],
+  "conf": "high",
+  "why": "Representative Modern Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Only Revolutions",
+   "Biffy Clyro",
+   2009,
+   "energetic",
+   "rock",
+   "Scottish band's big, odd-timed rock.",
+   "a workout",
+   0,
+   2,
+   "modernrock",
+   "Listen to the unusual rhythms."
+  ],
+  "tracks": [
+   "Mountains",
+   "Many of Horror"
+  ],
+  "conf": "medium",
+  "why": "Representative Modern Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Kasabian",
+   "Kasabian",
+   2004,
+   "energetic",
+   "rock",
+   "Leicester band's electronic-tinged rock debut.",
+   "a night out",
+   0,
+   2,
+   "modernrock",
+   "Notice the electronic beats."
+  ],
+  "tracks": [
+   "Club Foot",
+   "L.S.F."
+  ],
+  "conf": "medium",
+  "why": "Representative Modern Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Back Room",
+   "Editors",
+   2005,
+   "moody",
+   "rock",
+   "Birmingham band's dark, driving debut.",
+   "a night drive",
+   0,
+   2,
+   "modernrock",
+   "Listen to the deep voice."
+  ],
+  "tracks": [
+   "Munich",
+   "Blood"
+  ],
+  "conf": "medium",
+  "why": "Representative Modern Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Visions of a Life",
+   "Wolf Alice",
+   2017,
+   "energetic",
+   "rock",
+   "Wolf Alice's Mercury-winning, genre-hopping album.",
+   "an afternoon",
+   0,
+   2,
+   "modernrock",
+   "Compare the loud and quiet songs."
+  ],
+  "tracks": [
+   "Don't Delete the Kisses",
+   "Yuk Foo"
+  ],
+  "conf": "high",
+  "why": "Representative Modern Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "In Search of Space",
+   "Hawkwind",
+   1971,
+   "energetic",
+   "rock",
+   "Hawkwind's droning space-rock breakthrough.",
+   "a late night",
+   0,
+   2,
+   "spacerock",
+   "Listen to the repetitive drone."
+  ],
+  "tracks": [
+   "You Shouldn't Do That",
+   "Master of the Universe"
+  ],
+  "conf": "medium",
+  "why": "Representative Psychedelic Space Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Warrior on the Edge of Time",
+   "Hawkwind",
+   1975,
+   "energetic",
+   "rock",
+   "Hawkwind's Michael Moorcock-inspired album.",
+   "a dark night",
+   0,
+   2,
+   "spacerock",
+   "Notice the spoken science-fiction poems."
+  ],
+  "tracks": [
+   "Assault and Battery",
+   "Magnu"
+  ],
+  "conf": "medium",
+  "why": "Representative Psychedelic Space Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Doremi Fasol Latido",
+   "Hawkwind",
+   1972,
+   "energetic",
+   "rock",
+   "Hawkwind's heavy album with Lemmy on bass.",
+   "a night drive",
+   0,
+   2,
+   "spacerock",
+   "Listen to Lemmy's bass."
+  ],
+  "tracks": [
+   "Brainstorm",
+   "Space Is Deep"
+  ],
+  "conf": "medium",
+  "why": "Representative Psychedelic Space Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Angel's Egg",
+   "Gong",
+   1973,
+   "dreamy",
+   "rock",
+   "Part of Gong's Radio Gnome trilogy.",
+   "a late night",
+   0,
+   2,
+   "spacerock jazzrock",
+   "Notice the whimsical mythology."
+  ],
+  "tracks": [
+   "I Never Glid Before",
+   "Flute Salad"
+  ],
+  "conf": "medium",
+  "why": "Representative Psychedelic Space Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Flying Teapot",
+   "Gong",
+   1973,
+   "dreamy",
+   "rock",
+   "First part of Gong's Radio Gnome trilogy.",
+   "a playful evening",
+   0,
+   2,
+   "spacerock",
+   "Follow the strange story."
+  ],
+  "tracks": [
+   "Flying Teapot",
+   "Radio Gnome Invisible"
+  ],
+  "conf": "medium",
+  "why": "Representative Psychedelic Space Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Perfect Prescription",
+   "Spacemen 3",
+   1987,
+   "dreamy",
+   "rock",
+   "Spacemen 3's concept album about a drug trip.",
+   "a late night",
+   1,
+   2,
+   "spacerock",
+   "Listen to the slow drones."
+  ],
+  "tracks": [
+   "Take Me to the Other Side",
+   "Walkin' with Jesus"
+  ],
+  "conf": "high",
+  "why": "Representative Psychedelic Space Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Lazer Guided Melodies",
+   "Spiritualized",
+   1992,
+   "dreamy",
+   "rock",
+   "Jason Pierce's first Spiritualized album.",
+   "a late-night drive",
+   0,
+   2,
+   "spacerock",
+   "Notice the layered drones."
+  ],
+  "tracks": [
+   "Run",
+   "Shine a Light"
+  ],
+  "conf": "medium",
+  "why": "Representative Psychedelic Space Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Pure Phase",
+   "Spiritualized",
+   1995,
+   "dreamy",
+   "rock",
+   "Spiritualized's double-mixed, orchestral album.",
+   "a late night",
+   0,
+   2,
+   "spacerock",
+   "Listen to the two mixes playing together."
+  ],
+  "tracks": [
+   "Medication",
+   "Let It Flow"
+  ],
+  "conf": "medium",
+  "why": "Representative Psychedelic Space Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "A Saucerful of Secrets",
+   "Pink Floyd",
+   1968,
+   "dreamy",
+   "rock",
+   "Pink Floyd's transition album after Syd Barrett.",
+   "a late night",
+   0,
+   2,
+   "spacerock psych",
+   "Notice the long title suite."
+  ],
+  "tracks": [
+   "Set the Controls for the Heart of the Sun",
+   "Let There Be More Light"
+  ],
+  "conf": "high",
+  "why": "Representative Psychedelic Space Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Rhythms from a Cosmic Sky",
+   "Earthless",
+   2007,
+   "energetic",
+   "rock",
+   "San Diego trio's long instrumental space jams.",
+   "a long drive",
+   0,
+   2,
+   "spacerock",
+   "Listen to the long guitar solos."
+  ],
+  "tracks": [
+   "Godspeed",
+   "Sonic Prayer"
+  ],
+  "conf": "medium",
+  "why": "Representative Psychedelic Space Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "A Gilded Eternity",
+   "Loop",
+   1990,
+   "moody",
+   "rock",
+   "Loop's hypnotic, droning space rock.",
+   "a late night",
+   0,
+   2,
+   "spacerock",
+   "Notice the repetitive riffs."
+  ],
+  "tracks": [
+   "Vapour",
+   "Afterglow"
+  ],
+  "conf": "medium",
+  "why": "Representative Psychedelic Space Rock record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]

@@ -1,0 +1,38 @@
+import re
+import os
+d=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','app')+'/'
+t=open(d+'index.template.html').read()
+lb=open(d+'listen_block.txt').read().rstrip('\n')
+main=open(d+'main.template.js').read()
+assert '/*LISTEN*/' in main
+main=main.replace('/*LISTEN*/', lb)
+open(d+'main.js','w').write(main)
+html=t
+open(d+'index.html','w').write(html)
+al=open(d+'albums.js').read(); gj=open(d+'genres.js').read(); kj=open(d+'keytracks.js').read()
+off=html.replace('<script src="genres.js"></script>', '<script>window.MPG_OFFLINE=true;</script>\n<script>\n'+gj.replace('</script','<\\/script')+'\n</script>')
+off=off.replace('<script src="albums.js"></script>', '<script>\n'+al.replace('</script','<\\/script')+'\n</script>')
+off=off.replace('<script src="keytracks.js"></script>', '<script>\n'+kj.replace('</script','<\\/script')+'\n</script>')
+gl=open(d+'glossary.js').read()
+off=off.replace('<script src="glossary.js"></script>', '<script>\n'+gl.replace('</script','<\\/script')+'\n</script>')
+cl=open(d+'classifications.js').read()
+rel=open(d+'artist_relationships.js').read()
+entities=open(d+'music_history_entities.js').read()
+aprof=open(d+'artist_profiles.js').read()
+ahist=open(d+'album_history.js').read()
+ghist=open(d+'genre_history.js').read()
+off=off.replace('<script src="classifications.js"></script>', '<script>\n'+cl.replace('</script','<\\/script')+'\n</script>')
+off=off.replace('<script src="artist_relationships.js"></script>', '<script>\n'+rel.replace('</script','<\\/script')+'\n</script>')
+off=off.replace('<script src="music_history_entities.js"></script>', '<script>\n'+entities.replace('</script','<\\/script')+'\n</script>')
+off=off.replace('<script src="artist_profiles.js"></script>', '<script>\n'+aprof.replace('</script','<\\/script')+'\n</script>')
+off=off.replace('<script src="album_history.js"></script>', '<script>\n'+ahist.replace('</script','<\\/script')+'\n</script>')
+off=off.replace('<script src="genre_history.js"></script>', '<script>\n'+ghist.replace('</script','<\\/script')+'\n</script>')
+dp=open(d+'deep.js').read()
+sc=open(d+'style_comparisons.js').read()
+off=off.replace('<script src="deep.js"></script>', '<script>\n'+dp.replace('</script','<\\/script')+'\n</script>')
+off=off.replace('<script src="style_comparisons.js"></script>', '<script>\n'+sc.replace('</script','<\\/script')+'\n</script>')
+off=off.replace('<script src="main.js"></script>', '<script>\n'+main.replace('</script','<\\/script')+'\n</script>')
+assert 'src="main.js"' not in off and 'src="classifications.js"' not in off and 'src="artist_relationships.js"' not in off and 'src="music_history_entities.js"' not in off and 'src="artist_profiles.js"' not in off and 'src="album_history.js"' not in off and 'src="genre_history.js"' not in off and 'src="deep.js"' not in off and 'src="style_comparisons.js"' not in off and 'src="glossary.js"' not in off and 'src="albums.js"' not in off and 'src="keytracks.js"' not in off and 'src="genres.js"' not in off
+open(d+'offline-copy.txt','w').write(off)
+open(d+'Music Prompt Generator offline.html','w').write(off)
+print(len(html), len(off))

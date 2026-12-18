@@ -1,0 +1,50 @@
+name: Music Discovery build and regression validation
+
+on:
+  push:
+    branches:
+      - audit/v1.5.0-baseline
+      - feature/v1.6.0-genre-learning-recommendations
+      - feature/album-overview-release-history
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: npm install
+      - name: Run production build
+        run: npm run build
+      - name: Run regression tests
+        run: npm test
+      - name: Assemble downloadable candidate package
+        run: |
+          mkdir -p dist
+          zip -r "$RUNNER_TEMP/Music-Discovery-v1.6.0-candidate.zip" . \
+            -x "./.git/*" "./node_modules/*" "./dist/*"
+          cp "$RUNNER_TEMP/Music-Discovery-v1.6.0-candidate.zip" dist/
+          cp "app/Music Prompt Generator offline.html" dist/
+      - name: Upload downloadable candidate
+        uses: actions/upload-artifact@v4
+        with:
+          name: Music-Discovery-v1.6.0-candidate
+          path: dist/*
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,74 @@
+[
+ {
+  "key": "The Velvet Underground & Nico|The Velvet Underground",
+  "styles": "artrock proto",
+  "conf": "high",
+  "why": "Fits Proto-Punk; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Loaded|The Velvet Underground",
+  "styles": "classic artrock proto",
+  "conf": "high",
+  "why": "Fits Proto-Punk; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "The Velvet Underground|The Velvet Underground",
+  "styles": "artrock proto",
+  "conf": "high",
+  "why": "Fits Proto-Punk; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Suicide|Suicide",
+  "styles": "pioneer ebm proto",
+  "conf": "high",
+  "why": "Fits Proto-Punk; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Vincebus Eruptum|Blue Cheer",
+  "styles": "heavypsy proto",
+  "conf": "medium",
+  "why": "Fits Proto-Punk; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Parallel Lines|Blondie",
+  "styles": "synth poprock nwave",
+  "conf": "high",
+  "why": "Fits New Wave; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Entertainment!|Gang of Four",
+  "styles": "post artpunk dpunk",
+  "conf": "high",
+  "why": "Fits Art Punk, Dance-Punk; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Brand New Eyes|Paramore",
+  "styles": "anthememo poppunk",
+  "conf": "high",
+  "why": "Fits Pop Punk; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]

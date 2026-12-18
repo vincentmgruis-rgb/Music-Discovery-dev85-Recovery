@@ -1,0 +1,25 @@
+const fs=require('fs'),assert=require('assert');
+const read=p=>fs.readFileSync(p,'utf8');
+const main=read('app/main.js'),template=read('app/main.template.js'),html=read('app/index.template.html'),builder=read('scripts/build.py'),offline=read('app/offline-copy.txt');
+const gh=JSON.parse(read('data/genre_history.json'));
+const ah=JSON.parse(read('data/album_history.json'));
+const rel=JSON.parse(read('data/artist_relationships.json'));
+const artists=JSON.parse(read('data/artist_profiles.json'));
+assert(main.includes('function genreHistoricalResearchHtml(g)')&&template.includes('function genreHistoricalResearchHtml(g)'), 'genre research renderer is present in both generated and source templates');
+assert(main.includes('deepGenreHtml(g)+genreHistoricalResearchHtml(g)'), 'genre pages integrate sourced historical research');
+assert(main.includes('Comparative listening · where to go next')&&main.includes('editorial cross-genre listening suggestions'), 'genre histories offer clearly qualified cross-genre album recommendations');
+assert(html.includes('src="genre_history.js"'), 'genre history dataset is loaded');
+assert(builder.includes('genre_history.js')&&offline.includes('window.MPG_GENRE_HISTORY'), 'offline build embeds genre research data');
+assert(gh.length>=6, 'six genre histories are curated');
+for(const x of gh){assert(x.genre&&x.context&&x.connections&&x.listen&&x.timeline.length>=3&&x.sources.length>=2, 'complete genre research entry: '+x.genre);for(const s of x.sources)assert(/^https:\/\//.test(s.url),'secure source URL');}
+assert(artists.length>=8, 'artist biography coverage expanded to at least eight sourced profiles');
+for(const x of artists)assert(x.artist&&x.bio&&x.origin&&x.activeYears&&x.sources.length,'artist profile is sourced: '+x.artist);
+assert(ah.some(x=>x.title==='Bitches Brew'&&x.sources.some(s=>s.url.includes('milesdavis.com'))),'Bitches Brew history added');
+assert(ah.some(x=>x.title==='Low'&&x.sources.some(s=>s.url.includes('davidbowie.com'))),'Low history added');
+assert(ah.some(x=>x.title==='Doolittle'&&x.sources.some(s=>s.url.includes('wbur.org'))),'Doolittle history added');
+for(const x of rel)assert(x.from&&x.to&&x.type&&x.sourceUrl,'relationship has source and endpoints');
+assert(rel.some(x=>x.from==='Kraftwerk'&&x.to==='Juan Atkins'),'Kraftwerk–Juan Atkins influence documented');
+assert(rel.some(x=>x.from==='Chicago House'&&x.to==='Derrick May'),'Chicago house–Derrick May cross-scene influence documented');
+assert(rel.some(x=>x.from==='Frankie Knuckles'&&x.type==='movement'&&x.targetCode==='house'),'Frankie Knuckles movement connection documented');
+assert(rel.some(x=>x.from==='Juan Atkins'&&x.type==='movement'&&x.targetCode==='techno'),'Juan Atkins movement connection documented');
+console.log(`dev.18 research checks passed: ${artists.length} artist profiles, ${gh.length} genre histories, ${ah.length} album histories, ${rel.length} sourced relationships.`);

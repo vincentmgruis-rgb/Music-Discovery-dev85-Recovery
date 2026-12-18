@@ -1,0 +1,1853 @@
+[
+ {
+  "row": [
+   "Wheels of Steel",
+   "Saxon",
+   1980,
+   "energetic",
+   "metal",
+   "Saxon's NWOBHM breakthrough of biker anthems.",
+   "a road trip",
+   1,
+   2,
+   "heavy",
+   "Listen to the chugging riff of the title song."
+  ],
+  "tracks": [
+   "Wheels of Steel",
+   "747 (Strangers in the Night)"
+  ],
+  "conf": "high",
+  "why": "Representative Heavy Metal & NWOBHM record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Screaming for Vengeance",
+   "Judas Priest",
+   1982,
+   "energetic",
+   "metal",
+   "Judas Priest's fast, polished American breakthrough.",
+   "a workout",
+   1,
+   2,
+   "heavy",
+   "Notice Rob Halford's screams."
+  ],
+  "tracks": [
+   "The Hellion / Electric Eye",
+   "You've Got Another Thing Comin'"
+  ],
+  "conf": "high",
+  "why": "Representative Heavy Metal & NWOBHM record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Dopesick",
+   "Eyehategod",
+   1996,
+   "moody",
+   "metal",
+   "Eyehategod's harshest, most feedback-heavy album.",
+   "a loud, dark night",
+   0,
+   2,
+   "sludge",
+   "Listen to the feedback and broken rhythms."
+  ],
+  "tracks": [
+   "My Name Is God (I Hate You)",
+   "Dixie Whiskey"
+  ],
+  "conf": "medium",
+  "why": "Representative Sludge record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Salvation",
+   "Cult of Luna",
+   2004,
+   "moody",
+   "metal",
+   "Cult of Luna's slower, more patient album.",
+   "a long evening",
+   0,
+   3,
+   "postm",
+   "Notice how slowly the songs unfold."
+  ],
+  "tracks": [
+   "Leave Me Here",
+   "Echoes"
+  ],
+  "conf": "medium",
+  "why": "Representative Post-Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Silver",
+   "Jesu",
+   2006,
+   "dreamy",
+   "metal",
+   "Jesu's brighter, melodic doomgaze EP.",
+   "a grey morning",
+   0,
+   1,
+   "gaze",
+   "Listen to the warm, slow distortion."
+  ],
+  "tracks": [
+   "Silver",
+   "Star"
+  ],
+  "conf": "medium",
+  "why": "Representative Blackgaze & Doomgaze record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "You Fail Me",
+   "Converge",
+   2004,
+   "energetic",
+   "metal",
+   "Converge's darker, slower follow-up to Jane Doe.",
+   "a dark afternoon",
+   0,
+   2,
+   "core",
+   "Notice the slower, heavier songs."
+  ],
+  "tracks": [
+   "Last Light",
+   "Eagles Become Vultures"
+  ],
+  "conf": "high",
+  "why": "Representative Metalcore & Mathcore record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Axe to Fall",
+   "Converge",
+   2009,
+   "energetic",
+   "metal",
+   "Converge's guest-heavy, ferocious album.",
+   "a workout",
+   0,
+   2,
+   "core",
+   "Listen to the speed and chaos."
+  ],
+  "tracks": [
+   "Dark Horse",
+   "Axe to Fall"
+  ],
+  "conf": "medium",
+  "why": "Representative Metalcore & Mathcore record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "American Nervoso",
+   "Botch",
+   1998,
+   "energetic",
+   "metal",
+   "Tacoma band's mathcore debut.",
+   "a chaotic afternoon",
+   0,
+   2,
+   "core",
+   "Notice the odd time signatures."
+  ],
+  "tracks": [
+   "Hutton's Great Heat Engine",
+   "Dali's Praying Mantis"
+  ],
+  "conf": "medium",
+  "why": "Representative Metalcore & Mathcore record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Ire Works",
+   "The Dillinger Escape Plan",
+   2007,
+   "energetic",
+   "metal",
+   "Dillinger adds electronics and melody to mathcore.",
+   "a workout",
+   0,
+   2,
+   "core",
+   "Notice the glitch electronics."
+  ],
+  "tracks": [
+   "Milk Lizard",
+   "Black Bubblegum"
+  ],
+  "conf": "medium",
+  "why": "Representative Metalcore & Mathcore record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The End of Heartache",
+   "Killswitch Engage",
+   2004,
+   "energetic",
+   "metal",
+   "Massachusetts band's melodic metalcore.",
+   "a workout",
+   0,
+   2,
+   "core",
+   "Listen to the sung choruses after screamed verses."
+  ],
+  "tracks": [
+   "Rose of Sharyn",
+   "The End of Heartache"
+  ],
+  "conf": "high",
+  "why": "Representative Metalcore & Mathcore record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Tear from the Red",
+   "Poison the Well",
+   2002,
+   "energetic",
+   "metal",
+   "Florida band's emotional metalcore.",
+   "a drive",
+   0,
+   2,
+   "core",
+   "Notice the mix of melody and heaviness."
+  ],
+  "tracks": [
+   "Botchla",
+   "Rings from Corona"
+  ],
+  "conf": "low",
+  "why": "Representative Metalcore & Mathcore record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "A Different Shade of Blue",
+   "Knocked Loose",
+   2019,
+   "energetic",
+   "metal",
+   "Kentucky band's crushing metallic hardcore.",
+   "a gym session",
+   0,
+   2,
+   "core",
+   "Notice the breakdowns."
+  ],
+  "tracks": [
+   "Mistakes Like Fractures",
+   "A Serpent's Touch"
+  ],
+  "conf": "medium",
+  "why": "Representative Metalcore & Mathcore record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Lost Forever // Lost Together",
+   "Architects",
+   2014,
+   "energetic",
+   "metal",
+   "Brighton band's politically charged metalcore.",
+   "a workout",
+   0,
+   2,
+   "core",
+   "Listen to the djent-style riffs."
+  ],
+  "tracks": [
+   "Gravedigger",
+   "Naysayer"
+  ],
+  "conf": "medium",
+  "why": "Representative Metalcore & Mathcore record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "They're Only Chasing Safety",
+   "Underoath",
+   2004,
+   "energetic",
+   "metal",
+   "Florida band's breakthrough screamo-metalcore.",
+   "a drive",
+   0,
+   2,
+   "core anthememo",
+   "Notice the switch between screams and singing."
+  ],
+  "tracks": [
+   "Reinventing Your Exit",
+   "It's Dangerous Business Walking Out Your Front Door"
+  ],
+  "conf": "medium",
+  "why": "Representative Metalcore & Mathcore record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Adrenaline",
+   "Deftones",
+   1995,
+   "energetic",
+   "metal",
+   "Deftones' raw, heavy 1995 debut album.",
+   "a loud afternoon",
+   0,
+   2,
+   "altmetal",
+   "Notice Chino Moreno's whisper-to-scream vocals."
+  ],
+  "tracks": [
+   "7 Words",
+   "Bored"
+  ],
+  "conf": "medium",
+  "why": "Representative Alt & Nu Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Deftones",
+   "Deftones",
+   2003,
+   "moody",
+   "metal",
+   "Deftones' heavy, moody self-titled album.",
+   "a late night",
+   0,
+   2,
+   "altmetal",
+   "Listen to the dreamy heaviness."
+  ],
+  "tracks": [
+   "Minerva",
+   "Hexagram"
+  ],
+  "conf": "medium",
+  "why": "Representative Alt & Nu Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Diamond Eyes",
+   "Deftones",
+   2010,
+   "dreamy",
+   "metal",
+   "Deftones' hopeful, heavy comeback.",
+   "a night drive",
+   1,
+   2,
+   "altmetal",
+   "Notice the mix of heavy and dreamy."
+  ],
+  "tracks": [
+   "Diamond Eyes",
+   "Sextape",
+   "Rocket Skates"
+  ],
+  "conf": "high",
+  "why": "Representative Alt & Nu Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Mezmerize",
+   "System of a Down",
+   2005,
+   "energetic",
+   "metal",
+   "SOAD's political, theatrical fourth album.",
+   "a workout",
+   0,
+   2,
+   "altmetal",
+   "Listen to the sudden style changes."
+  ],
+  "tracks": [
+   "B.Y.O.B.",
+   "Question!"
+  ],
+  "conf": "high",
+  "why": "Representative Alt & Nu Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Korn",
+   "Korn",
+   1994,
+   "moody",
+   "metal",
+   "Korn's dark debut that launched nu metal.",
+   "a dark afternoon",
+   1,
+   2,
+   "altmetal",
+   "Notice the down-tuned guitars."
+  ],
+  "tracks": [
+   "Blind",
+   "Shoots and Ladders"
+  ],
+  "conf": "high",
+  "why": "Representative Alt & Nu Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Follow the Leader",
+   "Korn",
+   1998,
+   "energetic",
+   "metal",
+   "Korn's hip-hop-tinged hit album.",
+   "a workout",
+   0,
+   2,
+   "altmetal",
+   "Listen to the hip-hop rhythms."
+  ],
+  "tracks": [
+   "Freak on a Leash",
+   "Got the Life"
+  ],
+  "conf": "high",
+  "why": "Representative Alt & Nu Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Hybrid Theory",
+   "Linkin Park",
+   2000,
+   "energetic",
+   "metal",
+   "Linkin Park's huge rap-rock debut.",
+   "a workout",
+   1,
+   2,
+   "altmetal",
+   "Notice the rapping and singing together."
+  ],
+  "tracks": [
+   "In the End",
+   "Papercut",
+   "Crawling"
+  ],
+  "conf": "high",
+  "why": "Representative Alt & Nu Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Slipknot",
+   "Slipknot",
+   1999,
+   "energetic",
+   "metal",
+   "Iowa nine-piece's chaotic debut.",
+   "a loud workout",
+   0,
+   2,
+   "altmetal",
+   "Listen to the extra percussion."
+  ],
+  "tracks": [
+   "Wait and Bleed",
+   "Surfacing"
+  ],
+  "conf": "high",
+  "why": "Representative Alt & Nu Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Iowa",
+   "Slipknot",
+   2001,
+   "energetic",
+   "metal",
+   "Slipknot's heaviest, darkest album.",
+   "a loud night",
+   0,
+   2,
+   "altmetal",
+   "Notice the extreme heaviness."
+  ],
+  "tracks": [
+   "Left Behind",
+   "My Plague"
+  ],
+  "conf": "medium",
+  "why": "Representative Alt & Nu Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Viva Emptiness",
+   "Katatonia",
+   2003,
+   "moody",
+   "metal",
+   "Katatonia's dark, melodic alt-metal.",
+   "a grey day",
+   0,
+   2,
+   "altmetal",
+   "Listen to the melancholy melodies."
+  ],
+  "tracks": [
+   "Ghost of the Sun",
+   "Criminals"
+  ],
+  "conf": "medium",
+  "why": "Representative Alt & Nu Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Antenna",
+   "Cave In",
+   2003,
+   "dreamy",
+   "metal",
+   "Cave In's spacey major-label rock album.",
+   "a drive",
+   0,
+   2,
+   "altmetal",
+   "Notice the space-rock influence."
+  ],
+  "tracks": [
+   "Anchor",
+   "Inspire"
+  ],
+  "conf": "medium",
+  "why": "Representative Alt & Nu Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Meantime",
+   "Helmet",
+   1992,
+   "energetic",
+   "metal",
+   "Helmet's precise, staccato noise-metal.",
+   "a workout",
+   1,
+   2,
+   "altmetal",
+   "Listen to the stop-start riffs."
+  ],
+  "tracks": [
+   "Unsung",
+   "In the Meantime"
+  ],
+  "conf": "high",
+  "why": "Representative Alt & Nu Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Make Yourself",
+   "Incubus",
+   1999,
+   "energetic",
+   "metal",
+   "Incubus's melodic, funky breakthrough.",
+   "a drive",
+   0,
+   2,
+   "altmetal",
+   "Notice the DJ scratches."
+  ],
+  "tracks": [
+   "Drive",
+   "Pardon Me"
+  ],
+  "conf": "medium",
+  "why": "Representative Alt & Nu Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Mind Is a Terrible Thing to Taste",
+   "Ministry",
+   1989,
+   "energetic",
+   "metal",
+   "Ministry's furious thrash-industrial album.",
+   "a loud workout",
+   1,
+   2,
+   "indust",
+   "Notice the samples and pounding drums."
+  ],
+  "tracks": [
+   "Thieves",
+   "Burning Inside"
+  ],
+  "conf": "high",
+  "why": "Representative Industrial Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Broken",
+   "Nine Inch Nails",
+   1992,
+   "energetic",
+   "metal",
+   "Nine Inch Nails' short, furious 1992 EP.",
+   "a short, loud drive",
+   0,
+   1,
+   "indust",
+   "Listen to the distortion."
+  ],
+  "tracks": [
+   "Wish",
+   "Happiness in Slavery"
+  ],
+  "conf": "high",
+  "why": "Representative Industrial Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Fragile",
+   "Nine Inch Nails",
+   1999,
+   "moody",
+   "metal",
+   "Trent Reznor's sprawling double album.",
+   "a long night",
+   0,
+   3,
+   "indust",
+   "Notice the quiet instrumentals between loud songs."
+  ],
+  "tracks": [
+   "We're in This Together",
+   "The Day the World Went Away"
+  ],
+  "conf": "high",
+  "why": "Representative Industrial Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Obsolete",
+   "Fear Factory",
+   1998,
+   "energetic",
+   "metal",
+   "Fear Factory's sci-fi concept album.",
+   "a workout",
+   0,
+   2,
+   "indust",
+   "Listen to the machine-like drums."
+  ],
+  "tracks": [
+   "Shock",
+   "Resurrection"
+  ],
+  "conf": "medium",
+  "why": "Representative Industrial Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Herzeleid",
+   "Rammstein",
+   1995,
+   "energetic",
+   "metal",
+   "Rammstein's debut of German industrial metal.",
+   "a workout",
+   0,
+   2,
+   "indust",
+   "Notice the deep German vocals."
+  ],
+  "tracks": [
+   "Du riechst so gut",
+   "Asche zu Asche"
+  ],
+  "conf": "medium",
+  "why": "Representative Industrial Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Reise, Reise",
+   "Rammstein",
+   2004,
+   "energetic",
+   "metal",
+   "Rammstein's theatrical fourth album.",
+   "a loud night",
+   0,
+   2,
+   "indust",
+   "Listen to the choirs and theatrics."
+  ],
+  "tracks": [
+   "Mein Teil",
+   "Amerika"
+  ],
+  "conf": "medium",
+  "why": "Representative Industrial Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Angst",
+   "KMFDM",
+   1993,
+   "energetic",
+   "metal",
+   "KMFDM's guitar-heavy industrial.",
+   "a workout",
+   0,
+   2,
+   "indust",
+   "Notice the guitar riffs and samples."
+  ],
+  "tracks": [
+   "A Drug Against War",
+   "Light"
+  ],
+  "conf": "medium",
+  "why": "Representative Industrial Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Mechanical Animals",
+   "Marilyn Manson",
+   1998,
+   "moody",
+   "metal",
+   "Marilyn Manson's glam-rock turn.",
+   "a night drive",
+   0,
+   2,
+   "indust glam",
+   "Notice the Bowie influence."
+  ],
+  "tracks": [
+   "The Dope Show",
+   "Rock Is Dead"
+  ],
+  "conf": "medium",
+  "why": "Representative Industrial Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "City",
+   "Strapping Young Lad",
+   1997,
+   "energetic",
+   "metal",
+   "Devin Townsend's extreme, wall-of-sound industrial metal.",
+   "a loud workout",
+   0,
+   2,
+   "indust",
+   "Listen to the dense production."
+  ],
+  "tracks": [
+   "All Hail the New Flesh",
+   "Detox"
+  ],
+  "conf": "medium",
+  "why": "Representative Industrial Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Walls of Jericho",
+   "Helloween",
+   1985,
+   "energetic",
+   "metal",
+   "Helloween's speed-metal debut that shaped power metal.",
+   "a workout",
+   1,
+   2,
+   "power",
+   "Notice the fast double-bass drums."
+  ],
+  "tracks": [
+   "Ride the Sky",
+   "How Many Tears"
+  ],
+  "conf": "high",
+  "why": "Representative Power & Symphonic Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Imaginations from the Other Side",
+   "Blind Guardian",
+   1995,
+   "energetic",
+   "metal",
+   "Blind Guardian's fantasy-themed album.",
+   "a long evening",
+   1,
+   2,
+   "power",
+   "Listen to the choir-like vocals."
+  ],
+  "tracks": [
+   "Imaginations from the Other Side",
+   "Bright Eyes"
+  ],
+  "conf": "high",
+  "why": "Representative Power & Symphonic Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Somewhere Far Beyond",
+   "Blind Guardian",
+   1992,
+   "energetic",
+   "metal",
+   "Blind Guardian's Tolkien-tinged album with The Bard's Song.",
+   "a fantasy evening",
+   0,
+   2,
+   "power",
+   "Notice the acoustic Bard's Song."
+  ],
+  "tracks": [
+   "The Bard's Song – In the Forest",
+   "Time What Is Time"
+  ],
+  "conf": "medium",
+  "why": "Representative Power & Symphonic Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Wishmaster",
+   "Nightwish",
+   2000,
+   "energetic",
+   "metal",
+   "Nightwish's operatic symphonic metal.",
+   "an epic evening",
+   0,
+   2,
+   "power",
+   "Listen to Tarja Turunen's opera voice."
+  ],
+  "tracks": [
+   "Wishmaster",
+   "She Is My Sin"
+  ],
+  "conf": "medium",
+  "why": "Representative Power & Symphonic Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Episode",
+   "Stratovarius",
+   1996,
+   "energetic",
+   "metal",
+   "Finnish band's neo-classical power metal.",
+   "a workout",
+   0,
+   2,
+   "power",
+   "Listen to the neo-classical solos."
+  ],
+  "tracks": [
+   "Father Time",
+   "Speed of Light"
+  ],
+  "conf": "medium",
+  "why": "Representative Power & Symphonic Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Land of the Free",
+   "Gamma Ray",
+   1995,
+   "energetic",
+   "metal",
+   "Kai Hansen's band's concept album.",
+   "a road trip",
+   0,
+   2,
+   "power",
+   "Listen to the fast choruses."
+  ],
+  "tracks": [
+   "Rebellion in Dreamland",
+   "Man on a Mission"
+  ],
+  "conf": "medium",
+  "why": "Representative Power & Symphonic Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Divine Conspiracy",
+   "Epica",
+   2007,
+   "energetic",
+   "metal",
+   "Dutch band's grand symphonic metal.",
+   "an epic evening",
+   0,
+   3,
+   "power",
+   "Listen to the orchestra and choir."
+  ],
+  "tracks": [
+   "Never Enough",
+   "Cry for the Moon"
+  ],
+  "conf": "low",
+  "why": "Representative Power & Symphonic Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Art of War",
+   "Sabaton",
+   2008,
+   "energetic",
+   "metal",
+   "Swedish band's history-themed power metal.",
+   "a workout",
+   0,
+   2,
+   "power",
+   "Listen to the war-history lyrics."
+  ],
+  "tracks": [
+   "Ghost Division",
+   "40:1"
+  ],
+  "conf": "medium",
+  "why": "Representative Power & Symphonic Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Angels Cry",
+   "Angra",
+   1993,
+   "energetic",
+   "metal",
+   "Brazilian band's classical-influenced debut.",
+   "a workout",
+   0,
+   2,
+   "power",
+   "Notice the classical influences."
+  ],
+  "tracks": [
+   "Carry On",
+   "Angels Cry"
+  ],
+  "conf": "medium",
+  "why": "Representative Power & Symphonic Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Serpent & the Sphere",
+   "Agalloch",
+   2014,
+   "dreamy",
+   "metal",
+   "Agalloch's final, cosmic album.",
+   "a starry night",
+   0,
+   2,
+   "folkm",
+   "Notice the acoustic interludes."
+  ],
+  "tracks": [
+   "Celestial Effigy",
+   "Plateau of the Ages"
+  ],
+  "conf": "low",
+  "why": "Representative Folk & Atmospheric Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Roads to the North",
+   "Panopticon",
+   2014,
+   "moody",
+   "metal",
+   "Panopticon's bluegrass-tinged black metal.",
+   "a cold walk",
+   0,
+   2,
+   "folkm black",
+   "Listen to the banjo and fiddle."
+  ],
+  "tracks": [
+   "The Long Road",
+   "Where Mountains Pierce the Sky"
+  ],
+  "conf": "medium",
+  "why": "Representative Folk & Atmospheric Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Spirit",
+   "Eluveitie",
+   2006,
+   "energetic",
+   "metal",
+   "Swiss band's Celtic folk metal.",
+   "a festival",
+   0,
+   2,
+   "folkm",
+   "Notice the hurdy-gurdy and pipes."
+  ],
+  "tracks": [
+   "Uis Elveti",
+   "Of Fire, Wind & Wisdom"
+  ],
+  "conf": "low",
+  "why": "Representative Folk & Atmospheric Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Gathering Wilderness",
+   "Primordial",
+   2005,
+   "moody",
+   "metal",
+   "Irish band's epic, mournful pagan metal.",
+   "a stormy evening",
+   0,
+   2,
+   "folkm",
+   "Listen to Alan Averill's voice."
+  ],
+  "tracks": [
+   "The Coffin Ships",
+   "The Golden Spiral"
+  ],
+  "conf": "medium",
+  "why": "Representative Folk & Atmospheric Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Verisäkeet",
+   "Moonsorrow",
+   2005,
+   "energetic",
+   "metal",
+   "Finnish band's long, epic pagan metal.",
+   "a long evening",
+   0,
+   3,
+   "folkm",
+   "Notice the very long songs."
+  ],
+  "tracks": [
+   "Pimeä",
+   "Kaiku"
+  ],
+  "conf": "low",
+  "why": "Representative Folk & Atmospheric Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "1184",
+   "Windir",
+   2001,
+   "moody",
+   "metal",
+   "Norwegian band's folk-tinged black metal.",
+   "a cold night",
+   0,
+   2,
+   "folkm black",
+   "Notice the folk melodies."
+  ],
+  "tracks": [
+   "Journey to the End",
+   "Todeswalzer"
+  ],
+  "conf": "low",
+  "why": "Representative Folk & Atmospheric Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Autumn Aurora",
+   "Drudkh",
+   2004,
+   "dreamy",
+   "metal",
+   "Ukrainian band's atmospheric, autumnal black metal.",
+   "an autumn walk",
+   0,
+   2,
+   "folkm black",
+   "Listen to the long, slow melodies."
+  ],
+  "tracks": [
+   "Fading",
+   "Summoning the Rain"
+  ],
+  "conf": "medium",
+  "why": "Representative Folk & Atmospheric Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Aura",
+   "Saor",
+   2014,
+   "dreamy",
+   "metal",
+   "Scottish one-man atmospheric folk metal.",
+   "a misty walk",
+   0,
+   2,
+   "folkm",
+   "Listen to the pipes and long builds."
+  ],
+  "tracks": [
+   "Aura",
+   "Children of the Mist"
+  ],
+  "conf": "low",
+  "why": "Representative Folk & Atmospheric Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Spirit of the Forest",
+   "Korpiklaani",
+   2003,
+   "energetic",
+   "metal",
+   "Finnish band's drinking-song folk metal.",
+   "a party",
+   0,
+   2,
+   "folkm",
+   "Notice the accordion."
+  ],
+  "tracks": [
+   "Wooden Pints",
+   "Spirit of the Forest"
+  ],
+  "conf": "low",
+  "why": "Representative Folk & Atmospheric Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Pentastar: In the Style of Demons",
+   "Earth",
+   1996,
+   "moody",
+   "metal",
+   "Earth's riff-based rock album.",
+   "a dark afternoon",
+   0,
+   2,
+   "dronem",
+   "Listen to the slow riffs."
+  ],
+  "tracks": [
+   "Tallahassee",
+   "Crooked Axis for String Quartet"
+  ],
+  "conf": "low",
+  "why": "Representative Drone Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "White1",
+   "Sunn O)))",
+   2003,
+   "dreamy",
+   "metal",
+   "Sunn O)))'s first White album with spoken word.",
+   "a dark night",
+   0,
+   2,
+   "dronem",
+   "Notice the spoken-word piece."
+  ],
+  "tracks": [
+   "My Wall",
+   "The Gates of Ballard"
+  ],
+  "conf": "medium",
+  "why": "Representative Drone Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "White2",
+   "Sunn O)))",
+   2004,
+   "dreamy",
+   "metal",
+   "Sunn O)))'s darker second White album.",
+   "a late night",
+   0,
+   2,
+   "dronem",
+   "Listen to the deep, slow drones."
+  ],
+  "tracks": [
+   "Hell-O)))-Ween",
+   "bassAliens"
+  ],
+  "conf": "medium",
+  "why": "Representative Drone Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Kannon",
+   "Sunn O)))",
+   2015,
+   "moody",
+   "metal",
+   "Sunn O)))'s short, three-part album.",
+   "a dark evening",
+   0,
+   1,
+   "dronem",
+   "Notice Attila Csihar's chanting."
+  ],
+  "tracks": [
+   "Kannon 1",
+   "Kannon 2"
+  ],
+  "conf": "low",
+  "why": "Representative Drone Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Amplifier Worship",
+   "Boris",
+   1998,
+   "energetic",
+   "metal",
+   "Boris's heavy, droning early album.",
+   "a loud afternoon",
+   0,
+   2,
+   "dronem",
+   "Notice the huge amplifiers."
+  ],
+  "tracks": [
+   "Huge",
+   "Kuruimizu"
+  ],
+  "conf": "low",
+  "why": "Representative Drone Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Khanate",
+   "Khanate",
+   2001,
+   "moody",
+   "metal",
+   "Ultra-slow, terrifying drone-doom.",
+   "a dark night",
+   0,
+   2,
+   "dronem",
+   "Listen to the silence between notes."
+  ],
+  "tracks": [
+   "Pieces of Quiet",
+   "Skin Coat"
+  ],
+  "conf": "low",
+  "why": "Representative Drone Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Touched",
+   "Nadja",
+   2007,
+   "dreamy",
+   "metal",
+   "Toronto duo's shoegaze-drone.",
+   "a grey afternoon",
+   0,
+   2,
+   "dronem gaze",
+   "Listen to the fuzzy haze."
+  ],
+  "tracks": [
+   "Mutagen",
+   "Incubation"
+  ],
+  "conf": "low",
+  "why": "Representative Drone Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Paso Inferior",
+   "Corrupted",
+   1997,
+   "moody",
+   "metal",
+   "Japanese band's long, slow sludge-drone.",
+   "a dark night",
+   0,
+   1,
+   "dronem",
+   "Notice the minimal, slow movement."
+  ],
+  "tracks": [
+   "Paso Inferior"
+  ],
+  "conf": "low",
+  "why": "Representative Drone Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "I Have Fought Against It, But I Can't Any Longer.",
+   "The Body",
+   2018,
+   "moody",
+   "metal",
+   "Portland duo's noisy, electronic doom.",
+   "a dark night",
+   0,
+   2,
+   "dronem indust",
+   "Listen to the electronic noise."
+  ],
+  "tracks": [
+   "The Last Form of Loving",
+   "Off Script"
+  ],
+  "conf": "low",
+  "why": "Representative Drone Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Introduce Yourself",
+   "Faith No More",
+   1987,
+   "energetic",
+   "metal",
+   "Faith No More's second album with Chuck Mosley.",
+   "a party",
+   0,
+   2,
+   "funkmetal",
+   "Listen to the funky bass."
+  ],
+  "tracks": [
+   "We Care a Lot",
+   "Introduce Yourself"
+  ],
+  "conf": "medium",
+  "why": "Representative Funk Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "King for a Day... Fool for a Lifetime",
+   "Faith No More",
+   1995,
+   "energetic",
+   "metal",
+   "Faith No More's genre-hopping fifth album.",
+   "an afternoon",
+   0,
+   2,
+   "funkmetal",
+   "Notice how styles change from song to song."
+  ],
+  "tracks": [
+   "Evidence",
+   "Digging the Grave",
+   "Ashes to Ashes"
+  ],
+  "conf": "medium",
+  "why": "Representative Funk Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Pork Soda",
+   "Primus",
+   1993,
+   "moody",
+   "metal",
+   "Primus's darker third album.",
+   "a strange afternoon",
+   0,
+   2,
+   "funkmetal",
+   "Listen to Les Claypool's bass."
+  ],
+  "tracks": [
+   "My Name Is Mud",
+   "DMV"
+  ],
+  "conf": "high",
+  "why": "Representative Funk Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Tales from the Punchbowl",
+   "Primus",
+   1995,
+   "energetic",
+   "metal",
+   "Primus's playful, silly album.",
+   "a party",
+   0,
+   2,
+   "funkmetal",
+   "Notice the comic stories."
+  ],
+  "tracks": [
+   "Wynona's Big Brown Beaver",
+   "Southbound Pachyderm"
+  ],
+  "conf": "medium",
+  "why": "Representative Funk Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Stain",
+   "Living Colour",
+   1993,
+   "moody",
+   "metal",
+   "Living Colour's darker, heavier third album.",
+   "an evening",
+   0,
+   2,
+   "funkmetal",
+   "Listen to Vernon Reid's guitar."
+  ],
+  "tracks": [
+   "Leave It Alone",
+   "Bi"
+  ],
+  "conf": "medium",
+  "why": "Representative Funk Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Freaky Styley",
+   "Red Hot Chili Peppers",
+   1985,
+   "energetic",
+   "metal",
+   "RHCP's George Clinton-produced funk album.",
+   "a party",
+   0,
+   2,
+   "funkmetal",
+   "Notice the P-Funk influence."
+  ],
+  "tracks": [
+   "Jungle Man",
+   "Hollywood (Africa)"
+  ],
+  "conf": "medium",
+  "why": "Representative Funk Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Uplift Mofo Party Plan",
+   "Red Hot Chili Peppers",
+   1987,
+   "energetic",
+   "metal",
+   "RHCP's only album with the original four-piece.",
+   "a party",
+   0,
+   2,
+   "funkmetal",
+   "Listen to Flea's slap bass."
+  ],
+  "tracks": [
+   "Fight Like a Brave",
+   "Me & My Friends"
+  ],
+  "conf": "medium",
+  "why": "Representative Funk Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Truth and Soul",
+   "Fishbone",
+   1988,
+   "energetic",
+   "metal",
+   "Fishbone's genre-mashing ska-funk-metal.",
+   "a party",
+   0,
+   2,
+   "funkmetal ska",
+   "Notice the horns and metal guitars."
+  ],
+  "tracks": [
+   "Freddie's Dead",
+   "Ma and Pa"
+  ],
+  "conf": "medium",
+  "why": "Representative Funk Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Evil Empire",
+   "Rage Against the Machine",
+   1996,
+   "energetic",
+   "metal",
+   "RATM's second album of political rap-metal.",
+   "a workout",
+   0,
+   2,
+   "funkmetal",
+   "Listen to Tom Morello's guitar effects."
+  ],
+  "tracks": [
+   "Bulls on Parade",
+   "People of the Sun"
+  ],
+  "conf": "high",
+  "why": "Representative Funk Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Battle of Los Angeles",
+   "Rage Against the Machine",
+   1999,
+   "energetic",
+   "metal",
+   "RATM's third album with Guerrilla Radio.",
+   "a workout",
+   0,
+   2,
+   "funkmetal",
+   "Notice the funk grooves."
+  ],
+  "tracks": [
+   "Guerrilla Radio",
+   "Testify",
+   "Sleep Now in the Fire"
+  ],
+  "conf": "high",
+  "why": "Representative Funk Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Harder Than You",
+   "24-7 Spyz",
+   1989,
+   "energetic",
+   "metal",
+   "Bronx band's mix of funk, metal and soul.",
+   "a party",
+   0,
+   2,
+   "funkmetal",
+   "Listen to the funk-metal grooves."
+  ],
+  "tracks": [
+   "Jungle Boogie",
+   "Grandma Dynamite"
+  ],
+  "conf": "low",
+  "why": "Representative Funk Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Plague That Makes Your Booty Move... It's the Infectious Grooves",
+   "Infectious Grooves",
+   1991,
+   "energetic",
+   "metal",
+   "Suicidal Tendencies side project with Robert Trujillo.",
+   "a party",
+   0,
+   2,
+   "funkmetal",
+   "Notice the slap bass."
+  ],
+  "tracks": [
+   "Therapy",
+   "Punk It Up"
+  ],
+  "conf": "low",
+  "why": "Representative Funk Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "In This Life",
+   "Mordred",
+   1991,
+   "energetic",
+   "metal",
+   "San Francisco thrash band adding funk and turntables.",
+   "a workout",
+   0,
+   2,
+   "funkmetal",
+   "Listen to the DJ scratches."
+  ],
+  "tracks": [
+   "In This Life",
+   "Esteem"
+  ],
+  "conf": "low",
+  "why": "Representative Funk Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Mr. Bungle",
+   "Mr. Bungle",
+   1991,
+   "energetic",
+   "metal",
+   "Mike Patton's carnival-like genre chaos.",
+   "a strange afternoon",
+   1,
+   2,
+   "funkmetal",
+   "Notice the circus music."
+  ],
+  "tracks": [
+   "Travolta",
+   "My Ass Is on Fire"
+  ],
+  "conf": "medium",
+  "why": "Representative Funk Metal record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]

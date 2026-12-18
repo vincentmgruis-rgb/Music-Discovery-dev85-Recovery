@@ -1,0 +1,97 @@
+[
+ {
+  "row": [
+   "Mistakes on Purpose",
+   "Girma Bèyènè & Akalé Wubé",
+   2017,
+   "chill",
+   "global",
+   "Ethiopian singer Girma Bèyènè's comeback with French band Akalé Wubé.",
+   "a quiet evening",
+   0,
+   2,
+   "ethio",
+   "Listen to the warm ethio-jazz arrangements."
+  ],
+  "tracks": [
+   "Mistakes on Purpose",
+   "Ené Néñ Bay Manesh"
+  ],
+  "conf": "low",
+  "why": "Representative Ethiopian & Ethio-Jazz record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Éthiopiques, Vol. 5: Tigrigna Music 1970–1975",
+   "Various Artists",
+   1999,
+   "energetic",
+   "global",
+   "1970s pop from Ethiopia's Tigrigna-speaking north.",
+   "an afternoon",
+   0,
+   2,
+   "ethio",
+   "Notice the different rhythms from Amharic songs."
+  ],
+  "tracks": [
+   "Tsehaytu Beraki – Abeba Abeba"
+  ],
+  "conf": "low",
+  "why": "Representative Ethiopian & Ethio-Jazz record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Luzia",
+   "Paco de Lucía",
+   1998,
+   "moody",
+   "global",
+   "Paco de Lucía's album dedicated to his mother.",
+   "an evening",
+   0,
+   2,
+   "flamenco",
+   "Listen to the guitar and his own singing."
+  ],
+  "tracks": [
+   "Luzia",
+   "Me regalo"
+  ],
+  "conf": "medium",
+  "why": "Representative Flamenco & Iberian record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Picasso en mis ojos",
+   "Diego El Cigala",
+   2005,
+   "moody",
+   "global",
+   "Diego El Cigala's flamenco album inspired by Picasso.",
+   "an evening",
+   0,
+   2,
+   "flamenco",
+   "Notice his raspy voice."
+  ],
+  "tracks": [
+   "Picasso en mis ojos",
+   "Corazón loco"
+  ],
+  "conf": "low",
+  "why": "Representative Flamenco & Iberian record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]

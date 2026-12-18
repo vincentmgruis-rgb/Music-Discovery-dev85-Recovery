@@ -1,0 +1,77 @@
+{
+  "release": "1.6.1-dev.82",
+  "date": "2026-12-17",
+  "theme": "Mainstream artist expansion: pop, R&B, hip-hop and alternative rock",
+  "artists": [
+    "Britney Spears",
+    "Ariana Grande",
+    "Katy Perry",
+    "Justin Bieber",
+    "Usher",
+    "Alicia Keys",
+    "Mary J. Blige",
+    "Frank Ocean",
+    "50 Cent",
+    "Travis Scott",
+    "Ed Sheeran",
+    "Foo Fighters"
+  ],
+  "relationships": [
+    {
+      "from": "Britney Spears",
+      "to": "Max Martin",
+      "type": "producer"
+    },
+    {
+      "from": "Ariana Grande",
+      "to": "Max Martin",
+      "type": "producer"
+    },
+    {
+      "from": "Katy Perry",
+      "to": "Max Martin",
+      "type": "producer"
+    },
+    {
+      "from": "Justin Bieber",
+      "to": "Usher",
+      "type": "mentor"
+    },
+    {
+      "from": "Usher",
+      "to": "Alicia Keys",
+      "type": "collaborator"
+    },
+    {
+      "from": "Mary J. Blige",
+      "to": "Dr. Dre",
+      "type": "producer"
+    },
+    {
+      "from": "Frank Ocean",
+      "to": "Jay-Z",
+      "type": "collaborator"
+    },
+    {
+      "from": "50 Cent",
+      "to": "Eminem",
+      "type": "collaborator"
+    },
+    {
+      "from": "Travis Scott",
+      "to": "Kanye West",
+      "type": "collaborator"
+    },
+    {
+      "from": "Ed Sheeran",
+      "to": "Taylor Swift",
+      "type": "collaborator"
+    },
+    {
+      "from": "Foo Fighters",
+      "to": "Nirvana",
+      "type": "member-transition"
+    }
+  ],
+  "notes": "Profiles prioritize broad-recognition artists. African and Latin American artist expansion remains reserved for the final phase. Pathway sequences are left empty unless exact catalog matches are verified; recordings listed in career periods are suggested listening references."
+}

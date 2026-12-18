@@ -1,0 +1,2663 @@
+[
+ {
+  "row": [
+   "Apollo: Atmospheres and Soundtracks",
+   "Brian Eno",
+   1983,
+   "dreamy",
+   "ambient",
+   "Eno, Daniel Lanois and Roger Eno's music for a Moon-landing film.",
+   "a starry night",
+   1,
+   2,
+   "amb",
+   "Notice the floating steel guitar on An Ending (Ascent)."
+  ],
+  "tracks": [
+   "An Ending (Ascent)",
+   "Deep Blue Day"
+  ],
+  "conf": "high",
+  "why": "Representative Classic Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Neroli",
+   "Brian Eno",
+   1993,
+   "dreamy",
+   "ambient",
+   "One hour-long, slowly shifting piece.",
+   "a quiet night",
+   0,
+   1,
+   "amb",
+   "Notice how little changes over time."
+  ],
+  "tracks": [
+   "Neroli"
+  ],
+  "conf": "medium",
+  "why": "Representative Classic Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Reflection",
+   "Brian Eno",
+   2017,
+   "dreamy",
+   "ambient",
+   "Eno's generative, endlessly varying ambient piece.",
+   "a calm evening",
+   0,
+   1,
+   "amb",
+   "Listen to the chiming tones."
+  ],
+  "tracks": [
+   "Reflection"
+  ],
+  "conf": "medium",
+  "why": "Representative Classic Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Music for Films",
+   "Brian Eno",
+   1978,
+   "dreamy",
+   "ambient",
+   "Short ambient sketches for imaginary films.",
+   "a quiet afternoon",
+   0,
+   2,
+   "amb score",
+   "Notice how each piece suggests a scene."
+  ],
+  "tracks": [
+   "Sparrowfall (1)",
+   "Inland Sea"
+  ],
+  "conf": "medium",
+  "why": "Representative Classic Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "(No Pussyfooting)",
+   "Fripp & Eno",
+   1973,
+   "dreamy",
+   "ambient",
+   "Robert Fripp's guitar through Eno's tape loops.",
+   "a long evening",
+   1,
+   2,
+   "amb loops",
+   "Listen to the tape loops building up."
+  ],
+  "tracks": [
+   "The Heavenly Music Corporation",
+   "Evening Star"
+  ],
+  "conf": "high",
+  "why": "Forerunner of Tape Loops & Hauntology: a 1970s tape-loop piece that later loop and hauntology artists build on; added to bring the style to 25 albums. Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Zeit",
+   "Tangerine Dream",
+   1972,
+   "dreamy",
+   "ambient",
+   "Tangerine Dream's dark, beatless double album.",
+   "a late night",
+   0,
+   3,
+   "berlin",
+   "Notice there's no beat at all."
+  ],
+  "tracks": [
+   "Birth of Liquid Plejades",
+   "Nebulous Dawn"
+  ],
+  "conf": "medium",
+  "why": "Representative Berlin School & Kosmische record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Ricochet",
+   "Tangerine Dream",
+   1975,
+   "energetic",
+   "ambient",
+   "Tangerine Dream's live sequencer album.",
+   "a night drive",
+   0,
+   2,
+   "berlin",
+   "Listen to the live sequencers."
+  ],
+  "tracks": [
+   "Ricochet, Part One",
+   "Ricochet, Part Two"
+  ],
+  "conf": "medium",
+  "why": "Representative Berlin School & Kosmische record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Force Majeure",
+   "Tangerine Dream",
+   1979,
+   "energetic",
+   "ambient",
+   "Tangerine Dream's rockier late-'70s album.",
+   "a night drive",
+   0,
+   2,
+   "berlin",
+   "Notice the rock guitar."
+  ],
+  "tracks": [
+   "Force Majeure",
+   "Cloudburst Flight"
+  ],
+  "conf": "low",
+  "why": "Representative Berlin School & Kosmische record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Mirage",
+   "Klaus Schulze",
+   1977,
+   "dreamy",
+   "ambient",
+   "Klaus Schulze's icy, slowly shifting electronic album.",
+   "a winter night",
+   0,
+   2,
+   "berlin",
+   "Listen to the cold atmosphere."
+  ],
+  "tracks": [
+   "Velvet Voyage",
+   "Crystal Lake"
+  ],
+  "conf": "medium",
+  "why": "Representative Berlin School & Kosmische record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "X",
+   "Klaus Schulze",
+   1978,
+   "energetic",
+   "ambient",
+   "Schulze's long tributes to six historical figures.",
+   "a long evening",
+   0,
+   3,
+   "berlin",
+   "Notice the orchestra and sequencers."
+  ],
+  "tracks": [
+   "Friedrich Nietzsche",
+   "Ludwig II. von Bayern"
+  ],
+  "conf": "low",
+  "why": "Representative Berlin School & Kosmische record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Inventions for Electric Guitar",
+   "Manuel Göttsching",
+   1975,
+   "dreamy",
+   "ambient",
+   "Göttsching's looping solo guitar pieces.",
+   "a quiet afternoon",
+   0,
+   2,
+   "berlin",
+   "Notice how guitar loops build patterns."
+  ],
+  "tracks": [
+   "Echo Waves",
+   "Pluralis"
+  ],
+  "conf": "medium",
+  "why": "Representative Berlin School & Kosmische record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Aqua",
+   "Edgar Froese",
+   1974,
+   "dreamy",
+   "ambient",
+   "Tangerine Dream leader's watery solo album.",
+   "a late night",
+   0,
+   2,
+   "berlin",
+   "Listen to the water sounds."
+  ],
+  "tracks": [
+   "Aqua",
+   "NGC 891"
+  ],
+  "conf": "low",
+  "why": "Representative Berlin School & Kosmische record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Epsilon in Malaysian Pale",
+   "Edgar Froese",
+   1975,
+   "dreamy",
+   "ambient",
+   "Edgar Froese's Mellotron-led jungle soundscape.",
+   "a quiet night",
+   0,
+   2,
+   "berlin",
+   "Notice the Mellotron flutes."
+  ],
+  "tracks": [
+   "Epsilon in Malaysian Pale",
+   "Maroubra Bay"
+  ],
+  "conf": "low",
+  "why": "Representative Berlin School & Kosmische record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Departure from the Northern Wasteland",
+   "Michael Hoenig",
+   1978,
+   "dreamy",
+   "ambient",
+   "Michael Hoenig's sequencer-and-loop album.",
+   "a night drive",
+   0,
+   2,
+   "berlin",
+   "Listen to the overlapping sequences."
+  ],
+  "tracks": [
+   "Departure from the Northern Wasteland",
+   "Hanging Garden Transfer"
+  ],
+  "conf": "low",
+  "why": "Representative Berlin School & Kosmische record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Buchla Concerts 1975",
+   "Suzanne Ciani",
+   2016,
+   "dreamy",
+   "ambient",
+   "Suzanne Ciani's early live Buchla synthesizer concerts.",
+   "a focused evening",
+   0,
+   2,
+   "modular",
+   "Notice the bubbling synth sounds."
+  ],
+  "tracks": [
+   "Concert at WBAI Free Music Store",
+   "Concert at the Phill Niblock Loft"
+  ],
+  "conf": "low",
+  "why": "Representative Synth & Modular record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Spirit Exit",
+   "Caterina Barbieri",
+   2022,
+   "dreamy",
+   "ambient",
+   "Barbieri's synth album written during lockdown.",
+   "a quiet night",
+   0,
+   2,
+   "modular",
+   "Notice her voice in the mix."
+  ],
+  "tracks": [
+   "At Your Gamut",
+   "Broken Melody"
+  ],
+  "conf": "low",
+  "why": "Representative Synth & Modular record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Kid",
+   "Kaitlyn Aurelia Smith",
+   2017,
+   "dreamy",
+   "ambient",
+   "Kaitlyn Aurelia Smith's album about the stages of life.",
+   "an afternoon",
+   0,
+   2,
+   "modular",
+   "Follow the life-cycle theme."
+  ],
+  "tracks": [
+   "An Intention",
+   "To Feel Your Best"
+  ],
+  "conf": "low",
+  "why": "Representative Synth & Modular record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Persian Surgery Dervishes",
+   "Terry Riley",
+   1972,
+   "dreamy",
+   "ambient",
+   "Terry Riley's improvised organ loops recorded live.",
+   "a long evening",
+   0,
+   2,
+   "modular",
+   "Notice the organ patterns."
+  ],
+  "tracks": [
+   "Performance 1",
+   "Performance 2"
+  ],
+  "conf": "low",
+  "why": "Representative Synth & Modular record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Silver Apples of the Moon",
+   "Morton Subotnick",
+   1967,
+   "moody",
+   "ambient",
+   "First electronic work commissioned for a record, made on a Buchla.",
+   "a focused evening",
+   1,
+   1,
+   "modular",
+   "Listen to the strange Buchla sounds."
+  ],
+  "tracks": [
+   "Silver Apples of the Moon, Part A"
+  ],
+  "conf": "medium",
+  "why": "Representative Synth & Modular record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Nonesuch Guide to Electronic Music",
+   "Beaver & Krause",
+   1968,
+   "dreamy",
+   "ambient",
+   "A demonstration record of the Moog synthesizer's sounds.",
+   "a curious afternoon",
+   0,
+   2,
+   "modular",
+   "Notice each demonstrated sound."
+  ],
+  "tracks": [
+   "Peace Three",
+   "Sound Effects"
+  ],
+  "conf": "low",
+  "why": "Representative Synth & Modular record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "BBC Radiophonic Music",
+   "BBC Radiophonic Workshop",
+   1971,
+   "moody",
+   "ambient",
+   "Electronic theme music from the BBC workshop.",
+   "a curious evening",
+   0,
+   2,
+   "modular",
+   "Listen to the early electronic sounds."
+  ],
+  "tracks": [
+   "Doctor Who",
+   "The Delian Mode"
+  ],
+  "conf": "medium",
+  "why": "Representative Synth & Modular record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "De Natura Sonorum",
+   "Bernard Parmegiani",
+   1975,
+   "moody",
+   "ambient",
+   "French composer's electroacoustic sound study.",
+   "a focused evening",
+   0,
+   2,
+   "modular",
+   "Listen to the changing textures."
+  ],
+  "tracks": [
+   "Incidences / Résonances",
+   "Matières induites"
+  ],
+  "conf": "low",
+  "why": "Representative Synth & Modular record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Celestial Vibration",
+   "Laraaji",
+   1978,
+   "dreamy",
+   "ambient",
+   "Laraaji's first album of zither meditations.",
+   "a meditative afternoon",
+   0,
+   2,
+   "newage",
+   "Notice the shimmering zither."
+  ],
+  "tracks": [
+   "Celestial Vibration",
+   "All Pervading"
+  ],
+  "conf": "low",
+  "why": "Representative New Age record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Dreamtime Return",
+   "Steve Roach",
+   1988,
+   "dreamy",
+   "ambient",
+   "Steve Roach's Australian-inspired ambient double album.",
+   "a long night",
+   1,
+   3,
+   "newage",
+   "Listen to the didgeridoo and drones."
+  ],
+  "tracks": [
+   "Looking for Safety",
+   "The Return"
+  ],
+  "conf": "medium",
+  "why": "Representative New Age record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Trans-Millenia Music",
+   "Pauline Anna Strom",
+   2017,
+   "dreamy",
+   "ambient",
+   "Collected synthesizer pieces by the blind San Francisco composer.",
+   "a quiet evening",
+   0,
+   2,
+   "newage",
+   "Notice the delicate synths."
+  ],
+  "tracks": [
+   "Morning Splendor",
+   "Gossamer Wings"
+  ],
+  "conf": "low",
+  "why": "Representative New Age record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "In den Gärten Pharaos",
+   "Popol Vuh",
+   1971,
+   "dreamy",
+   "ambient",
+   "Popol Vuh's Moog and percussion meditations.",
+   "a meditative evening",
+   1,
+   2,
+   "newage",
+   "Listen to the Moog and church organ."
+  ],
+  "tracks": [
+   "In den Gärten Pharaos",
+   "Vuh"
+  ],
+  "conf": "medium",
+  "why": "Representative New Age record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Aguirre",
+   "Popol Vuh",
+   1975,
+   "dreamy",
+   "ambient",
+   "Popol Vuh's choir-organ music for Werner Herzog's film.",
+   "a misty evening",
+   0,
+   2,
+   "newage score",
+   "Notice the 'choir organ' sound."
+  ],
+  "tracks": [
+   "Aguirre I (L'acrime di rei)",
+   "Aguirre II"
+  ],
+  "conf": "medium",
+  "why": "Representative New Age record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Talk to the Sea",
+   "Gigi Masin",
+   2014,
+   "dreamy",
+   "ambient",
+   "Collected pieces by the Venetian ambient composer.",
+   "a calm evening",
+   0,
+   2,
+   "newage",
+   "Listen to the soft piano."
+  ],
+  "tracks": [
+   "Clouds",
+   "Call Me"
+  ],
+  "conf": "low",
+  "why": "Representative New Age record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Silk Road",
+   "Kitaro",
+   1980,
+   "dreamy",
+   "ambient",
+   "Kitaro's synth music for a Japanese TV series.",
+   "a calm evening",
+   0,
+   2,
+   "newage",
+   "Listen to the Asian melodies."
+  ],
+  "tracks": [
+   "Silk Road",
+   "Heaven and Earth"
+  ],
+  "conf": "low",
+  "why": "Representative New Age record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "An Evolutionary Music",
+   "Ariel Kalma",
+   2014,
+   "dreamy",
+   "ambient",
+   "Collected 1972–79 loop and sax pieces.",
+   "a meditative afternoon",
+   0,
+   2,
+   "newage",
+   "Notice the looping sax."
+  ],
+  "tracks": [
+   "Bindu Nada",
+   "Osmose"
+  ],
+  "conf": "low",
+  "why": "Representative New Age record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Ecstasy",
+   "Deuter",
+   1979,
+   "dreamy",
+   "ambient",
+   "German new-age pioneer's meditative album.",
+   "a meditative evening",
+   0,
+   2,
+   "newage",
+   "Listen to the calm flute."
+  ],
+  "tracks": [
+   "Silence Is the Answer",
+   "Ecstasy"
+  ],
+  "conf": "low",
+  "why": "Representative New Age record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Hearing the Unheard",
+   "Joanna Brouk",
+   2016,
+   "dreamy",
+   "ambient",
+   "Collected minimalist pieces from 1975–1982.",
+   "a quiet morning",
+   0,
+   2,
+   "newage",
+   "Notice the simple tones."
+  ],
+  "tracks": [
+   "The Space Between",
+   "Sounds of the Sea"
+  ],
+  "conf": "low",
+  "why": "Representative New Age record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Planetary Unfolding",
+   "Michael Stearns",
+   1981,
+   "dreamy",
+   "ambient",
+   "Michael Stearns's cosmic synthesizer album.",
+   "a starry night",
+   0,
+   2,
+   "newage",
+   "Listen to the cosmic sounds."
+  ],
+  "tracks": [
+   "Wherever Two or More Are Gathered",
+   "Planetary Unfolding"
+  ],
+  "conf": "low",
+  "why": "Representative New Age record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Wet Land",
+   "Hiroshi Yoshimura",
+   1993,
+   "dreamy",
+   "ambient",
+   "Hiroshi Yoshimura's water-inspired environmental album.",
+   "a rainy afternoon",
+   0,
+   2,
+   "kankyo",
+   "Notice the watery textures."
+  ],
+  "tracks": [
+   "Ramble",
+   "Overcast"
+  ],
+  "conf": "low",
+  "why": "Representative Japanese Environmental record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Air in Resort",
+   "Hiroshi Yoshimura",
+   1984,
+   "dreamy",
+   "ambient",
+   "Music Hiroshi Yoshimura made for a Shiseido gift box.",
+   "a calm morning",
+   0,
+   2,
+   "kankyo",
+   "Listen to the light melodies."
+  ],
+  "tracks": [
+   "Blue Planet",
+   "Island"
+  ],
+  "conf": "low",
+  "why": "Representative Japanese Environmental record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Surround",
+   "Hiroshi Yoshimura",
+   1986,
+   "dreamy",
+   "ambient",
+   "Ambient music for a Misawa Home show house.",
+   "a quiet afternoon",
+   0,
+   2,
+   "kankyo",
+   "Notice how gentle it is."
+  ],
+  "tracks": [
+   "Time After Time",
+   "Something Blue"
+  ],
+  "conf": "low",
+  "why": "Representative Japanese Environmental record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Paradise View",
+   "Haruomi Hosono",
+   1985,
+   "dreamy",
+   "ambient",
+   "Hosono's Okinawa-tinged soundtrack.",
+   "a sunny afternoon",
+   0,
+   2,
+   "kankyo score",
+   "Listen to the Okinawan influence."
+  ],
+  "tracks": [
+   "Paradise View",
+   "Mabui"
+  ],
+  "conf": "low",
+  "why": "Representative Japanese Environmental record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Mercuric Dance",
+   "Haruomi Hosono",
+   1985,
+   "dreamy",
+   "ambient",
+   "Hosono's soundtrack for a nature film.",
+   "a quiet evening",
+   0,
+   2,
+   "kankyo",
+   "Notice the nature themes."
+  ],
+  "tracks": [
+   "Ground of Wind",
+   "Fossil of Light"
+  ],
+  "conf": "low",
+  "why": "Representative Japanese Environmental record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Une collection des chainons I",
+   "Yoshio Ojima",
+   1988,
+   "dreamy",
+   "ambient",
+   "Environmental music for Tokyo's Spiral building.",
+   "a calm afternoon",
+   0,
+   2,
+   "kankyo",
+   "Listen to the minimal loops."
+  ],
+  "tracks": [
+   "Une Collection",
+   "Glass Chattering"
+  ],
+  "conf": "low",
+  "why": "Representative Japanese Environmental record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Get at the Wave",
+   "Takashi Kokubo",
+   1987,
+   "dreamy",
+   "ambient",
+   "Ambient music made to sell air conditioners.",
+   "a hot afternoon",
+   0,
+   2,
+   "kankyo",
+   "Notice the wave sounds."
+  ],
+  "tracks": [
+   "Get at the Wave",
+   "Oceanic Wave"
+  ],
+  "conf": "low",
+  "why": "Representative Japanese Environmental record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Horizon, Vol. 1",
+   "Masahiro Sugaya",
+   1986,
+   "dreamy",
+   "ambient",
+   "Masahiro Sugaya's gentle environmental album.",
+   "a quiet morning",
+   0,
+   2,
+   "kankyo",
+   "Listen to the calm melodies."
+  ],
+  "tracks": [
+   "Ripple",
+   "Prologue"
+  ],
+  "conf": "low",
+  "why": "Representative Japanese Environmental record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Marine Flowers",
+   "Akira Ito",
+   1986,
+   "dreamy",
+   "ambient",
+   "Akira Ito's ocean-themed synth album.",
+   "a seaside afternoon",
+   0,
+   2,
+   "kankyo",
+   "Listen to the ocean imagery."
+  ],
+  "tracks": [
+   "Marine Flowers",
+   "Coral Reef"
+  ],
+  "conf": "low",
+  "why": "Representative Japanese Environmental record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Broken Belt",
+   "Toshifumi Hinata",
+   1985,
+   "chill",
+   "ambient",
+   "Toshifumi Hinata's piano-led city pop ambient.",
+   "a city evening",
+   0,
+   2,
+   "kankyo",
+   "Notice the piano melodies."
+  ],
+  "tracks": [
+   "Broken Belt",
+   "Reproduction"
+  ],
+  "conf": "low",
+  "why": "Representative Japanese Environmental record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Lunar Cruise",
+   "Midori Takada & Masahiko Satoh",
+   1990,
+   "dreamy",
+   "ambient",
+   "Midori Takada's percussion with Masahiko Satoh's piano.",
+   "a quiet evening",
+   0,
+   2,
+   "kankyo",
+   "Listen to the marimba."
+  ],
+  "tracks": [
+   "Trip to the Moon",
+   "Water Ring"
+  ],
+  "conf": "low",
+  "why": "Representative Japanese Environmental record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Vernal Equinox",
+   "Jon Hassell",
+   1977,
+   "dreamy",
+   "ambient",
+   "Jon Hassell's debut of trumpet and Indian drones.",
+   "a meditative evening",
+   1,
+   2,
+   "fourth",
+   "Notice the Indian influence."
+  ],
+  "tracks": [
+   "Viva Shinto",
+   "Vernal Equinox"
+  ],
+  "conf": "medium",
+  "why": "Representative Fourth World & Ambient Jazz record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Seeing Through Sound (Pentimento Volume Two)",
+   "Jon Hassell",
+   2020,
+   "dreamy",
+   "ambient",
+   "Jon Hassell's final album.",
+   "a late night",
+   0,
+   2,
+   "fourth",
+   "Listen to the layered textures."
+  ],
+  "tracks": [
+   "Fearless",
+   "Moons of Kumari"
+  ],
+  "conf": "low",
+  "why": "Representative Fourth World & Ambient Jazz record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Raw Silk Uncut Wood",
+   "Laurel Halo",
+   2018,
+   "dreamy",
+   "ambient",
+   "Laurel Halo's cello-and-synth mini-album.",
+   "a quiet evening",
+   0,
+   2,
+   "fourth",
+   "Notice the cello and percussion."
+  ],
+  "tracks": [
+   "Raw Silk Uncut Wood",
+   "Mercury"
+  ],
+  "conf": "low",
+  "why": "Representative Fourth World & Ambient Jazz record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Earth Patterns",
+   "Szun Waves",
+   2019,
+   "dreamy",
+   "ambient",
+   "Jazz-ambient trio's improvised second album.",
+   "a calm evening",
+   0,
+   2,
+   "fourth",
+   "Listen to the sax over synths."
+  ],
+  "tracks": [
+   "Exalter",
+   "Atmos Patterns"
+  ],
+  "conf": "low",
+  "why": "Representative Fourth World & Ambient Jazz record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "I Survived, It's Over",
+   "Rich Ruth",
+   2022,
+   "dreamy",
+   "ambient",
+   "Nashville composer's ambient jazz.",
+   "a reflective evening",
+   0,
+   2,
+   "fourth",
+   "Notice the layered horns."
+  ],
+  "tracks": [
+   "Desolate Peace",
+   "Pseudo Hope"
+  ],
+  "conf": "low",
+  "why": "Representative Fourth World & Ambient Jazz record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Satin Doll",
+   "Sam Gendel",
+   2020,
+   "dreamy",
+   "ambient",
+   "Sam Gendel's warped jazz standards.",
+   "a late night",
+   0,
+   2,
+   "fourth",
+   "Listen to the warped saxophone."
+  ],
+  "tracks": [
+   "Afro Blue",
+   "Stardust"
+  ],
+  "conf": "low",
+  "why": "Representative Fourth World & Ambient Jazz record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Brilliant Trees",
+   "David Sylvian",
+   1984,
+   "dreamy",
+   "ambient",
+   "David Sylvian's solo debut with Jon Hassell.",
+   "a quiet evening",
+   1,
+   2,
+   "fourth",
+   "Notice Hassell's trumpet."
+  ],
+  "tracks": [
+   "Red Guitar",
+   "Brilliant Trees"
+  ],
+  "conf": "high",
+  "why": "Representative Fourth World & Ambient Jazz record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Gone to Earth",
+   "David Sylvian",
+   1986,
+   "dreamy",
+   "ambient",
+   "Sylvian's double album of songs and instrumentals.",
+   "a long evening",
+   0,
+   3,
+   "fourth amb",
+   "Listen to Robert Fripp's guitar."
+  ],
+  "tracks": [
+   "Taking the Veil",
+   "Silver Moon"
+  ],
+  "conf": "medium",
+  "why": "Representative Fourth World & Ambient Jazz record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Movies",
+   "Holger Czukay",
+   1979,
+   "dreamy",
+   "ambient",
+   "Can bassist's collage of radio and world music.",
+   "an afternoon",
+   0,
+   2,
+   "fourth",
+   "Notice the radio samples."
+  ],
+  "tracks": [
+   "Persian Love",
+   "Cool in the Pool"
+  ],
+  "conf": "medium",
+  "why": "Representative Fourth World & Ambient Jazz record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Vapor Drawings",
+   "Mark Isham",
+   1983,
+   "dreamy",
+   "ambient",
+   "Mark Isham's trumpet-and-synth album.",
+   "a calm evening",
+   0,
+   2,
+   "fourth",
+   "Listen to the trumpet."
+  ],
+  "tracks": [
+   "Sketch",
+   "Something Sacred"
+  ],
+  "conf": "low",
+  "why": "Representative Fourth World & Ambient Jazz record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Organic Music Society",
+   "Don Cherry",
+   1973,
+   "dreamy",
+   "ambient",
+   "Don Cherry's global, communal album.",
+   "a calm afternoon",
+   0,
+   3,
+   "fourth",
+   "Notice the world instruments."
+  ],
+  "tracks": [
+   "Elephantasy",
+   "North Brazilian Ceremonial Hymn"
+  ],
+  "conf": "low",
+  "why": "Representative Fourth World & Ambient Jazz record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "And Their Refinement of the Decline",
+   "Stars of the Lid",
+   2007,
+   "dreamy",
+   "ambient",
+   "Stars of the Lid's slow, orchestral drones.",
+   "a quiet night",
+   1,
+   3,
+   "drone",
+   "Listen to the slow swells."
+  ],
+  "tracks": [
+   "Dungtitled (In A Major)",
+   "Even If You're Never Awake (Deuxième)"
+  ],
+  "conf": "high",
+  "why": "Representative Drone record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Sacrificial Code",
+   "Kali Malone",
+   2019,
+   "moody",
+   "ambient",
+   "Kali Malone's pipe-organ drones.",
+   "a quiet evening",
+   0,
+   3,
+   "drone",
+   "Notice the slow organ chords."
+  ],
+  "tracks": [
+   "Sacrificial Code I",
+   "Spectacle of Ritual"
+  ],
+  "conf": "medium",
+  "why": "Representative Drone record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Gave in Rest",
+   "Sarah Davachi",
+   2018,
+   "moody",
+   "ambient",
+   "Sarah Davachi's slow organ and string drones.",
+   "a quiet evening",
+   0,
+   2,
+   "drone",
+   "Notice the slow textures."
+  ],
+  "tracks": [
+   "Third Hour",
+   "Evensong"
+  ],
+  "conf": "low",
+  "why": "Representative Drone record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Teimo",
+   "Thomas Köner",
+   1992,
+   "moody",
+   "ambient",
+   "Thomas Köner's cold, gong-based dark ambient.",
+   "a dark winter night",
+   0,
+   2,
+   "darkamb",
+   "Listen to the deep, cold drones."
+  ],
+  "tracks": [
+   "Teimo",
+   "Kulik"
+  ],
+  "conf": "low",
+  "why": "Representative Dark Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "A U R O R A",
+   "Ben Frost",
+   2014,
+   "moody",
+   "ambient",
+   "Ben Frost's harsh, physical electronic album.",
+   "a dark night",
+   0,
+   2,
+   "darkamb",
+   "Notice the violent noise bursts."
+  ],
+  "tracks": [
+   "Venter",
+   "Nolan"
+  ],
+  "conf": "medium",
+  "why": "Representative Dark Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Life Cycle of a Massive Star",
+   "Roly Porter",
+   2013,
+   "moody",
+   "ambient",
+   "Roly Porter's album about the life of a star.",
+   "a dark night",
+   0,
+   2,
+   "darkamb",
+   "Follow the star's life stages."
+  ],
+  "tracks": [
+   "Gravitation",
+   "Giant"
+  ],
+  "conf": "low",
+  "why": "Representative Dark Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Place Where the Black Stars Hang",
+   "Lustmord",
+   1994,
+   "moody",
+   "ambient",
+   "Lustmord's deep, cavernous dark ambient.",
+   "a dark night",
+   1,
+   2,
+   "darkamb",
+   "Notice the deep rumbles."
+  ],
+  "tracks": [
+   "Black Star",
+   "Dark Matter"
+  ],
+  "conf": "medium",
+  "why": "Representative Dark Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Virgins",
+   "Tim Hecker",
+   2013,
+   "moody",
+   "ambient",
+   "Tim Hecker's tense, acoustic-sourced album.",
+   "a dark evening",
+   0,
+   2,
+   "darkamb",
+   "Listen to the piano and woodwinds."
+  ],
+  "tracks": [
+   "Virginal I",
+   "Live Room"
+  ],
+  "conf": "medium",
+  "why": "Representative Dark Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Harmony in Ultraviolet",
+   "Tim Hecker",
+   2006,
+   "moody",
+   "ambient",
+   "Tim Hecker's noisy, beautiful album.",
+   "a late night",
+   0,
+   2,
+   "darkamb",
+   "Notice the distorted beauty."
+  ],
+  "tracks": [
+   "Chimeras",
+   "Stags, Ultraviolet"
+  ],
+  "conf": "medium",
+  "why": "Representative Dark Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Black Earth",
+   "Bohren & der Club of Gore",
+   2002,
+   "moody",
+   "ambient",
+   "German band's ultra-slow, jazzy doom ambient.",
+   "a dark night",
+   1,
+   2,
+   "darkamb",
+   "Listen to how slow the songs are."
+  ],
+  "tracks": [
+   "Midnight Black Earth",
+   "Vigilante Crusader"
+  ],
+  "conf": "medium",
+  "why": "Representative Dark Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Musick to Play in the Dark Vol. 1",
+   "Coil",
+   1999,
+   "moody",
+   "ambient",
+   "Coil's lunar, nocturnal electronic album.",
+   "a dark night",
+   1,
+   2,
+   "darkamb",
+   "Notice the eerie electronics."
+  ],
+  "tracks": [
+   "Red Birds Will Fly Out of the East and Destroy Paris in a Night",
+   "Broccoli"
+  ],
+  "conf": "medium",
+  "why": "Representative Dark Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Quarter Turns Over a Living Line",
+   "Raime",
+   2012,
+   "moody",
+   "ambient",
+   "London duo's dark, minimal post-industrial album.",
+   "a dark night",
+   0,
+   2,
+   "darkamb",
+   "Listen to the empty space."
+  ],
+  "tracks": [
+   "Passed Over Trail",
+   "The Last Foundry"
+  ],
+  "conf": "low",
+  "why": "Representative Dark Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Morals and Dogma",
+   "Deathprod",
+   2004,
+   "moody",
+   "ambient",
+   "Norwegian producer's dark, slow drones.",
+   "a dark evening",
+   0,
+   2,
+   "darkamb",
+   "Notice the slow drones."
+  ],
+  "tracks": [
+   "Dead People's Things",
+   "Orgone Donor"
+  ],
+  "conf": "low",
+  "why": "Representative Dark Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Melancholia",
+   "William Basinski",
+   2003,
+   "moody",
+   "ambient",
+   "William Basinski's short, decaying piano loops.",
+   "a rainy afternoon",
+   0,
+   2,
+   "loops",
+   "Listen to the loops slowly fade."
+  ],
+  "tracks": [
+   "Melancholia I",
+   "Melancholia XIV"
+  ],
+  "conf": "medium",
+  "why": "Representative Tape Loops & Hauntology record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "92982",
+   "William Basinski",
+   2009,
+   "dreamy",
+   "ambient",
+   "William Basinski's loops recorded in 1982.",
+   "a quiet evening",
+   0,
+   2,
+   "loops",
+   "Notice the city sounds."
+  ],
+  "tracks": [
+   "92982.1",
+   "92982.3"
+  ],
+  "conf": "low",
+  "why": "Representative Tape Loops & Hauntology record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "R Plus Seven",
+   "Oneohtrix Point Never",
+   2013,
+   "dreamy",
+   "ambient",
+   "OPN's choppy, digital collage album.",
+   "a strange afternoon",
+   0,
+   2,
+   "loops",
+   "Listen to the sudden cuts."
+  ],
+  "tracks": [
+   "Still Life",
+   "Problem Areas"
+  ],
+  "conf": "medium",
+  "why": "Representative Tape Loops & Hauntology record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Hey Let Loose Your Love",
+   "The Focus Group",
+   2005,
+   "dreamy",
+   "ambient",
+   "Ghost Box founder's library-music collage.",
+   "a strange afternoon",
+   0,
+   2,
+   "loops",
+   "Notice the old library-music samples."
+  ],
+  "tracks": [
+   "Modern Harmonics",
+   "Hey Let Loose Your Love"
+  ],
+  "conf": "low",
+  "why": "Representative Tape Loops & Hauntology record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Owl's Map",
+   "Belbury Poly",
+   2006,
+   "dreamy",
+   "ambient",
+   "Ghost Box's folk-horror hauntology.",
+   "a misty evening",
+   0,
+   2,
+   "loops",
+   "Listen to the old TV-show feeling."
+  ],
+  "tracks": [
+   "The Geography",
+   "Owls"
+  ],
+  "conf": "low",
+  "why": "Representative Tape Loops & Hauntology record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Stoke",
+   "Philip Jeck",
+   2002,
+   "moody",
+   "ambient",
+   "Philip Jeck's turntable loops of old records.",
+   "a grey afternoon",
+   0,
+   2,
+   "loops",
+   "Notice the crackle of old vinyl."
+  ],
+  "tracks": [
+   "Stoke",
+   "Pax"
+  ],
+  "conf": "low",
+  "why": "Representative Tape Loops & Hauntology record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Sadly, the Future Is No Longer What It Was",
+   "Leyland Kirby",
+   2009,
+   "moody",
+   "ambient",
+   "James Leyland Kirby's long, melancholy piano loops.",
+   "a long night",
+   0,
+   3,
+   "loops",
+   "Listen to the decaying piano."
+  ],
+  "tracks": [
+   "When Did Our Dreams Fall Apart?",
+   "Stargazing"
+  ],
+  "conf": "low",
+  "why": "Representative Tape Loops & Hauntology record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Spellewauerynsherde",
+   "Akira Rabelais",
+   2004,
+   "dreamy",
+   "ambient",
+   "Processed Icelandic folk recordings.",
+   "a winter evening",
+   0,
+   2,
+   "loops",
+   "Notice the ghostly old voices."
+  ],
+  "tracks": [
+   "Hó Bí Bí Og Blaka",
+   "Sólin Er Sest"
+  ],
+  "conf": "low",
+  "why": "Representative Tape Loops & Hauntology record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Spaces",
+   "Nils Frahm",
+   2013,
+   "dreamy",
+   "ambient",
+   "Nils Frahm's live recordings from many concerts.",
+   "an evening",
+   1,
+   2,
+   "neoclass",
+   "Listen to the live piano and synths."
+  ],
+  "tracks": [
+   "Says",
+   "Hammers"
+  ],
+  "conf": "high",
+  "why": "Representative Neo-Classical & Piano Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "...And They Have Escaped the Weight of Darkness",
+   "Ólafur Arnalds",
+   2010,
+   "dreamy",
+   "ambient",
+   "Ólafur Arnalds's piano and strings album.",
+   "a quiet evening",
+   0,
+   2,
+   "neoclass",
+   "Notice the string arrangements."
+  ],
+  "tracks": [
+   "Þú ert sólin",
+   "Gleypa okkur"
+  ],
+  "conf": "medium",
+  "why": "Representative Neo-Classical & Piano Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "async",
+   "Ryuichi Sakamoto",
+   2017,
+   "moody",
+   "ambient",
+   "Sakamoto's album about time and sound after illness.",
+   "a quiet evening",
+   1,
+   2,
+   "neoclass",
+   "Listen to the piano and found sounds."
+  ],
+  "tracks": [
+   "andata",
+   "solari"
+  ],
+  "conf": "high",
+  "why": "Representative Neo-Classical & Piano Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Ferndorf",
+   "Hauschka",
+   2008,
+   "chill",
+   "ambient",
+   "Volker Bertelmann's prepared-piano album.",
+   "a quiet afternoon",
+   0,
+   2,
+   "neoclass",
+   "Notice the prepared piano sounds."
+  ],
+  "tracks": [
+   "Ferndorf",
+   "Rode Null"
+  ],
+  "conf": "low",
+  "why": "Representative Neo-Classical & Piano Ambient record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Shade",
+   "Grouper",
+   2021,
+   "moody",
+   "ambient",
+   "Grouper's quiet, acoustic songs.",
+   "a quiet night",
+   0,
+   2,
+   "ambfolk",
+   "Notice the hushed guitar."
+  ],
+  "tracks": [
+   "Unclean Mind",
+   "Followed the Ocean"
+  ],
+  "conf": "medium",
+  "why": "Representative Ambient Folk & Field Recordings record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Grid of Points",
+   "Grouper",
+   2018,
+   "moody",
+   "ambient",
+   "Grouper's short piano album.",
+   "a quiet evening",
+   0,
+   1,
+   "ambfolk",
+   "Listen to the piano and whispered voice."
+  ],
+  "tracks": [
+   "Parking Lot",
+   "Driving"
+  ],
+  "conf": "medium",
+  "why": "Representative Ambient Folk & Field Recordings record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Magic Place",
+   "Julianna Barwick",
+   2011,
+   "dreamy",
+   "ambient",
+   "Julianna Barwick's looped wordless vocals.",
+   "a quiet morning",
+   0,
+   2,
+   "ambfolk",
+   "Notice the looping voice."
+  ],
+  "tracks": [
+   "Prizewinning",
+   "Vow"
+  ],
+  "conf": "medium",
+  "why": "Representative Ambient Folk & Field Recordings record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Will",
+   "Julianna Barwick",
+   2016,
+   "dreamy",
+   "ambient",
+   "Julianna Barwick's darker, cello-touched album.",
+   "a quiet evening",
+   0,
+   2,
+   "ambfolk",
+   "Listen to the cello."
+  ],
+  "tracks": [
+   "Nebula",
+   "Same"
+  ],
+  "conf": "low",
+  "why": "Representative Ambient Folk & Field Recordings record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Goes West",
+   "William Tyler",
+   2019,
+   "chill",
+   "ambient",
+   "William Tyler's gentle guitar album.",
+   "a calm drive",
+   0,
+   2,
+   "ambfolk",
+   "Listen to the calm guitar."
+  ],
+  "tracks": [
+   "Fail Safe",
+   "Our Lady of the Desert"
+  ],
+  "conf": "low",
+  "why": "Representative Ambient Folk & Field Recordings record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Weather Report",
+   "Chris Watson",
+   2003,
+   "dreamy",
+   "ambient",
+   "Field recordings of weather and landscapes.",
+   "a quiet evening",
+   1,
+   2,
+   "ambfolk",
+   "Notice the natural sounds."
+  ],
+  "tracks": [
+   "Ol-Olool-O",
+   "Vatnajökull"
+  ],
+  "conf": "medium",
+  "why": "Representative Ambient Folk & Field Recordings record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Hand in Hand",
+   "Félicia Atkinson",
+   2017,
+   "dreamy",
+   "ambient",
+   "French artist's whispered voice and field recordings.",
+   "a quiet night",
+   0,
+   2,
+   "ambfolk",
+   "Listen to the whispered voice."
+  ],
+  "tracks": [
+   "I'm Following You",
+   "Monstera Deliciosa"
+  ],
+  "conf": "low",
+  "why": "Representative Ambient Folk & Field Recordings record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "~~~",
+   "Ana Roxanne",
+   2019,
+   "dreamy",
+   "ambient",
+   "Ana Roxanne's meditative vocal ambient.",
+   "a calm evening",
+   0,
+   1,
+   "ambfolk",
+   "Notice the slow voice."
+  ],
+  "tracks": [
+   "Immaculate Conception",
+   "It's a Rainy Day on the Cosmic Shore"
+  ],
+  "conf": "low",
+  "why": "Representative Ambient Folk & Field Recordings record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Deeper Woods",
+   "Sarah Louise",
+   2018,
+   "dreamy",
+   "ambient",
+   "Asheville guitarist's forest-inspired songs.",
+   "a forest walk",
+   0,
+   2,
+   "ambfolk",
+   "Listen to the 12-string guitar."
+  ],
+  "tracks": [
+   "Bowl of Sky",
+   "Up on the Ridge"
+  ],
+  "conf": "low",
+  "why": "Representative Ambient Folk & Field Recordings record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Chariots of Fire",
+   "Vangelis",
+   1981,
+   "dreamy",
+   "ambient",
+   "Vangelis's synth score with its famous title theme.",
+   "a morning run",
+   1,
+   2,
+   "score",
+   "Notice the piano and synth theme."
+  ],
+  "tracks": [
+   "Titles",
+   "Abraham's Theme"
+  ],
+  "conf": "high",
+  "why": "Representative Film & TV Scores record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "There Will Be Blood",
+   "Jonny Greenwood",
+   2007,
+   "moody",
+   "ambient",
+   "Jonny Greenwood's tense, string-heavy film score.",
+   "a dark evening",
+   1,
+   2,
+   "score",
+   "Listen to the uneasy strings."
+  ],
+  "tracks": [
+   "Open Spaces",
+   "Future Markets"
+  ],
+  "conf": "high",
+  "why": "Representative Film & TV Scores record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Phantom Thread",
+   "Jonny Greenwood",
+   2017,
+   "dreamy",
+   "ambient",
+   "Jonny Greenwood's romantic piano-and-strings score.",
+   "a quiet evening",
+   0,
+   2,
+   "score",
+   "Notice the romantic strings."
+  ],
+  "tracks": [
+   "House of Woodcock",
+   "Phantom Thread I"
+  ],
+  "conf": "medium",
+  "why": "Representative Film & TV Scores record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Stranger Things, Vol. 2",
+   "Kyle Dixon & Michael Stein",
+   2016,
+   "moody",
+   "ambient",
+   "More synth score from the TV series.",
+   "a dark evening",
+   0,
+   2,
+   "score",
+   "Listen to the '80s synths."
+  ],
+  "tracks": [
+   "Eulogy",
+   "Hawkins"
+  ],
+  "conf": "low",
+  "why": "Representative Film & TV Scores record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Interstellar",
+   "Hans Zimmer",
+   2014,
+   "dreamy",
+   "ambient",
+   "Hans Zimmer's pipe-organ space score.",
+   "a starry night",
+   1,
+   2,
+   "score",
+   "Notice the church organ."
+  ],
+  "tracks": [
+   "Cornfield Chase",
+   "No Time for Caution"
+  ],
+  "conf": "high",
+  "why": "Representative Film & TV Scores record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Once Upon a Time in the West",
+   "Ennio Morricone",
+   1968,
+   "moody",
+   "ambient",
+   "Ennio Morricone's Western score with the harmonica theme.",
+   "a desert evening",
+   1,
+   2,
+   "score",
+   "Listen to the harmonica."
+  ],
+  "tracks": [
+   "Man with a Harmonica",
+   "Once Upon a Time in the West"
+  ],
+  "conf": "high",
+  "why": "Representative Film & TV Scores record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Spirited Away",
+   "Joe Hisaishi",
+   2001,
+   "dreamy",
+   "ambient",
+   "Joe Hisaishi's score for Hayao Miyazaki's film.",
+   "a dreamy afternoon",
+   1,
+   2,
+   "score",
+   "Notice the orchestral warmth."
+  ],
+  "tracks": [
+   "One Summer's Day",
+   "The Sixth Station"
+  ],
+  "conf": "high",
+  "why": "Representative Film & TV Scores record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Chernobyl",
+   "Hildur Guðnadóttir",
+   2019,
+   "moody",
+   "ambient",
+   "Score made from sounds recorded in a nuclear plant.",
+   "a dark evening",
+   0,
+   2,
+   "score",
+   "Listen to the industrial sounds."
+  ],
+  "tracks": [
+   "Bridge of Death",
+   "Vichnaya Pamyat"
+  ],
+  "conf": "medium",
+  "why": "Representative Film & TV Scores record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Social Network",
+   "Trent Reznor & Atticus Ross",
+   2010,
+   "moody",
+   "ambient",
+   "Oscar-winning electronic film score.",
+   "a late night",
+   1,
+   2,
+   "score",
+   "Notice the piano over electronics."
+  ],
+  "tracks": [
+   "Hand Covers Bruise",
+   "In Motion"
+  ],
+  "conf": "high",
+  "why": "Representative Film & TV Scores record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Under the Skin",
+   "Mica Levi",
+   2014,
+   "moody",
+   "ambient",
+   "Mica Levi's eerie, alien string score.",
+   "a dark night",
+   1,
+   2,
+   "score",
+   "Listen to the sliding strings."
+  ],
+  "tracks": [
+   "Love",
+   "Lipstick to Void"
+  ],
+  "conf": "high",
+  "why": "Representative Film & TV Scores record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Suspiria",
+   "Goblin",
+   1977,
+   "moody",
+   "ambient",
+   "Goblin's frightening prog-rock horror score.",
+   "a spooky night",
+   1,
+   2,
+   "score",
+   "Notice the whispering voices."
+  ],
+  "tracks": [
+   "Suspiria",
+   "Witch"
+  ],
+  "conf": "high",
+  "why": "Representative Film & TV Scores record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Halloween",
+   "John Carpenter",
+   1978,
+   "moody",
+   "ambient",
+   "John Carpenter's simple, terrifying piano-synth score.",
+   "a spooky night",
+   1,
+   1,
+   "score",
+   "Count the 5/4 piano theme."
+  ],
+  "tracks": [
+   "Halloween Theme",
+   "The Shape Lurks"
+  ],
+  "conf": "high",
+  "why": "Representative Film & TV Scores record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Merry Christmas Mr. Lawrence",
+   "Ryuichi Sakamoto",
+   1983,
+   "dreamy",
+   "ambient",
+   "Sakamoto's synth score with its famous theme.",
+   "a winter evening",
+   1,
+   2,
+   "score",
+   "Notice the bell-like melody."
+  ],
+  "tracks": [
+   "Merry Christmas Mr. Lawrence",
+   "The Seed and the Sower"
+  ],
+  "conf": "high",
+  "why": "Representative Film & TV Scores record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Voice of Love",
+   "Julee Cruise",
+   1993,
+   "dreamy",
+   "ambient",
+   "Julee Cruise's second album with Lynch and Badalamenti.",
+   "a late night",
+   0,
+   2,
+   "ambpop",
+   "Listen to her floating voice."
+  ],
+  "tracks": [
+   "Up in Flames",
+   "Kool Kat Walk"
+  ],
+  "conf": "medium",
+  "why": "Representative Ambient Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Memory of Trees",
+   "Enya",
+   1995,
+   "dreamy",
+   "ambient",
+   "Enya's layered vocal album.",
+   "a quiet evening",
+   0,
+   2,
+   "ambpop",
+   "Notice the layered vocals."
+  ],
+  "tracks": [
+   "Anywhere Is",
+   "On My Way Home"
+  ],
+  "conf": "medium",
+  "why": "Representative Ambient Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Enya",
+   "Enya",
+   1987,
+   "dreamy",
+   "ambient",
+   "Enya's first album, made for a BBC series.",
+   "a misty evening",
+   0,
+   2,
+   "ambpop",
+   "Listen to the Celtic influence."
+  ],
+  "tracks": [
+   "Boadicea",
+   "I Want Tomorrow"
+  ],
+  "conf": "medium",
+  "why": "Representative Ambient Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Garlands",
+   "Cocteau Twins",
+   1982,
+   "moody",
+   "ambient",
+   "Cocteau Twins' dark, drum-machine debut.",
+   "a dark evening",
+   0,
+   2,
+   "ambpop",
+   "Listen to the drum machine."
+  ],
+  "tracks": [
+   "Blind Dumb Deaf",
+   "Wax and Wane"
+  ],
+  "conf": "medium",
+  "why": "Representative Ambient Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Moon and the Melodies",
+   "Harold Budd, Elizabeth Fraser, Robin Guthrie & Simon Raymonde",
+   1986,
+   "dreamy",
+   "ambient",
+   "Harold Budd's collaboration with the Cocteau Twins.",
+   "a late night",
+   0,
+   2,
+   "ambpop amb",
+   "Notice Budd's piano with the band."
+  ],
+  "tracks": [
+   "Sea, Swallow Me",
+   "Ooze Out and Away, Onehow"
+  ],
+  "conf": "medium",
+  "why": "Representative Ambient Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Filigree & Shadow",
+   "This Mortal Coil",
+   1986,
+   "dreamy",
+   "ambient",
+   "4AD collective's sprawling second album.",
+   "a long evening",
+   0,
+   3,
+   "ambpop",
+   "Listen to the varied singers."
+  ],
+  "tracks": [
+   "Drugs",
+   "Come Here My Love"
+  ],
+  "conf": "low",
+  "why": "Representative Ambient Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Ekstasis",
+   "Julia Holter",
+   2012,
+   "dreamy",
+   "ambient",
+   "Julia Holter's layered, mysterious second album.",
+   "an afternoon",
+   0,
+   2,
+   "ambpop",
+   "Notice the layered voices."
+  ],
+  "tracks": [
+   "In the Same Room",
+   "Marienbad"
+  ],
+  "conf": "medium",
+  "why": "Representative Ambient Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "Aviary",
+   "Julia Holter",
+   2018,
+   "dreamy",
+   "ambient",
+   "Julia Holter's long, chaotic, beautiful album.",
+   "a long evening",
+   0,
+   3,
+   "ambpop",
+   "Listen to the layered chaos."
+  ],
+  "tracks": [
+   "Turn the Light On",
+   "I Shall Love 2"
+  ],
+  "conf": "medium",
+  "why": "Representative Ambient Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "row": [
+   "The Man Who Died in His Boat",
+   "Grouper",
+   2013,
+   "dreamy",
+   "ambient",
+   "Grouper's hazy outtakes from Dragging a Dead Deer.",
+   "a misty night",
+   0,
+   2,
+   "ambpop ambfolk",
+   "Notice the hazy guitar."
+  ],
+  "tracks": [
+   "Vital",
+   "Cloud in Places"
+  ],
+  "conf": "medium",
+  "why": "Representative Ambient Pop record, added to bring the style to 25 albums (v1.5.0 fill). Editorial pick; release details from general music knowledge, not individually checked against a source.",
+  "ev": "",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]

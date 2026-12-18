@@ -1,0 +1,56 @@
+[
+ {
+  "key": "Blue|Joni Mitchell",
+  "styles": "ssw piano",
+  "conf": "high",
+  "why": "Fits '70s Singer-Songwriter Pop; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Rumours|Fleetwood Mac",
+  "styles": "calrock classic softrock poprock",
+  "conf": "high",
+  "why": "Fits Soft Rock & Yacht, Pop Rock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "The Rise and Fall of a Midwest Princess|Chappell Roan",
+  "styles": "synth dpop altpop",
+  "conf": "high",
+  "why": "Fits Alt-Pop; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Chris|Christine and the Queens",
+  "styles": "synth artpop altpop",
+  "conf": "medium",
+  "why": "Fits Alt-Pop; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "The Cars|The Cars",
+  "styles": "powerpop poprock",
+  "conf": "high",
+  "why": "Fits Pop Rock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Riot!|Paramore",
+  "styles": "poppunk anthememo poprock",
+  "conf": "high",
+  "why": "Fits Pop Rock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]

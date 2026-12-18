@@ -1,0 +1,193 @@
+{
+  "release": "1.6.1-dev.76",
+  "date": "2026-12-17",
+  "focus": "Artist encyclopedia expansion; African and Latin American traditions intentionally deferred to the final phase.",
+  "artists": [
+    "Dinosaur Jr.",
+    "Pavement",
+    "Swans",
+    "The Replacements",
+    "Hüsker Dü",
+    "Slowdive",
+    "My Bloody Valentine",
+    "Wire",
+    "Scott Walker",
+    "Boards of Canada",
+    "Squarepusher",
+    "Oneohtrix Point Never",
+    "Al Green",
+    "Isaac Hayes",
+    "Minnie Riperton",
+    "Judas Priest",
+    "Slayer",
+    "Motörhead"
+  ],
+  "relationships": [
+    {
+      "from": "Dinosaur Jr.",
+      "to": "Sonic Youth",
+      "type": "scene",
+      "note": "Dinosaur Jr. developed in the same American underground network as Sonic Youth; Sonic Youth’s touring support helped expose the younger band to a wider audience.",
+      "sourceName": "The Music Museum of New England — Dinosaur Jr.",
+      "sourceUrl": "https://www.mmone.org/dinosaur-jr/"
+    },
+    {
+      "from": "Dinosaur Jr.",
+      "to": "Pixies",
+      "type": "scene",
+      "note": "Both bands helped shape late-1980s American alternative guitar music through contrasting combinations of melody, noise and dynamic contrast. This is a scene relationship, not a claim of direct influence.",
+      "sourceName": "AllMusic — Dinosaur Jr. biography",
+      "sourceUrl": "https://www.allmusic.com/artist/dinosaur-jr-mn0000219483/biography"
+    },
+    {
+      "from": "The Replacements",
+      "to": "Hüsker Dü",
+      "type": "scene",
+      "note": "The two groups were central to the Twin Cities underground and developed alongside one another through local venues, independent labels and touring.",
+      "sourceName": "Minnesota Historical Society — The Replacements",
+      "sourceUrl": "https://www.mnhs.org/mnopedia/search/index/group/replacements-band"
+    },
+    {
+      "from": "Pavement",
+      "to": "The Replacements",
+      "type": "influence",
+      "note": "Pavement’s independent-rock lineage follows the earlier American underground model exemplified by the Replacements; this is a broad stylistic lineage rather than a documented direct influence claim.",
+      "sourceName": "Domino — Pavement biography",
+      "sourceUrl": "https://www.dominomusic.com/artists/pavement"
+    },
+    {
+      "from": "Swans",
+      "to": "Sonic Youth",
+      "type": "scene",
+      "note": "Both groups emerged from New York’s early-1980s experimental and no-wave environment, sharing an interest in dense textures and unconventional performance.",
+      "sourceName": "Young God Records — Swans history",
+      "sourceUrl": "https://younggodrecords.com/blogs/press/14183221-swans-michael-gira-is-searching-for-god-wondering-sound-interview"
+    },
+    {
+      "from": "Swans",
+      "to": "Jarboe",
+      "type": "collaboration",
+      "note": "Jarboe became a major long-term contributor to Swans from 1986, broadening its vocal, melodic and arrangement possibilities.",
+      "sourceName": "Young God Records — Swans official history",
+      "sourceUrl": "https://younggodrecords.com/pages/swans"
+    },
+    {
+      "from": "Scott Walker",
+      "to": "Jacques Brel",
+      "type": "influence",
+      "note": "Walker recorded several Brel compositions during his early solo period, making Brel a documented part of his artistic development.",
+      "sourceName": "Scott Walker Music — official archive",
+      "sourceUrl": "https://www.scottwalkermusic.com/"
+    },
+    {
+      "from": "Boards of Canada",
+      "to": "Aphex Twin",
+      "type": "scene",
+      "note": "Both artists are central reference points in the 1990s Warp-associated electronic landscape; this edge indicates shared label-era context rather than a one-way influence.",
+      "sourceName": "Resident Advisor — Boards of Canada",
+      "sourceUrl": "https://ra.co/dj/boardsofcanada"
+    },
+    {
+      "from": "Squarepusher",
+      "to": "Warp Records",
+      "type": "label_association",
+      "note": "Squarepusher’s long-running association with Warp Records helped place his work within the label’s influential experimental electronic catalog.",
+      "sourceName": "Warp Publishing — Squarepusher",
+      "sourceUrl": "https://warppublishing.net/artists/squarepusher/"
+    },
+    {
+      "from": "Oneohtrix Point Never",
+      "to": "Warp Records",
+      "type": "label_association",
+      "note": "Lopatin’s releases for Warp connect his experimental electronic work with the label’s wider contemporary catalog.",
+      "sourceName": "Universal Music Publishing — Oneohtrix Point Never",
+      "sourceUrl": "https://www.umusicpub.com/uk/artists/oneohtrix-point-never"
+    },
+    {
+      "from": "Al Green",
+      "to": "Willie Mitchell",
+      "type": "producer",
+      "note": "Willie Mitchell produced and helped shape Green’s classic Hi Records sound, working closely with the Hi Rhythm Section.",
+      "sourceName": "Rock & Roll Hall of Fame — Al Green",
+      "sourceUrl": "https://rockhall.com/inductees/al-green/"
+    },
+    {
+      "from": "Isaac Hayes",
+      "to": "David Porter",
+      "type": "collaboration",
+      "note": "Hayes and Porter formed a major Stax songwriting partnership, writing songs for Sam & Dave and other label artists.",
+      "sourceName": "Songwriters Hall of Fame — Isaac Hayes",
+      "sourceUrl": "https://www.songhall.org/profiles/isaac-hayes"
+    },
+    {
+      "from": "Minnie Riperton",
+      "to": "Rotary Connection",
+      "type": "band_member",
+      "note": "Riperton was the lead vocalist of the experimental soul group Rotary Connection from 1967 to 1971.",
+      "sourceName": "Wise Music Creative — Minnie Riperton",
+      "sourceUrl": "https://wisemusiccreative.com/us/writers/minnie-riperton/"
+    },
+    {
+      "from": "Judas Priest",
+      "to": "Black Sabbath",
+      "type": "scene",
+      "note": "Both groups emerged from the Birmingham heavy-rock environment and helped establish British heavy metal, though their musical approaches differ.",
+      "sourceName": "TIDAL — Judas Priest biography",
+      "sourceUrl": "https://tidal.com/artist/judas-priest/701"
+    },
+    {
+      "from": "Slayer",
+      "to": "Metallica",
+      "type": "scene",
+      "note": "Slayer and Metallica were central bands in the American thrash-metal movement; the relationship records shared scene context, not a claim that one created the other.",
+      "sourceName": "AllMusic — Slayer biography",
+      "sourceUrl": "https://www.allmusic.com/artist/p5453/biography"
+    },
+    {
+      "from": "Motörhead",
+      "to": "Hawkwind",
+      "type": "band_member",
+      "note": "Lemmy Kilmister was a member of Hawkwind before forming Motörhead, carrying forward a love of volume and force while moving toward a more direct power-trio format.",
+      "sourceName": "AllMusic — Motörhead biography",
+      "sourceUrl": "https://www.allmusic.com/artist/mot%C3%B6rhead-mn0000501407"
+    },
+    {
+      "from": "Motörhead",
+      "to": "Girlschool",
+      "type": "collaboration",
+      "note": "Motörhead and Girlschool recorded together as Headgirl, linking two important British hard-rock and metal acts.",
+      "sourceName": "AllMusic — Motörhead biography",
+      "sourceUrl": "https://www.allmusic.com/artist/mot%C3%B6rhead-mn0000501407"
+    },
+    {
+      "from": "Hüsker Dü",
+      "to": "The Replacements",
+      "type": "scene",
+      "note": "The two bands shared the Twin Cities punk and alternative ecosystem and helped make Minneapolis a major center of American independent rock.",
+      "sourceName": "Minnesota Historical Society — Hüsker Dü",
+      "sourceUrl": "https://www.mnhs.org/mnopedia/search/index/group/h-sker-d"
+    },
+    {
+      "from": "My Bloody Valentine",
+      "to": "Slowdive",
+      "type": "scene",
+      "note": "Both groups were central to the British shoegaze movement, developing different approaches to layered guitar, blended vocals and studio texture.",
+      "sourceName": "Dead Oceans — Slowdive",
+      "sourceUrl": "https://deadoceans.com/artists/slowdive/"
+    },
+    {
+      "from": "Wire",
+      "to": "Roxy Music",
+      "type": "scene",
+      "note": "Wire’s official history places the group within a broader British art-school lineage that also includes Roxy Music; this is contextual rather than a direct collaboration claim.",
+      "sourceName": "Pinkflag — Wire official history",
+      "sourceUrl": "https://www.pinkflag.com/us.php"
+    }
+  ],
+  "research_standards": [
+    "At least three distinct HTTPS sources per profile.",
+    "Five research dimensions: musical development, songwriting, production, influences/collaborators and career transitions.",
+    "Three career-period essays, two guided pathways using canonical catalog albums, and four active-listening questions.",
+    "Direct collaboration, influence, membership and shared-scene context are distinguished explicitly."
+  ]
+}

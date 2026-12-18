@@ -1,0 +1,3012 @@
+{
+ "generated": "2026-12-16",
+ "rules": "Phase A (done in v1.4.0): Tier 1-2 styles to at least 12 albums. Fill to 25 (done in v1.5.0, at the owner's request): every style to at least 25 albums. The earlier Phase B proposal (Tier 3 styles +20 each) is superseded; no style is below Tier 4 now.",
+ "note": "v1.5.0 brought all 187 styles that had fewer than 25 albums up to at least 25. Coverage is now Tier 4 for 215 styles and Tier 5 for 15. The 35 proposed Phase B batches are kept below with status 'superseded' for the record.",
+ "totals": {
+  "phaseA": {
+   "status": "done (v1.4.0)",
+   "batches": 10,
+   "styles": 100,
+   "albumsPlanned": 457
+  },
+  "phaseB": {
+   "status": "superseded by fill-to-25 (v1.5.0)",
+   "styles": 174,
+   "albumsToAdd": 3480,
+   "batches": 35
+  },
+  "fill25": {
+   "status": "done (v1.5.0)",
+   "stylesLifted": 187,
+   "albumsAdded": 2007,
+   "styleRetagsOfExistingAlbums": 87,
+   "additionBatches": [
+    "2026-12-16-to25-a1.json",
+    "2026-12-16-to25-c1.json",
+    "2026-12-16-to25-c2.json",
+    "2026-12-16-to25-e1.json",
+    "2026-12-16-to25-e2.json",
+    "2026-12-16-to25-f1.json",
+    "2026-12-16-to25-g1.json",
+    "2026-12-16-to25-g2.json",
+    "2026-12-16-to25-g3.json",
+    "2026-12-16-to25-h1.json",
+    "2026-12-16-to25-hi1.json",
+    "2026-12-16-to25-j1.json",
+    "2026-12-16-to25-k1.json",
+    "2026-12-16-to25-k2.json",
+    "2026-12-16-to25-m1.json",
+    "2026-12-16-to25-m2.json",
+    "2026-12-16-to25-p1.json",
+    "2026-12-16-to25-r1.json",
+    "2026-12-16-to25-u1.json",
+    "2026-12-16-to25-u2.json"
+   ],
+   "reviewBatches": [
+    "2026-12-16-to25-retags-a1.json",
+    "2026-12-16-to25-retags-c1.json",
+    "2026-12-16-to25-retags-c2.json",
+    "2026-12-16-to25-retags-e1.json",
+    "2026-12-16-to25-retags-e2.json",
+    "2026-12-16-to25-retags-f1.json",
+    "2026-12-16-to25-retags-g1.json",
+    "2026-12-16-to25-retags-g2.json",
+    "2026-12-16-to25-retags-g3.json",
+    "2026-12-16-to25-retags-h1.json",
+    "2026-12-16-to25-retags-hi1.json",
+    "2026-12-16-to25-retags-j1.json",
+    "2026-12-16-to25-retags-k1.json",
+    "2026-12-16-to25-retags-k2.json",
+    "2026-12-16-to25-retags-m1.json",
+    "2026-12-16-to25-retags-m2.json",
+    "2026-12-16-to25-retags-p1.json",
+    "2026-12-16-to25-retags-r1.json",
+    "2026-12-16-to25-retags-u1.json",
+    "2026-12-16-to25-retags-u2.json"
+   ],
+   "albumsAddedByGenre": {
+    "ambient": 137,
+    "classical": 122,
+    "country": 160,
+    "electronic": 207,
+    "folk": 73,
+    "global": 212,
+    "hardrock": 55,
+    "hiphop": 103,
+    "indie": 55,
+    "jazz": 153,
+    "metal": 175,
+    "pop": 91,
+    "punk": 182,
+    "rnb": 138,
+    "rock": 144
+   }
+  },
+  "coverageAfter": {
+   "tier1": 0,
+   "tier2": 0,
+   "tier3": 0,
+   "tier4": 215,
+   "tier5": 15,
+   "minAlbumsPerStyle": 25
+  }
+ },
+ "batches": [
+  {
+   "batch": 1,
+   "phase": "A: lift Tier 1-2 styles to 12",
+   "styles": [
+    {
+     "code": "tango",
+     "name": "Tango",
+     "genre": "global",
+     "now": 3,
+     "target": 12,
+     "add": 9,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "anthememo",
+     "name": "Anthem Emo",
+     "genre": "punk",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "baker",
+     "name": "Bakersfield Sound",
+     "genre": "country",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "dronem",
+     "name": "Drone Metal",
+     "genre": "metal",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "earlym",
+     "name": "Medieval & Renaissance",
+     "genre": "classical",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": [
+      "Hildegard of Bingen",
+      "Thomas Tallis",
+      "Gregorio Allegri",
+      "Claudio Monteverdi"
+     ]
+    },
+    {
+     "code": "ethio",
+     "name": "Ethiopian & Ethio-Jazz",
+     "genre": "global",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "flamenco",
+     "name": "Flamenco & Iberian",
+     "genre": "global",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "folkpunk",
+     "name": "Folk Punk & Anti-Folk",
+     "genre": "folk",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "gothc",
+     "name": "Gothic Country & Cowboy Noir",
+     "genre": "country",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "gpunk",
+     "name": "Garage Punk & Psychobilly",
+     "genre": "punk",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 72,
+   "status": "done (v1.4.0)"
+  },
+  {
+   "batch": 2,
+   "phase": "A: lift Tier 1-2 styles to 12",
+   "styles": [
+    {
+     "code": "indust",
+     "name": "Industrial Metal",
+     "genre": "metal",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "mafioso",
+     "name": "Mafioso Rap",
+     "genre": "hiphop",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "primitive",
+     "name": "American Primitive & Fingerstyle",
+     "genre": "folk",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "reggaeton",
+     "name": "Reggaeton & Latin Urban",
+     "genre": "global",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "riot",
+     "name": "Riot Grrrl & Feminist Punk",
+     "genre": "punk",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "southasia",
+     "name": "South Asian",
+     "genre": "global",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "streetpunk",
+     "name": "Street Punk & Oi!",
+     "genre": "punk",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "western",
+     "name": "Western & Western Swing",
+     "genre": "country",
+     "now": 5,
+     "target": 12,
+     "add": 7,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "ambpop",
+     "name": "Ambient Pop",
+     "genre": "ambient",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "bebop",
+     "name": "Bebop",
+     "genre": "jazz",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 68,
+   "status": "done (v1.4.0)"
+  },
+  {
+   "batch": 3,
+   "phase": "A: lift Tier 1-2 styles to 12",
+   "styles": [
+    {
+     "code": "bigbeat",
+     "name": "Big Beat",
+     "genre": "electronic",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "calrock",
+     "name": "California & Soft Rock",
+     "genre": "rock",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "csoul",
+     "name": "Country Soul & Southern Gothic",
+     "genre": "country",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "dnb",
+     "name": "Jungle & Drum and Bass",
+     "genre": "electronic",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "dubtech",
+     "name": "Dub Techno",
+     "genre": "electronic",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "ebm",
+     "name": "Industrial & EBM",
+     "genre": "electronic",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "euro",
+     "name": "European Song & Folk",
+     "genre": "global",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": [
+      "Le Mystère des Voix Bulgares"
+     ]
+    },
+    {
+     "code": "folkm",
+     "name": "Folk & Atmospheric Metal",
+     "genre": "metal",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "folktron",
+     "name": "Folktronica & Indietronica",
+     "genre": "electronic",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "french",
+     "name": "French Touch & Electro",
+     "genre": "electronic",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 60,
+   "status": "done (v1.4.0)"
+  },
+  {
+   "batch": 4,
+   "phase": "A: lift Tier 1-2 styles to 12",
+   "styles": [
+    {
+     "code": "funkmetal",
+     "name": "Funk Metal",
+     "genre": "metal",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "mena",
+     "name": "Middle East & North Africa",
+     "genre": "global",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "oldtime",
+     "name": "Old-Time & Early Country",
+     "genre": "country",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "power",
+     "name": "Power & Symphonic Metal",
+     "genre": "metal",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "qs",
+     "name": "Quiet Storm & Smooth Soul",
+     "genre": "rnb",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "sweet",
+     "name": "Philly & Sweet Soul",
+     "genre": "rnb",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "ukg",
+     "name": "UK Garage, Dubstep & Bass",
+     "genre": "electronic",
+     "now": 6,
+     "target": 12,
+     "add": 6,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "actionrock",
+     "name": "Action Rock",
+     "genre": "hardrock",
+     "now": 7,
+     "target": 12,
+     "add": 5,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "afro",
+     "name": "Afrobeat & Afro-Funk",
+     "genre": "global",
+     "now": 7,
+     "target": 12,
+     "add": 5,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "core",
+     "name": "Metalcore & Mathcore",
+     "genre": "metal",
+     "now": 7,
+     "target": 12,
+     "add": 5,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 57,
+   "status": "done (v1.4.0)"
+  },
+  {
+   "batch": 5,
+   "phase": "A: lift Tier 1-2 styles to 12",
+   "styles": [
+    {
+     "code": "dpunk",
+     "name": "Dance-Punk",
+     "genre": "punk",
+     "now": 7,
+     "target": 12,
+     "add": 5,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "ecm",
+     "name": "ECM & Chamber Jazz",
+     "genre": "jazz",
+     "now": 7,
+     "target": 12,
+     "add": 5,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "gospel",
+     "name": "Gospel",
+     "genre": "rnb",
+     "now": 7,
+     "target": 12,
+     "add": 5,
+     "missingKeyArtists": [
+      "Kirk Franklin"
+     ]
+    },
+    {
+     "code": "kankyo",
+     "name": "Japanese Environmental",
+     "genre": "ambient",
+     "now": 7,
+     "target": 12,
+     "add": 5,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "latinj",
+     "name": "Latin Jazz & Bossa",
+     "genre": "jazz",
+     "now": 7,
+     "target": 12,
+     "add": 5,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "neotrad",
+     "name": "Neo-Traditional",
+     "genre": "country",
+     "now": 7,
+     "target": 12,
+     "add": 5,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "njs",
+     "name": "New Jack Swing & '90s R&B",
+     "genre": "rnb",
+     "now": 7,
+     "target": 12,
+     "add": 5,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "popsoul",
+     "name": "Pop Soul",
+     "genre": "rnb",
+     "now": 7,
+     "target": 12,
+     "add": 5,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "proto",
+     "name": "Proto-Punk",
+     "genre": "punk",
+     "now": 7,
+     "target": 12,
+     "add": 5,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "punknroll",
+     "name": "Punk 'n' Roll",
+     "genre": "punk",
+     "now": 7,
+     "target": 12,
+     "add": 5,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 50,
+   "status": "done (v1.4.0)"
+  },
+  {
+   "batch": 6,
+   "phase": "A: lift Tier 1-2 styles to 12",
+   "styles": [
+    {
+     "code": "ska",
+     "name": "Ska & 2 Tone",
+     "genre": "punk",
+     "now": 7,
+     "target": 12,
+     "add": 5,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "altpop",
+     "name": "Alt-Pop",
+     "genre": "pop",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "beats",
+     "name": "Beat Tapes & Instrumental",
+     "genre": "hiphop",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "celtic",
+     "name": "Irish & Celtic",
+     "genre": "global",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "clera",
+     "name": "Classical Era",
+     "genre": "classical",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": [
+      "Wolfgang Amadeus Mozart",
+      "Ludwig van Beethoven"
+     ]
+    },
+    {
+     "code": "contemp",
+     "name": "Contemporary Classical",
+     "genre": "classical",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": [
+      "David Lang",
+      "Harrison Birtwistle",
+      "John Tavener"
+     ]
+    },
+    {
+     "code": "desert",
+     "name": "Desert Blues & Tuareg",
+     "genre": "global",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "fourth",
+     "name": "Fourth World & Ambient Jazz",
+     "genre": "ambient",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "gaze",
+     "name": "Blackgaze & Doomgaze",
+     "genre": "metal",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "hyper",
+     "name": "Hyperpop",
+     "genre": "pop",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 41,
+   "status": "done (v1.4.0)"
+  },
+  {
+   "batch": 7,
+   "phase": "A: lift Tier 1-2 styles to 12",
+   "styles": [
+    {
+     "code": "loops",
+     "name": "Tape Loops & Hauntology",
+     "genre": "ambient",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "modc",
+     "name": "Modern & Pop Country",
+     "genre": "country",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "poprock",
+     "name": "Pop Rock",
+     "genre": "pop",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "punkblues",
+     "name": "Punk Blues",
+     "genre": "punk",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "s60",
+     "name": "'60s & Sunshine Pop",
+     "genre": "pop",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "sleaze",
+     "name": "Glam & Sleaze Metal",
+     "genre": "hardrock",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "song",
+     "name": "Art Song & Lieder",
+     "genre": "classical",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": [
+      "Franz Schubert",
+      "Robert Schumann",
+      "Richard Strauss"
+     ]
+    },
+    {
+     "code": "soulj",
+     "name": "Soul Jazz & Groove",
+     "genre": "jazz",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "swing",
+     "name": "Early Jazz & Swing",
+     "genre": "jazz",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "trad",
+     "name": "Traditional & Old-Time",
+     "genre": "folk",
+     "now": 8,
+     "target": 12,
+     "add": 4,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 40,
+   "status": "done (v1.4.0)"
+  },
+  {
+   "batch": 8,
+   "phase": "A: lift Tier 1-2 styles to 12",
+   "styles": [
+    {
+     "code": "asia",
+     "name": "East Asian Pop & Psych",
+     "genre": "global",
+     "now": 9,
+     "target": 12,
+     "add": 3,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "britpop",
+     "name": "Britpop & Baggy",
+     "genre": "rock",
+     "now": 9,
+     "target": 12,
+     "add": 3,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "expclub",
+     "name": "Experimental & Deconstructed Club",
+     "genre": "electronic",
+     "now": 9,
+     "target": 12,
+     "add": 3,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "honky",
+     "name": "Honky-Tonk & Classic Country",
+     "genre": "country",
+     "now": 9,
+     "target": 12,
+     "add": 3,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "kraut",
+     "name": "Krautrock",
+     "genre": "rock",
+     "now": 9,
+     "target": 12,
+     "add": 3,
+     "missingKeyArtists": [
+      "Harmonia",
+      "Cluster"
+     ]
+    },
+    {
+     "code": "minimal",
+     "name": "Minimal & Microhouse",
+     "genre": "electronic",
+     "now": 9,
+     "target": 12,
+     "add": 3,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "nash",
+     "name": "Nashville Sound & Countrypolitan",
+     "genre": "country",
+     "now": 9,
+     "target": 12,
+     "add": 3,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "opera",
+     "name": "Opera & Oratorio",
+     "genre": "classical",
+     "now": 9,
+     "target": 12,
+     "add": 3,
+     "missingKeyArtists": [
+      "Claudio Monteverdi",
+      "George Frideric Handel",
+      "Richard Wagner",
+      "Giacomo Puccini"
+     ]
+    },
+    {
+     "code": "trap",
+     "name": "Trap",
+     "genre": "hiphop",
+     "now": 9,
+     "target": 12,
+     "add": 3,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "altmetal",
+     "name": "Alt & Nu Metal",
+     "genre": "metal",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 29,
+   "status": "done (v1.4.0)"
+  },
+  {
+   "batch": 9,
+   "phase": "A: lift Tier 1-2 styles to 12",
+   "styles": [
+    {
+     "code": "ambfolk",
+     "name": "Ambient Folk & Field Recordings",
+     "genre": "ambient",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "baroque",
+     "name": "Baroque",
+     "genre": "classical",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": [
+      "Johann Sebastian Bach",
+      "George Frideric Handel",
+      "Antonio Vivaldi"
+     ]
+    },
+    {
+     "code": "blue",
+     "name": "Bluegrass",
+     "genre": "country",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "brinv",
+     "name": "British Invasion & '60s Rock",
+     "genre": "rock",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": [
+      "The Who"
+     ]
+    },
+    {
+     "code": "cool",
+     "name": "Cool & West Coast Jazz",
+     "genre": "jazz",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "darkamb",
+     "name": "Dark Ambient",
+     "genre": "ambient",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "deep",
+     "name": "Southern & Deep Soul",
+     "genre": "rnb",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "disco",
+     "name": "Disco & Boogie",
+     "genre": "rnb",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "minim",
+     "name": "Minimalism",
+     "genre": "classical",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": [
+      "John Adams"
+     ]
+    },
+    {
+     "code": "newage",
+     "name": "New Age",
+     "genre": "ambient",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 20,
+   "status": "done (v1.4.0)"
+  },
+  {
+   "batch": 10,
+   "phase": "A: lift Tier 1-2 styles to 12",
+   "styles": [
+    {
+     "code": "orch",
+     "name": "Big Band & Orchestral Jazz",
+     "genre": "jazz",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": [
+      "Gil Evans"
+     ]
+    },
+    {
+     "code": "phc",
+     "name": "Post-Hardcore",
+     "genre": "punk",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "pioneer",
+     "name": "Synth Pioneers & Kosmische",
+     "genre": "electronic",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "powerpop",
+     "name": "Power Pop",
+     "genre": "rock",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "pub",
+     "name": "Pub Rock & Aussie Boogie",
+     "genre": "hardrock",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "reggae",
+     "name": "Reggae & Dub",
+     "genre": "global",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": [
+      "Lee 'Scratch' Perry",
+      "King Tubby"
+     ]
+    },
+    {
+     "code": "revival",
+     "name": "Folk Revival & Protest",
+     "genre": "folk",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "score",
+     "name": "Film & TV Scores",
+     "genre": "ambient",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "thrash",
+     "name": "Thrash & Groove",
+     "genre": "metal",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "vocal",
+     "name": "Vocal Jazz",
+     "genre": "jazz",
+     "now": 10,
+     "target": 12,
+     "add": 2,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 20,
+   "status": "done (v1.4.0)"
+  },
+  {
+   "batch": 11,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "ambtech",
+     "name": "Ambient Techno & Ambient House",
+     "genre": "electronic",
+     "now": 11,
+     "target": 31,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "concerto",
+     "name": "Concertos",
+     "genre": "classical",
+     "now": 11,
+     "target": 31,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "grunge",
+     "name": "Grunge",
+     "genre": "rock",
+     "now": 11,
+     "target": 31,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "memphis",
+     "name": "Memphis Rap",
+     "genre": "hiphop",
+     "now": 11,
+     "target": 31,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "neopsy",
+     "name": "Neo-Psychedelia",
+     "genre": "indie",
+     "now": 11,
+     "target": 31,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 12,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "poprap",
+     "name": "Pop Rap",
+     "genre": "hiphop",
+     "now": 11,
+     "target": 31,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "postm",
+     "name": "Post-Metal",
+     "genre": "metal",
+     "now": 11,
+     "target": 31,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "sludge",
+     "name": "Sludge",
+     "genre": "metal",
+     "now": 11,
+     "target": 31,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "actionrock",
+     "name": "Action Rock",
+     "genre": "hardrock",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "altpop",
+     "name": "Alt-Pop",
+     "genre": "pop",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 13,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "anthememo",
+     "name": "Anthem Emo",
+     "genre": "punk",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "asia",
+     "name": "East Asian Pop & Psych",
+     "genre": "global",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "baker",
+     "name": "Bakersfield Sound",
+     "genre": "country",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "baroque",
+     "name": "Baroque",
+     "genre": "classical",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": [
+      "Johann Sebastian Bach",
+      "George Frideric Handel",
+      "Antonio Vivaldi"
+     ]
+    },
+    {
+     "code": "beats",
+     "name": "Beat Tapes & Instrumental",
+     "genre": "hiphop",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 14,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "bebop",
+     "name": "Bebop",
+     "genre": "jazz",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "bigbeat",
+     "name": "Big Beat",
+     "genre": "electronic",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "brinv",
+     "name": "British Invasion & '60s Rock",
+     "genre": "rock",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "britpop",
+     "name": "Britpop & Baggy",
+     "genre": "rock",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "calrock",
+     "name": "California & Soft Rock",
+     "genre": "rock",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 15,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "chamber",
+     "name": "Chamber Music & String Quartets",
+     "genre": "classical",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "clera",
+     "name": "Classical Era",
+     "genre": "classical",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": [
+      "Wolfgang Amadeus Mozart",
+      "Ludwig van Beethoven"
+     ]
+    },
+    {
+     "code": "contemp",
+     "name": "Contemporary Classical",
+     "genre": "classical",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": [
+      "David Lang",
+      "Harrison Birtwistle",
+      "John Tavener"
+     ]
+    },
+    {
+     "code": "cool",
+     "name": "Cool & West Coast Jazz",
+     "genre": "jazz",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "core",
+     "name": "Metalcore & Mathcore",
+     "genre": "metal",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 16,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "cosmic",
+     "name": "Cosmic & Country Rock",
+     "genre": "country",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "darkamb",
+     "name": "Dark Ambient",
+     "genre": "ambient",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "darkfolk",
+     "name": "Dark & Gothic Folk",
+     "genre": "folk",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "desert",
+     "name": "Desert Blues & Tuareg",
+     "genre": "global",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "dnb",
+     "name": "Jungle & Drum and Bass",
+     "genre": "electronic",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 17,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "dpunk",
+     "name": "Dance-Punk",
+     "genre": "punk",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "dronem",
+     "name": "Drone Metal",
+     "genre": "metal",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "dubtech",
+     "name": "Dub Techno",
+     "genre": "electronic",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "earlym",
+     "name": "Medieval & Renaissance",
+     "genre": "classical",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": [
+      "Hildegard of Bingen",
+      "Thomas Tallis",
+      "Gregorio Allegri",
+      "Claudio Monteverdi"
+     ]
+    },
+    {
+     "code": "ebm",
+     "name": "Industrial & EBM",
+     "genre": "electronic",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 18,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "ecm",
+     "name": "ECM & Chamber Jazz",
+     "genre": "jazz",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "electronica",
+     "name": "Electronica",
+     "genre": "electronic",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "ethio",
+     "name": "Ethiopian & Ethio-Jazz",
+     "genre": "global",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "euro",
+     "name": "European Song & Folk",
+     "genre": "global",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": [
+      "Le Mystère des Voix Bulgares"
+     ]
+    },
+    {
+     "code": "expclub",
+     "name": "Experimental & Deconstructed Club",
+     "genre": "electronic",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 19,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "flamenco",
+     "name": "Flamenco & Iberian",
+     "genre": "global",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "folkm",
+     "name": "Folk & Atmospheric Metal",
+     "genre": "metal",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "folkpunk",
+     "name": "Folk Punk & Anti-Folk",
+     "genre": "folk",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "folktron",
+     "name": "Folktronica & Indietronica",
+     "genre": "electronic",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "french",
+     "name": "French Touch & Electro",
+     "genre": "electronic",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 20,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "funkmetal",
+     "name": "Funk Metal",
+     "genre": "metal",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "gaze",
+     "name": "Blackgaze & Doomgaze",
+     "genre": "metal",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "gospel",
+     "name": "Gospel",
+     "genre": "rnb",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "gothc",
+     "name": "Gothic Country & Cowboy Noir",
+     "genre": "country",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "gpunk",
+     "name": "Garage Punk & Psychobilly",
+     "genre": "punk",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 21,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "hc",
+     "name": "Hardcore",
+     "genre": "punk",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "kankyo",
+     "name": "Japanese Environmental",
+     "genre": "ambient",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "kraut",
+     "name": "Krautrock",
+     "genre": "rock",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": [
+      "Harmonia",
+      "Cluster"
+     ]
+    },
+    {
+     "code": "loops",
+     "name": "Tape Loops & Hauntology",
+     "genre": "ambient",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "mafioso",
+     "name": "Mafioso Rap",
+     "genre": "hiphop",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 22,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "mena",
+     "name": "Middle East & North Africa",
+     "genre": "global",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "minim",
+     "name": "Minimalism",
+     "genre": "classical",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": [
+      "John Adams"
+     ]
+    },
+    {
+     "code": "minimal",
+     "name": "Minimal & Microhouse",
+     "genre": "electronic",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "modc",
+     "name": "Modern & Pop Country",
+     "genre": "country",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "neotrad",
+     "name": "Neo-Traditional",
+     "genre": "country",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 23,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "newage",
+     "name": "New Age",
+     "genre": "ambient",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "njs",
+     "name": "New Jack Swing & '90s R&B",
+     "genre": "rnb",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "oldtime",
+     "name": "Old-Time & Early Country",
+     "genre": "country",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "opera",
+     "name": "Opera & Oratorio",
+     "genre": "classical",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": [
+      "Claudio Monteverdi",
+      "George Frideric Handel",
+      "Richard Wagner",
+      "Giacomo Puccini"
+     ]
+    },
+    {
+     "code": "phc",
+     "name": "Post-Hardcore",
+     "genre": "punk",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 24,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "popsoul",
+     "name": "Pop Soul",
+     "genre": "rnb",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "powerpop",
+     "name": "Power Pop",
+     "genre": "rock",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "primitive",
+     "name": "American Primitive & Fingerstyle",
+     "genre": "folk",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "pub",
+     "name": "Pub Rock & Aussie Boogie",
+     "genre": "hardrock",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "punkblues",
+     "name": "Punk Blues",
+     "genre": "punk",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 25,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "qs",
+     "name": "Quiet Storm & Smooth Soul",
+     "genre": "rnb",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "reggae",
+     "name": "Reggae & Dub",
+     "genre": "global",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": [
+      "Lee 'Scratch' Perry",
+      "King Tubby"
+     ]
+    },
+    {
+     "code": "reggaeton",
+     "name": "Reggaeton & Latin Urban",
+     "genre": "global",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "revival",
+     "name": "Folk Revival & Protest",
+     "genre": "folk",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "revive",
+     "name": "Post-Punk & Garage Revival",
+     "genre": "indie",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 26,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "riot",
+     "name": "Riot Grrrl & Feminist Punk",
+     "genre": "punk",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "s60",
+     "name": "'60s & Sunshine Pop",
+     "genre": "pop",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "ska",
+     "name": "Ska & 2 Tone",
+     "genre": "punk",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "sleaze",
+     "name": "Glam & Sleaze Metal",
+     "genre": "hardrock",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "softrock",
+     "name": "Soft Rock & Yacht",
+     "genre": "pop",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": [
+      "Hall & Oates"
+     ]
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 27,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "song",
+     "name": "Art Song & Lieder",
+     "genre": "classical",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": [
+      "Franz Schubert",
+      "Robert Schumann",
+      "Richard Strauss"
+     ]
+    },
+    {
+     "code": "sophist",
+     "name": "Sophisti-Pop",
+     "genre": "pop",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "soulj",
+     "name": "Soul Jazz & Groove",
+     "genre": "jazz",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "southasia",
+     "name": "South Asian",
+     "genre": "global",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "streetpunk",
+     "name": "Street Punk & Oi!",
+     "genre": "punk",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 28,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "sweet",
+     "name": "Philly & Sweet Soul",
+     "genre": "rnb",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "tango",
+     "name": "Tango",
+     "genre": "global",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "techno",
+     "name": "Techno",
+     "genre": "electronic",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "texas",
+     "name": "Texas Songwriters",
+     "genre": "country",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "trap",
+     "name": "Trap",
+     "genre": "hiphop",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 29,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "ukg",
+     "name": "UK Garage, Dubstep & Bass",
+     "genre": "electronic",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "vocal",
+     "name": "Vocal Jazz",
+     "genre": "jazz",
+     "now": 12,
+     "target": 32,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "afro",
+     "name": "Afrobeat & Afro-Funk",
+     "genre": "global",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "altmetal",
+     "name": "Alt & Nu Metal",
+     "genre": "metal",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "ambfolk",
+     "name": "Ambient Folk & Field Recordings",
+     "genre": "ambient",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 30,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "ambpop",
+     "name": "Ambient Pop",
+     "genre": "ambient",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "celtic",
+     "name": "Irish & Celtic",
+     "genre": "global",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "csoul",
+     "name": "Country Soul & Southern Gothic",
+     "genre": "country",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "death",
+     "name": "Death Metal",
+     "genre": "metal",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "emo",
+     "name": "Emo & Midwest Emo",
+     "genre": "punk",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 31,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "fourth",
+     "name": "Fourth World & Ambient Jazz",
+     "genre": "ambient",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "hardcorehh",
+     "name": "Hardcore Hip Hop",
+     "genre": "hiphop",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "honky",
+     "name": "Honky-Tonk & Classic Country",
+     "genre": "country",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "hyper",
+     "name": "Hyperpop",
+     "genre": "pop",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "indust",
+     "name": "Industrial Metal",
+     "genre": "metal",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 32,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "latfolk",
+     "name": "Latin American Folk & Nueva Canción",
+     "genre": "global",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "latinj",
+     "name": "Latin Jazz & Bossa",
+     "genre": "jazz",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "modern20",
+     "name": "20th-Century Modernism",
+     "genre": "classical",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": [
+      "Igor Stravinsky",
+      "Dmitri Shostakovich",
+      "Olivier Messiaen",
+      "György Ligeti",
+      "Henryk Górecki"
+     ]
+    },
+    {
+     "code": "modernrock",
+     "name": "Modern Rock",
+     "genre": "rock",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "nash",
+     "name": "Nashville Sound & Countrypolitan",
+     "genre": "country",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 33,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "newjazz",
+     "name": "Modern & UK Jazz",
+     "genre": "jazz",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "pioneer",
+     "name": "Synth Pioneers & Kosmische",
+     "genre": "electronic",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "poppunk",
+     "name": "Pop Punk",
+     "genre": "punk",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "poprock",
+     "name": "Pop Rock",
+     "genre": "pop",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "power",
+     "name": "Power & Symphonic Metal",
+     "genre": "metal",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 34,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "proto",
+     "name": "Proto-Punk",
+     "genre": "punk",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "rap",
+     "name": "Mainstream Rap",
+     "genre": "hiphop",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "salsa",
+     "name": "Salsa, Son & Afro-Cuban",
+     "genre": "global",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "score",
+     "name": "Film & TV Scores",
+     "genre": "ambient",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "shoe",
+     "name": "Shoegaze",
+     "genre": "indie",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 35,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "slow",
+     "name": "Slowcore & Sadcore",
+     "genre": "indie",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "swing",
+     "name": "Early Jazz & Swing",
+     "genre": "jazz",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "thrash",
+     "name": "Thrash & Groove",
+     "genre": "metal",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "western",
+     "name": "Western & Western Swing",
+     "genre": "country",
+     "now": 13,
+     "target": 33,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "bossa",
+     "name": "Bossa Nova & Samba",
+     "genre": "global",
+     "now": 14,
+     "target": 34,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 36,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "deep",
+     "name": "Southern & Deep Soul",
+     "genre": "rnb",
+     "now": 14,
+     "target": 34,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "disco",
+     "name": "Disco & Boogie",
+     "genre": "rnb",
+     "now": 14,
+     "target": 34,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "free",
+     "name": "Free & Avant-Garde",
+     "genre": "jazz",
+     "now": 14,
+     "target": 34,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "idm",
+     "name": "IDM & Braindance",
+     "genre": "electronic",
+     "now": 14,
+     "target": 34,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "jazzrock",
+     "name": "Jazz Rock & Canterbury",
+     "genre": "rock",
+     "now": 14,
+     "target": 34,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 37,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "modern",
+     "name": "Modern R&B",
+     "genre": "rnb",
+     "now": 14,
+     "target": 34,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "modular",
+     "name": "Synth & Modular",
+     "genre": "ambient",
+     "now": 14,
+     "target": 34,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "progm",
+     "name": "Progressive Metal",
+     "genre": "metal",
+     "now": 14,
+     "target": 34,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "psyfolk",
+     "name": "Psych & Freak Folk",
+     "genre": "folk",
+     "now": 14,
+     "target": 34,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "spacerock",
+     "name": "Psychedelic Space Rock",
+     "genre": "rock",
+     "now": 14,
+     "target": 34,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 38,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "spirit",
+     "name": "Spiritual Jazz",
+     "genre": "jazz",
+     "now": 14,
+     "target": 34,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "synthw",
+     "name": "Synthwave & Chillwave",
+     "genre": "electronic",
+     "now": 14,
+     "target": 34,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "trad",
+     "name": "Traditional & Old-Time",
+     "genre": "folk",
+     "now": 14,
+     "target": 34,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "trip",
+     "name": "Trip-Hop",
+     "genre": "electronic",
+     "now": 14,
+     "target": 34,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "wafrica",
+     "name": "West & Central African",
+     "genre": "global",
+     "now": 14,
+     "target": 34,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 39,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "berlin",
+     "name": "Berlin School & Kosmische",
+     "genre": "ambient",
+     "now": 15,
+     "target": 35,
+     "add": 20,
+     "missingKeyArtists": [
+      "Klaus Schulze"
+     ]
+    },
+    {
+     "code": "blue",
+     "name": "Bluegrass",
+     "genre": "country",
+     "now": 15,
+     "target": 35,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "intl",
+     "name": "UK & International",
+     "genre": "hiphop",
+     "now": 15,
+     "target": 35,
+     "add": 20,
+     "missingKeyArtists": [
+      "Ana Tijoux (Makiza)"
+     ]
+    },
+    {
+     "code": "modal",
+     "name": "Modal & Post-Bop",
+     "genre": "jazz",
+     "now": 15,
+     "target": 35,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "northern",
+     "name": "Northern Soul",
+     "genre": "rnb",
+     "now": 15,
+     "target": 35,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 40,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "nwave",
+     "name": "New Wave",
+     "genre": "punk",
+     "now": 15,
+     "target": 35,
+     "add": 20,
+     "missingKeyArtists": [
+      "Blondie"
+     ]
+    },
+    {
+     "code": "punknroll",
+     "name": "Punk 'n' Roll",
+     "genre": "punk",
+     "now": 15,
+     "target": 35,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "retro",
+     "name": "Retro & Modern Hard Rock",
+     "genre": "hardrock",
+     "now": 15,
+     "target": 35,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "retrosoul",
+     "name": "Retro & Blue-Eyed Soul",
+     "genre": "rnb",
+     "now": 15,
+     "target": 35,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "artpunk",
+     "name": "Art Punk",
+     "genre": "punk",
+     "now": 16,
+     "target": 36,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 41,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "hardbop",
+     "name": "Hard Bop",
+     "genre": "jazz",
+     "now": 16,
+     "target": 36,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "old",
+     "name": "Old School & Golden Age",
+     "genre": "hiphop",
+     "now": 16,
+     "target": 36,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "orch",
+     "name": "Big Band & Orchestral Jazz",
+     "genre": "jazz",
+     "now": 16,
+     "target": 36,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "outlaw",
+     "name": "Outlaw Country",
+     "genre": "country",
+     "now": 16,
+     "target": 36,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "sblues",
+     "name": "Blues & Soul-Blues",
+     "genre": "rnb",
+     "now": 16,
+     "target": 36,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 42,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "wc90",
+     "name": "'90s West Coast & G-Funk",
+     "genre": "hiphop",
+     "now": 16,
+     "target": 36,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "black",
+     "name": "Black Metal",
+     "genre": "metal",
+     "now": 17,
+     "target": 37,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "underground",
+     "name": "Underground Rap",
+     "genre": "hiphop",
+     "now": 17,
+     "target": 37,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "bedroom",
+     "name": "Bedroom & Indie Pop",
+     "genre": "pop",
+     "now": 18,
+     "target": 38,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "down",
+     "name": "Downtempo & Chill",
+     "genre": "electronic",
+     "now": 18,
+     "target": 38,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 43,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "heartland",
+     "name": "Heartland Rock",
+     "genre": "rock",
+     "now": 18,
+     "target": 38,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "house",
+     "name": "House",
+     "genre": "electronic",
+     "now": 18,
+     "target": 38,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "piano",
+     "name": "'70s Singer-Songwriter Pop",
+     "genre": "pop",
+     "now": 18,
+     "target": 38,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "amb",
+     "name": "Classic Ambient",
+     "genre": "ambient",
+     "now": 19,
+     "target": 39,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "arena",
+     "name": "Arena Rock & AOR",
+     "genre": "hardrock",
+     "now": 19,
+     "target": 39,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 44,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "cpiano",
+     "name": "Solo Piano",
+     "genre": "classical",
+     "now": 19,
+     "target": 39,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "garage",
+     "name": "Garage Rock",
+     "genre": "rock",
+     "now": 19,
+     "target": 39,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "glam",
+     "name": "Glam Rock",
+     "genre": "rock",
+     "now": 19,
+     "target": 39,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "jpiano",
+     "name": "Piano Trio & Solo Piano",
+     "genre": "jazz",
+     "now": 19,
+     "target": 39,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "srock",
+     "name": "Southern Rock",
+     "genre": "rock",
+     "now": 19,
+     "target": 39,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 100,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  },
+  {
+   "batch": 45,
+   "phase": "B: Tier 3 +20",
+   "styles": [
+    {
+     "code": "chfolk",
+     "name": "Chamber & Baroque Folk",
+     "genre": "folk",
+     "now": 20,
+     "target": 40,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "fusion",
+     "name": "Fusion & Jazz-Funk",
+     "genre": "jazz",
+     "now": 20,
+     "target": 40,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "lofi",
+     "name": "Lo-Fi & Slacker",
+     "genre": "indie",
+     "now": 20,
+     "target": 40,
+     "add": 20,
+     "missingKeyArtists": []
+    },
+    {
+     "code": "neoclass",
+     "name": "Neo-Classical & Piano Ambient",
+     "genre": "ambient",
+     "now": 20,
+     "target": 40,
+     "add": 20,
+     "missingKeyArtists": []
+    }
+   ],
+   "albums": 80,
+   "status": "superseded by fill-to-25 (v1.5.0)"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+[
+ {
+  "key": "Stratosfear|Tangerine Dream",
+  "styles": "berlin pioneer",
+  "conf": "medium",
+  "why": "Fits Synth Pioneers & Kosmische; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Endtroducing.....|DJ Shadow",
+  "styles": "wc beats trip",
+  "conf": "high",
+  "why": "Fits Trip-Hop; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Trans-Europe Express|Kraftwerk",
+  "styles": "pioneer synth ebm",
+  "conf": "high",
+  "why": "Fits Industrial & EBM; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "In Sides|Orbital",
+  "styles": "techno electronica",
+  "conf": "high",
+  "why": "Fits Electronica; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Leftism|Leftfield",
+  "styles": "house electronica",
+  "conf": "high",
+  "why": "Fits Electronica; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]

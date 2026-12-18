@@ -1,0 +1,90 @@
+{
+  "release": "1.6.1-dev.81",
+  "date": "2026-12-18",
+  "focus": "Widely recognized pop, R&B and hip-hop artists",
+  "artists": [
+    "Michael Jackson",
+    "Mariah Carey",
+    "Rihanna",
+    "Jay-Z",
+    "Kanye West",
+    "Lady Gaga",
+    "Adele",
+    "Justin Timberlake",
+    "Bruno Mars",
+    "Billie Eilish"
+  ],
+  "relationships": [
+    {
+      "from": "Michael Jackson",
+      "to": "Quincy Jones",
+      "type": "producer",
+      "source": "https://rockhall.com/inductees/michael-jackson/"
+    },
+    {
+      "from": "Michael Jackson",
+      "to": "Paul McCartney",
+      "type": "collaborator",
+      "source": "https://www.grammy.com/artists/michael-jackson/12386"
+    },
+    {
+      "from": "Mariah Carey",
+      "to": "Jermaine Dupri",
+      "type": "producer",
+      "source": "https://www.grammy.com/artists/mariah-carey/856"
+    },
+    {
+      "from": "Rihanna",
+      "to": "Jay-Z",
+      "type": "collaborator",
+      "source": "https://www.grammy.com/artists/rihanna/5943"
+    },
+    {
+      "from": "Jay-Z",
+      "to": "Kanye West",
+      "type": "collaborator",
+      "source": "https://www.grammy.com/artists/jay-z/9815"
+    },
+    {
+      "from": "Kanye West",
+      "to": "Jay-Z",
+      "type": "collaborator",
+      "source": "https://www.grammy.com/artists/kanye-west/6900"
+    },
+    {
+      "from": "Lady Gaga",
+      "to": "Beyoncé",
+      "type": "collaborator",
+      "source": "https://www.grammy.com/artists/lady-gaga/3611"
+    },
+    {
+      "from": "Justin Timberlake",
+      "to": "Timbaland",
+      "type": "producer",
+      "source": "https://www.grammy.com/artists/justin-timberlake/10270"
+    },
+    {
+      "from": "Bruno Mars",
+      "to": "Anderson .Paak",
+      "type": "collaborator",
+      "source": "https://www.grammy.com/artists/bruno-mars/5082"
+    },
+    {
+      "from": "Billie Eilish",
+      "to": "Finneas",
+      "type": "collaborator",
+      "source": "https://www.grammy.com/artists/billie-eilish/251741"
+    },
+    {
+      "from": "Adele",
+      "to": "Paul Epworth",
+      "type": "producer",
+      "source": "https://www.grammy.com/artists/adele/5903"
+    }
+  ],
+  "counts": {
+    "artistProfiles": 193,
+    "artistRelationships": 320,
+    "albumHistories": 396
+  }
+}

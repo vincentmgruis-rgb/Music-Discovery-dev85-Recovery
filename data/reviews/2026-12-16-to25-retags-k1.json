@@ -1,0 +1,146 @@
+[
+ {
+  "key": "Hell Hath No Fury|Clipse",
+  "styles": "ec street hardcorehh mafioso south",
+  "conf": "high",
+  "why": "Fits Mafioso Rap, Southern; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Hard to Earn|Gang Starr",
+  "styles": "ec boom hardcorehh",
+  "conf": "high",
+  "why": "Fits Hardcore Hip Hop; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Beggars Banquet|The Rolling Stones",
+  "styles": "classic brock brinv",
+  "conf": "high",
+  "why": "Fits British Invasion & '60s Rock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Deluxe|Harmonia",
+  "styles": "pioneer kraut",
+  "conf": "medium",
+  "why": "Fits Krautrock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Zuckerzeit|Cluster",
+  "styles": "pioneer kraut",
+  "conf": "high",
+  "why": "Fits Krautrock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Sowiesoso|Cluster",
+  "styles": "berlin amb kraut",
+  "conf": "medium",
+  "why": "Fits Krautrock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Heart Like a Wheel|Linda Ronstadt",
+  "styles": "cosmic calrock",
+  "conf": "high",
+  "why": "Fits California & Soft Rock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Crosby, Stills & Nash|Crosby, Stills & Nash",
+  "styles": "folkrock calrock",
+  "conf": "high",
+  "why": "Fits California & Soft Rock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Déjà Vu|Crosby, Stills, Nash & Young",
+  "styles": "folkrock calrock",
+  "conf": "high",
+  "why": "Fits California & Soft Rock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Boys and Girls in America|The Hold Steady",
+  "styles": "irock heartland",
+  "conf": "medium",
+  "why": "Fits Heartland Rock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Badmotorfinger|Soundgarden",
+  "styles": "althr grunge",
+  "conf": "high",
+  "why": "Fits Grunge; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Facelift|Alice in Chains",
+  "styles": "althr grunge",
+  "conf": "high",
+  "why": "Fits Grunge; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Apple|Mother Love Bone",
+  "styles": "althr grunge",
+  "conf": "medium",
+  "why": "Fits Grunge; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Purple|Stone Temple Pilots",
+  "styles": "althr grunge",
+  "conf": "high",
+  "why": "Fits Grunge; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Royal Blood|Royal Blood",
+  "styles": "retro modernrock",
+  "conf": "medium",
+  "why": "Fits Modern Rock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Songs for the Deaf|Queens of the Stone Age",
+  "styles": "stoner modernrock",
+  "conf": "high",
+  "why": "Fits Modern Rock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]

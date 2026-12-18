@@ -1,0 +1,11 @@
+const {JSDOM}=require('jsdom');const fs=require('fs');
+const stub="window.claude={use:n=>Promise.resolve(n==='user'?{can:()=>Promise.resolve(false),id:()=>Promise.resolve('u9')}:null)};";
+const html=fs.readFileSync(require('path').join(__dirname,'..','app','offline-copy.txt'),'utf8').replace('<script>window.MPG_OFFLINE=true;</script>','<script>'+stub+'</script>');
+const dom=new JSDOM(html,{runScripts:'dangerously',pretendToBeVisual:true,url:'https://example.org/'});
+setTimeout(()=>{const d=dom.window.document;
+ const c=d.querySelector('#cards .card'); c.querySelector('[data-act="l"]').click(); c.querySelector('[data-act="note"]').click();
+ const ta=c.querySelector('textarea.noteta'); ta.value='Loved the horns'; ta.dispatchEvent(new dom.window.Event('input',{bubbles:true}));
+ const b=d.getElementById('dlLists'); console.log('viewer: lists button:',b.hidden?'hidden':b.textContent,'| set/offline hidden:',d.getElementById('dlSet').hidden,d.getElementById('dlOffline').hidden);
+ b.click(); console.log('copied text starts:',d.getElementById('copyTa').value.split('\n').slice(0,2).join(' / ').slice(0,160));
+ console.log('notes panel:',d.getElementById('notesSum').textContent,'| progress:',d.getElementById('progSum').textContent);
+},200);

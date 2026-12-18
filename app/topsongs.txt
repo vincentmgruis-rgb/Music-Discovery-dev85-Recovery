@@ -1,0 +1,161 @@
+# RYM all-time top songs, ranks 1-160 as pasted on 2026-12-15: rank|release title|artist|track (as in keytracks/singles)|RYM genre|RYM title
+1|Red|King Crimson|Starless|Progressive Rock|Starless
+2|Sgt. Pepper's Lonely Hearts Club Band|The Beatles|A Day in the Life|Art Rock|A Day in the Life
+3|"Heroes"|David Bowie|"Heroes"|Art Rock|"Heroes"
+4|Wish You Were Here|Pink Floyd|Shine On You Crazy Diamond (Parts I–V)|Progressive Rock|Shine On You Crazy Diamond (1-5)
+5|Magical Mystery Tour|The Beatles|Strawberry Fields Forever|Psychedelic Pop|Strawberry Fields Forever
+6|In the Court of the Crimson King|King Crimson|21st Century Schizoid Man|Progressive Rock|21st Century Schizoid Man (Including 'Mirrors')
+7|Lift Your Skinny Fists Like Antennas to Heaven|Godspeed You! Black Emperor|Sleep|Post-Rock|Sleep
+8|The Queen Is Dead|The Smiths|There Is a Light That Never Goes Out|Jangle Pop|There Is a Light That Never Goes Out
+9|OK Computer|Radiohead|Paranoid Android|Alternative Rock|Paranoid Android
+10|Loveless|My Bloody Valentine|When You Sleep|Shoegaze|When You Sleep
+11|good kid, m.A.A.d city|Kendrick Lamar|Sing About Me, I'm Dying of Thirst|Conscious Hip Hop|Sing About Me, I'm Dying of Thirst
+12|Remain in Light|Talking Heads|Once in a Lifetime|New Wave|Once in a Lifetime
+13|Meddle|Pink Floyd|Echoes|Progressive Rock|Echoes
+14|Hunky Dory|David Bowie|Life on Mars?|Piano Rock|Life on Mars?
+15|In Rainbows|Radiohead|Weird Fishes / Arpeggi|Art Rock|Weird Fishes / Arpeggi
+16|Souvlaki|Slowdive|When the Sun Hits|Shoegaze|When the Sun Hits
+17|Wish You Were Here|Pink Floyd|Wish You Were Here|Art Rock|Wish You Were Here
+18|Fantasmas|Willie Colón|Oh, que sera?|Salsa|Oh, que sera?
+19|The Rise and Fall of Ziggy Stardust and the Spiders from Mars|David Bowie|Starman|Glam Rock|Starman
+20|Thriller|Michael Jackson|Billie Jean|Dance-Pop|Billie Jean
+21|Soundtracks for the Blind|Swans|Helpless Child|Post-Rock|Helpless Child
+22|Pet Sounds|The Beach Boys|Wouldn't It Be Nice|Sunshine Pop|Wouldn't It Be Nice
+23|Kid A|Radiohead|How to Disappear Completely|Art Rock|How to Disappear Completely
+24|Atrocity Exhibition|Danny Brown|Ain't It Funny|Experimental Hip Hop|Ain't It Funny
+25|Marquee Moon|Television|Marquee Moon|Art Rock|Marquee Moon
+26|Violator|Depeche Mode|Enjoy the Silence|Synthpop|Enjoy the Silence
+27|Electric Ladyland|The Jimi Hendrix Experience|All Along the Watchtower|Acid Rock|All Along the Watchtower
+28|The Dark Side of the Moon|Pink Floyd|Time|Progressive Rock|Time
+29|Heaven or Las Vegas|Cocteau Twins|Heaven or Las Vegas|Dream Pop|Heaven or Las Vegas
+30|Madvillainy|Madvillain|All Caps|Abstract Hip Hop|All Caps
+31|MM..FOOD|MF DOOM|Rapp Snitch Knishes|Conscious Hip Hop|Rapp Snitch Knishes
+32|To Pimp a Butterfly|Kendrick Lamar|Wesley's Theory|Conscious Hip Hop|Wesley's Theory
+33|Soundtracks for the Blind|Swans|The Sound|Post-Rock|The Sound
+34|Pet Sounds|The Beach Boys|God Only Knows|Baroque Pop|God Only Knows
+35|The Magnolia Electric Co|Songs: Ohia|Farewell Transmission|Alt-Country|Farewell Transmission
+36|Purple Rain|Prince and The Revolution|Purple Rain|Pop Rock|Purple Rain
+37|The Infamous|Mobb Deep|Shook Ones, Pt. II|Boom Bap|Shook Ones Pt. II
+38|The Wall|Pink Floyd|Comfortably Numb|Art Rock|Comfortably Numb
+39|98.12.28 Otokotachi no Wakare|Fishmans|Long Season|Neo-Psychedelia|Long Season
+40|The Beatles (White Album)|The Beatles|While My Guitar Gently Weeps|Blues Rock|While My Guitar Gently Weeps
+41|The Glow Pt. 2|The Microphones|The Glow Pt. 2|Slacker Rock|The Glow Pt. 2
+42|The Money Store|Death Grips|Hacker|Industrial Hip Hop|Hacker
+43|Jenny Death|Death Grips|On GP|Noise Rock|On GP
+44|Red House Painters (Rollercoaster)|Red House Painters|Katy Song|Slowcore|Katy Song
+45|Hounds of Love|Kate Bush|Running Up That Hill (A Deal with God)|Synthpop|Running Up That Hill (A Deal With God)
+46|Deathconsciousness|Have a Nice Life|Earthmover|Post-Rock|Earthmover
+47|Crack Cloud$ Over Arts Kitchen|Black Kray|Hydr6c0don$|Witch House|Hydr6c0don$
+48|OK Computer|Radiohead|No Surprises|Post-Britpop|No Surprises
+49|The Smile Sessions|The Beach Boys|Good Vibrations|Psychedelic Pop|Good Vibrations
+50|In Rainbows|Radiohead|Jigsaw Falling Into Place|Art Rock|Jigsaw Falling Into Place
+51|Vespertine|Björk|Pagan Poetry|Art Pop|Pagan Poetry
+52|To Pimp a Butterfly|Kendrick Lamar|The Blacker the Berry|Hardcore Hip Hop|The Blacker the Berry
+53|The Glow Pt. 2|The Microphones|The Moon|Slacker Rock|The Moon
+54|In the Court of the Crimson King|King Crimson|The Court of the Crimson King|Symphonic Prog|The Court of the Crimson King (Including 'The Return of the Fire Witch' and 'The Dance of the Puppets')
+55|Homogenic|Björk|Jóga|Art Pop|Jóga
+56|What's Going On|Marvin Gaye|What's Going On|Smooth Soul|What's Going On
+57|Illmatic|Nas|N.Y. State of Mind|Boom Bap|N.Y. State of Mind
+58|Close to the Edge|Yes|Close to the Edge|Symphonic Prog|Close to the Edge
+59|Around the Fur|Deftones|Be Quiet and Drive (Far Away)|Alternative Metal|Be Quiet and Drive (Far Away)
+60|Highway 61 Revisited|Bob Dylan|Like a Rolling Stone|Folk Rock|Like a Rolling Stone
+61|Ghosts of the Great Highway|Sun Kil Moon|Carry Me Ohio|Folk Rock|Carry Me Ohio
+62|Pastel Blues|Nina Simone|Sinnerman|Rhythm & Blues|Sinnerman
+63|Animals|Pink Floyd|Dogs|Progressive Rock|Dogs
+64|The Glow Pt. 2|The Microphones|I Want Wind to Blow|Indie Folk|I Want Wind to Blow
+65|Modal Soul|Nujabes|Luv(sic) Part 3|Jazz Rap|Luv(sic) Part 3
+66|Ghosts of the Great Highway|Sun Kil Moon|Duk Koo Kim|Slowcore|Duk Koo Kim
+67|Lift Your Skinny Fists Like Antennas to Heaven|Godspeed You! Black Emperor|Storm|Post-Rock|Storm
+68|Led Zeppelin IV|Led Zeppelin|Stairway to Heaven|Folk Rock|Stairway to Heaven
+69|Quebec|Ween|Transdermal Celebration|Alternative Rock|Transdermal Celebration
+70|Deathconsciousness|Have a Nice Life|Bloodhail|Gothic Rock|Bloodhail
+71|Let It Bleed|The Rolling Stones|Gimme Shelter|Blues Rock|Gimmie Shelter
+72|Construção|Chico Buarque|Construção|MPB|Construção
+73|good kid, m.A.A.d city|Kendrick Lamar|m.A.A.d city|Hardcore Hip Hop|M.A.A.D City
+74|Long Season|Fishmans|Long Season|Neo-Psychedelia|[untitled]
+75|Fragile|Yes|Roundabout|Progressive Rock|Roundabout
+76|Keep It Like a Secret|Built to Spill|Carry the Zero|Indie Rock|Carry the Zero
+77|Ants From Up There|Black Country, New Road|The Place Where He Inserted the Blade|Chamber Pop|The Place Where He Inserted the Blade
+78|Songs from the Big Chair|Tears for Fears|Everybody Wants to Rule the World|New Wave|Everybody Wants to Rule the World
+79|Selected Ambient Works 85–92|Aphex Twin|Xtal|Ambient Techno|Xtal
+80|Dummy|Portishead|Glory Box|Trip Hop|Glory Box
+81|The Glowing Man|Swans|The Glowing Man|Experimental Rock|The Glowing Man
+82|Spiderland|Slint|Good Morning, Captain|Post-Hardcore|Good Morning, Captain
+83|Paranoid|Black Sabbath|War Pigs|Heavy Metal|War Pigs
+84|Since I Left You|The Avalanches|Since I Left You|Nu-Disco|Since I Left You
+85|...And Justice for All|Metallica|One|Thrash Metal|One
+86|Revolver|The Beatles|Eleanor Rigby|Baroque Pop|Eleanor Rigby
+87|Fake Train|Unwound|Valentine Card|Post-Hardcore|Valentine Card / Kantina / Were, Are and Was or Is
+88|Dirt|Alice in Chains|Would?|Grunge|Would?
+89|Mellon Collie and the Infinite Sadness|Smashing Pumpkins|1979|Alternative Rock|1979
+90|En el Palacio de Bellas Artes|Juan Gabriel|Hasta que te conocí (Popurrí)|Mariachi|Hasta que te conocí (Popurrí)
+91|Exmilitary|Death Grips|Beware|Industrial Hip Hop|Beware
+92|The Mollusk|Ween|Ocean Man|Psychedelic Pop|Ocean Man
+93|Drainland|M. Gira|Blind|Folk Rock|Blind
+94|To Pimp a Butterfly|Kendrick Lamar|Alright|Conscious Hip Hop|Alright
+95|Demon Days|Gorillaz|Feel Good Inc.|Alternative Rock|Feel Good Inc.
+96|Enter the Wu-Tang (36 Chambers)|Wu-Tang Clan|C.R.E.A.M.|Conscious Hip Hop|C.R.E.A.M.
+97|Songs in the Key of Life|Stevie Wonder|Sir Duke|Pop Soul|Sir Duke
+98|Toxicity|System of a Down|Chop Suey!|Alternative Metal|Chop Suey!
+99|This Is Happening|LCD Soundsystem|Dance Yrself Clean|Alternative Dance|Dance Yrself Clean
+100|Surfer Rosa|Pixies|Where Is My Mind?|Indie Rock|Where Is My Mind?
+101|My Favorite Things|John Coltrane|My Favorite Things|Modal Jazz|My Favorite Things
+102|Curtis|Curtis Mayfield|Move On Up|Funk|Move On Up
+103|Jar of Flies|Alice in Chains|Nutshell|Alternative Rock|Nutshell
+104|Another Sunny Day|honeydip|Summer's Gone -Second Season Ver.-|Shoegaze|Summer's Gone -Second Season Ver.-
+105|In the Court of the Crimson King|King Crimson|Epitaph|Symphonic Prog|Epitaph (Including 'March for No Reason' and 'Tomorrow and Tomorrow')
+106|My Beautiful Dark Twisted Fantasy|Kanye West|Runaway|Art Pop|Runaway
+107|Heaven or Las Vegas|Cocteau Twins|Cherry-Coloured Funk|Dream Pop|Cherry-Coloured Funk
+108|The Kick Inside|Kate Bush|Wuthering Heights|Art Pop|Wuthering Heights
+109|Stankonia|OutKast|Ms. Jackson|Pop Rap|Ms. Jackson
+110|Space Oddity|David Bowie|Space Oddity|Psychedelic Pop|Space Oddity
+111|Painkiller|Judas Priest|Painkiller|Speed Metal|Painkiller
+112|Electric Ladyland|The Jimi Hendrix Experience|Voodoo Child (Slight Return)|Acid Rock|Voodoo Chile (Slight Return)
+113|Dragon New Warm Mountain I Believe in You|Big Thief|Simulation Swarm|Indie Folk|Simulation Swarm
+114|In the Aeroplane Over the Sea|Neutral Milk Hotel|In the Aeroplane Over the Sea|Indie Folk|In the Aeroplane Over the Sea
+115|Flood|Boris|Flood|Drone Metal|[untitled]
+116|Dopethrone|Electric Wizard|Funeralopolis|Stoner Metal|Funeralopolis
+117|XO|Elliott Smith|Waltz #2 (XO)|Indie Pop|Waltz #2 (XO)
+118|Abbey Road|The Beatles|Here Comes the Sun|Sunshine Pop|Here Comes the Sun
+119|Speaking in Tongues|Talking Heads|This Must Be the Place (Naive Melody)|New Wave|This Must Be the Place (Naive Melody)
+120|I'm God|Clams Casino|I'm God|Instrumental Hip Hop|I'm God
+121|Wildlife|La Dispute|King Park|Emo|King Park
+122|Illmatic|Nas|The World Is Yours|Jazz Rap|The World Is Yours
+123|Master of Puppets|Metallica|Master of Puppets|Thrash Metal|Master of Puppets
+124|Blackstar|David Bowie|Lazarus|Art Rock|Lazarus
+125|Homogenic|Björk|Bachelorette|Art Pop|Bachelorette
+126|Toxicity|System of a Down|Toxicity|Alternative Metal|Toxicity
+127|Rumours|Fleetwood Mac|The Chain|Country Rock|The Chain
+128|OK Computer|Radiohead|Karma Police|Post-Britpop|Karma Police
+129|Rubber Soul|The Beatles|In My Life|Pop Rock|In My Life
+130|Kiss Me Kiss Me Kiss Me|The Cure|Just Like Heaven|Jangle Pop|Just Like Heaven
+131|Laurie Bird|Natural Snow Buildings|Song for Laurie Bird|Free Folk|Song for Laurie Bird
+132|Swans Are Dead|Swans|Blood Promise|Post-Rock|Blood Promise
+133|Kid A|Radiohead|Everything in Its Right Place|Ambient Pop|Everything in Its Right Place
+134|Loveless|My Bloody Valentine|Only Shallow|Shoegaze|Only Shallow
+135|Desire|Bob Dylan|Hurricane|Folk Rock|Hurricane
+136|Kid A|Radiohead|Idioteque|IDM|Idioteque
+137|Underground Vol. 1: 1991-1994|Three 6 Mafia|Mask and da Glock|Memphis Rap|Mask and da Glock
+138|A Night at the Opera|Queen|Bohemian Rhapsody|Progressive Rock|Bohemian Rhapsody
+139|The Fire This Time|Aphex Twin|Say Hello to Allah|Power Noise|Say Hello to Allah
+140|Abbey Road|The Beatles|Something|Pop Rock|Something
+141|The New Sound|Geordie Greep|Holy, Holy|Progressive Rock|Holy, Holy
+142|Selected Ambient Works Volume II|Aphex Twin|Rhubarb|Ambient|[untitled]
+143|The Race of a Thousand Camels|Bôa|Duvet|Post-Britpop|Duvet
+144|Undertale Soundtrack|Toby Fox|Undertale|Folktronica|Undertale
+145|Pink|Boris|俺を捨てたところ|Noise Rock|俺を捨てたところ
+146|Mezzanine|Massive Attack|Teardrop|Trip Hop|Teardrop
+147|good kid, m.A.A.d city|Kendrick Lamar|Money Trees|Conscious Hip Hop|Money Trees
+148|Superunknown|Soundgarden|Black Hole Sun|Grunge|Black Hole Sun
+149|Stankonia|OutKast|B.O.B|Experimental Hip Hop|B.O.B.
+150|Talking Book|Stevie Wonder|Superstition|Funk|Superstition
+151|In Utero|Nirvana|Heart-Shaped Box|Grunge|Heart-Shaped Box
+152|American Football|American Football|Never Meant|Midwest Emo|Never Meant
+153|Blue Monday|New Order|Blue Monday|Synthpop|Blue Monday
+154|Zuma|Neil Young & Crazy Horse|Cortez the Killer|Singer-Songwriter|Cortez the Killer
+155|Undertale Soundtrack|Toby Fox|Hopes and Dreams|Symphonic Metal|Hopes and Dreams
+156|White Pony|Deftones|Change (In the House of Flies)|Alternative Metal|Change (In the House of Flies)
+157|Metaphorical Music|Nujabes|Luv(sic) Part 2|Jazz Rap|Luv(sic) Part 2
+158|Unknown Pleasures|Joy Division|Disorder|Post-Punk|Disorder
+159|Post|Björk|Hyperballad|Art Pop|Hyper-Ballad
+160|Daydream Nation|Sonic Youth|Teen Age Riot|Slacker Rock|Teen Age Riot

@@ -1,0 +1,20 @@
+[
+ {
+  "key": "Gal Costa|Gal Costa",
+  "styles": "mpb bossa",
+  "conf": "medium",
+  "why": "Fits Bossa Nova & Samba; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "La question|Françoise Hardy",
+  "styles": "chfolk euro",
+  "conf": "high",
+  "why": "Fits European Song & Folk; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]

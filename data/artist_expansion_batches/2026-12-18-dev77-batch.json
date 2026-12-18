@@ -1,0 +1,198 @@
+{
+  "release": "1.6.1-dev.77",
+  "date": "2026-12-18",
+  "focus": "European experimental music, British post-punk, soul and American thrash-metal history; African and Latin American expansion remains reserved for the final phase.",
+  "artists": [
+    "Can",
+    "Neu!",
+    "Faust",
+    "Tangerine Dream",
+    "The Fall",
+    "Gang of Four",
+    "Siouxsie and the Banshees",
+    "Bauhaus",
+    "Echo & the Bunnymen",
+    "Parliament",
+    "Donny Hathaway",
+    "Megadeth",
+    "Anthrax"
+  ],
+  "relationships": [
+    {
+      "from": "Can",
+      "to": "Neu!",
+      "type": "scene",
+      "note": "Can and Neu! emerged from the interconnected West German experimental music environment, but developed distinct approaches to rhythm, improvisation and studio construction.",
+      "sourceName": "AllMusic — Can biography",
+      "sourceUrl": "https://www.allmusic.com/artist/can-mn0000645612/biography"
+    },
+    {
+      "from": "Can",
+      "to": "Faust",
+      "type": "scene",
+      "note": "Can and Faust were part of the broader West German experimental-rock landscape; this records shared historical context rather than direct collaboration.",
+      "sourceName": "Faust official site — band history",
+      "sourceUrl": "https://www.faust.com/music/rock/faust-band/"
+    },
+    {
+      "from": "Neu!",
+      "to": "Kraftwerk",
+      "type": "band_member",
+      "note": "Michael Rother and Klaus Dinger were involved in early Kraftwerk lineups before forming Neu! together.",
+      "sourceName": "AllMusic — Neu! biography",
+      "sourceUrl": "https://www.allmusic.com/artist/mn0000387815/biography"
+    },
+    {
+      "from": "Neu!",
+      "to": "David Bowie",
+      "type": "influence",
+      "note": "Neu! became a documented reference point for later artists including David Bowie, reflecting its wider influence on art rock and electronic music.",
+      "sourceName": "AllMusic — Neu! biography",
+      "sourceUrl": "https://www.allmusic.com/artist/mn0000387815/biography"
+    },
+    {
+      "from": "Neu!",
+      "to": "Sonic Youth",
+      "type": "influence",
+      "note": "Neu! is identified as an influence on Sonic Youth and other later experimental rock artists.",
+      "sourceName": "AllMusic — Neu! biography",
+      "sourceUrl": "https://www.allmusic.com/artist/mn0000387815/biography"
+    },
+    {
+      "from": "Tangerine Dream",
+      "to": "Kraftwerk",
+      "type": "scene",
+      "note": "Both groups helped establish distinct forms of German electronic music in the 1970s, with different approaches to sequencing, rhythm and long-form composition.",
+      "sourceName": "Tangerine Dream official biography",
+      "sourceUrl": "https://www.tangerinedreammusic.com/en/biography/"
+    },
+    {
+      "from": "The Fall",
+      "to": "Joy Division",
+      "type": "scene",
+      "note": "The Fall and Joy Division emerged from the Manchester post-punk environment, developing different but historically connected approaches to rhythm, guitar and vocal delivery.",
+      "sourceName": "AllMusic — The Fall biography",
+      "sourceUrl": "https://www.allmusic.com/artist/the-fall-mn0000051376/biography"
+    },
+    {
+      "from": "Gang of Four",
+      "to": "The Clash",
+      "type": "scene",
+      "note": "Both groups emerged from the British punk era and developed politically engaged approaches, though Gang of Four pursued a more angular and funk-influenced post-punk sound.",
+      "sourceName": "Gang of Four biography",
+      "sourceUrl": "https://www.musicglue.com/gang-of-four/bio"
+    },
+    {
+      "from": "Gang of Four",
+      "to": "Talking Heads",
+      "type": "scene",
+      "note": "Both groups explored the intersection of art-rock ideas, dance rhythms and post-punk song structures; this is contextual rather than a direct influence claim.",
+      "sourceName": "AllMusic — Gang of Four biography",
+      "sourceUrl": "https://www.allmusic.com/artist/gang-of-four-mn0000197475/biography"
+    },
+    {
+      "from": "Siouxsie and the Banshees",
+      "to": "The Cure",
+      "type": "scene",
+      "note": "The Banshees and The Cure were central to British post-punk and the emergence of gothic and alternative music, with overlapping audiences and historical contexts.",
+      "sourceName": "Cambridge University Press — Siouxsie and the Banshees",
+      "sourceUrl": "https://www.cambridge.org/core/books/abs/art-of-darkness/spellbound/E88A1CAA64CDF97BA4955EFF8F399539"
+    },
+    {
+      "from": "Bauhaus",
+      "to": "The Cure",
+      "type": "scene",
+      "note": "Bauhaus and The Cure helped shape atmospheric and gothic strands of British post-punk, developing distinct approaches to guitar texture and vocal performance.",
+      "sourceName": "Stones Throw Records — Bauhaus history",
+      "sourceUrl": "https://www.stonesthrow.com/artist/bauhaus/"
+    },
+    {
+      "from": "Bauhaus",
+      "to": "Siouxsie and the Banshees",
+      "type": "scene",
+      "note": "Both groups emerged from British post-punk and helped establish musical and visual vocabulary associated with gothic rock.",
+      "sourceName": "Cambridge University Press — post-punk and goth history",
+      "sourceUrl": "https://www.cambridge.org/core/books/abs/art-of-darkness/spellbound/E88A1CAA64CDF97BA4955EFF8F399539"
+    },
+    {
+      "from": "Echo & the Bunnymen",
+      "to": "The Teardrop Explodes",
+      "type": "scene",
+      "note": "Both groups emerged from Liverpool’s late-1970s post-punk scene and shared members of the local musical network around the Crucial Three.",
+      "sourceName": "London Records — Echo & the Bunnymen biography",
+      "sourceUrl": "https://londonrecords.co.uk/artists/echo-the-bunnymen/"
+    },
+    {
+      "from": "Parliament",
+      "to": "Funkadelic",
+      "type": "scene",
+      "note": "Parliament and Funkadelic were interconnected recording identities under George Clinton, sharing musicians and a broader P-Funk creative enterprise.",
+      "sourceName": "George Clinton official biography",
+      "sourceUrl": "https://georgeclinton.com/bio/"
+    },
+    {
+      "from": "Parliament",
+      "to": "Sly and the Family Stone",
+      "type": "influence",
+      "note": "George Clinton’s official biography identifies Sly Stone as a major influence on the development of the Parliament-Funkadelic sound.",
+      "sourceName": "George Clinton official biography",
+      "sourceUrl": "https://georgeclinton.com/bio/"
+    },
+    {
+      "from": "Parliament",
+      "to": "Dr. Dre",
+      "type": "influence",
+      "note": "Parliament-Funkadelic recordings became a major source for hip-hop sampling, including the G-funk production lineage associated with Dr. Dre.",
+      "sourceName": "North Carolina Department of Natural and Cultural Resources — George Clinton",
+      "sourceUrl": "https://www.dncr.nc.gov/node/3237"
+    },
+    {
+      "from": "Donny Hathaway",
+      "to": "Roberta Flack",
+      "type": "collaboration",
+      "note": "Hathaway and Flack recorded and performed together, producing a major body of duet work and a live album that documents their musical partnership.",
+      "sourceName": "AllMusic — Donny Hathaway biography",
+      "sourceUrl": "https://www.allmusic.com/artist/donny-hathaway-mn0000174506/biography"
+    },
+    {
+      "from": "Megadeth",
+      "to": "Metallica",
+      "type": "band_member",
+      "note": "Dave Mustaine was a member of Metallica before forming Megadeth in 1983.",
+      "sourceName": "Megadeth official timeline",
+      "sourceUrl": "https://www.megadeth.com/pages/timeline"
+    },
+    {
+      "from": "Megadeth",
+      "to": "Slayer",
+      "type": "scene",
+      "note": "Megadeth and Slayer were leading groups in the American thrash-metal scene and toured together as part of the Clash of the Titans bill.",
+      "sourceName": "Megadeth official timeline",
+      "sourceUrl": "https://www.megadeth.com/pages/timeline"
+    },
+    {
+      "from": "Anthrax",
+      "to": "Metallica",
+      "type": "scene",
+      "note": "Anthrax and Metallica were among the leading American thrash-metal groups and shared major tours and genre history.",
+      "sourceName": "Anthrax official 40th anniversary history",
+      "sourceUrl": "https://www.anthrax.com/news/40th-anniversary-celebrations"
+    },
+    {
+      "from": "Anthrax",
+      "to": "Slayer",
+      "type": "scene",
+      "note": "Anthrax and Slayer were part of the core American thrash-metal movement alongside Metallica and Megadeth.",
+      "sourceName": "Anthrax official 40th anniversary history",
+      "sourceUrl": "https://www.anthrax.com/news/40th-anniversary-celebrations"
+    },
+    {
+      "from": "Anthrax",
+      "to": "Megadeth",
+      "type": "scene",
+      "note": "Anthrax and Megadeth were recognized as leading American thrash-metal bands, sharing touring and genre history.",
+      "sourceName": "Anthrax official 40th anniversary history",
+      "sourceUrl": "https://www.anthrax.com/news/40th-anniversary-celebrations"
+    }
+  ]
+}

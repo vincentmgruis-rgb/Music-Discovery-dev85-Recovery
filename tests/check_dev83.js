@@ -1,0 +1,9 @@
+const fs = require('fs');
+const profiles = JSON.parse(fs.readFileSync('data/artist_profiles.json','utf8'));
+const relationships = JSON.parse(fs.readFileSync('data/artist_relationships.json','utf8'));
+const expected = ["The Weeknd", "Kendrick Lamar", "Nicki Minaj", "Post Malone", "Miley Cyrus", "Harry Styles", "Olivia Rodrigo", "Sabrina Carpenter", "Lana Del Rey", "The Killers"];
+for (const name of expected) { const p=profiles.find(x=>x.artist===name); if(!p) throw new Error(`Missing dev.83 profile: ${name}`); for(const key of ['musicalDevelopment','songwriting','production','influencesAndCollaborators','careerTransitions']) if(!p.research?.[key] || p.research[key].length<100) throw new Error(`${name} missing substantive ${key}`); if(!p.sources?.length || p.sources.some(s=>!s.url.startsWith('https://'))) throw new Error(`${name} missing HTTPS source`); if(p.dossier?.careerPeriods?.length<3 || p.dossier?.listeningPathways?.length<2 || p.dossier?.listeningQuestions?.length<4) throw new Error(`${name} incomplete dossier`); }
+const edges = [["The Weeknd", "Daft Punk", "collaboration"], ["Kendrick Lamar", "SZA", "collaboration"], ["Nicki Minaj", "Drake", "collaboration"], ["Post Malone", "21 Savage", "collaboration"], ["Miley Cyrus", "Dolly Parton", "collaboration"], ["Harry Styles", "One Direction", "member"], ["Olivia Rodrigo", "Dan Nigro", "producer"], ["Lana Del Rey", "The Weeknd", "collaboration"]];
+for(const [from,to,type] of edges) if(!relationships.some(e=>e.from===from&&e.to===to&&e.type===type&&e.sourceUrl?.startsWith('https://'))) throw new Error(`Missing sourced relationship ${from} -> ${to}`);
+if(profiles.length<214 || relationships.length<339) throw new Error(`Historical dev.83 totals not preserved: ${profiles.length} profiles, ${relationships.length} relationships`);
+console.log('dev.83 mainstream profiles, research depth, dossiers, sources and relationships passed');

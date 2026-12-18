@@ -1,0 +1,74 @@
+# The Sound of ___ playlists found in Vince's Spotify library (library_status SAVED), id from search results
+East Coast Hip Hop|61KJ6kPuE41yTp9SrHvWbZ|saved
+Hip Hop|6MXkE0uYF4XwU4VTtyrpfP|saved
+West Coast Rap|3tSxvStT2zgdgPcTxLdI3g|saved
+Abstract Hip Hop|6R9oHYFwTr01u6KsUW1vXb|saved
+Conscious Hip Hop|3IU0ZFCSvKNqASPNsWoPuj|saved
+Southern Hip Hop|18jT9NMRZifv6cMtK2jWD4|saved
+Hardcore Hip Hop|0iMt55EhVZULr9oClWtyOX|saved
+Soul|1YUIw9n6voqxPzawnEf3A2|saved
+Pop Soul|0ShRnc2cyEyxkLbtZC4Yim|saved
+Underground Rap|4oaHLBPfa0FHBZqvCxpudp|saved
+Jazz Rap|7nhthR622V6o8iiPhvPgXK|saved
+Everything|69fEt9DN5r4JQATi52sRtq|public
+Classic Soul|1eWqWLqf2wmssHJFvNLK2P|saved
+Gothic Rock|14bpCLkVLcFmPMzGVXI7tN|saved
+Classic Rock|6NbtuNCQqvy9FXg1eYNqjJ|saved
+Rock|7dowgSWOmvdpwNkGFMUs6e|saved
+Art Rock|6PimpDQHW8sNtGfz1jDTAi|saved
+Indie Rock|4XXr357Jej7eUBh7XPK8hb|saved
+Rap|6s5MoZzR70Qef7x4bVxDO1|saved
+Progressive Rock|1sYzsb7P37XzNZoUR2GGdm|saved
+Jazz Rock|0tsrJG7x1oC1Td2MigYo8v|saved
+Glam Rock|71LnSyxXMKcxgJSAhC1KDK|saved
+Gospel Soul|5wyVpRvSVAziVVGjJEyFS6|saved
+Hard Rock|0yw5Q26eYIvaBediIFrYwN|saved
+Modern Rock|5HufsVvMDoIPr9tGzoJpW0|saved
+Blues Rock|2kISScyTs0we9kzH9MKEMb|saved
+Metal|3pBfUFu8MkyiCYyZe849Ks|public
+Funk Metal|6JqQli6WY1G043Mihy3MBp|public
+Alternative Metal|0zJrEnj3O8CohOpFFUVSo9|public
+Metalcore|71kedeh6L7P0equUL0vOqe|public
+Punk|17qQT0G3yFjOJ02wWZaNCw|public
+Punk Blues|0pUItxZh4LNpvkkM22kBTj|saved
+Punk 'N' Roll|5UjR1zckvh7hglsfF1Bgdm|saved
+Pop Punk|5prkai2xWcnqLxwORZSYbN|saved
+Dance-Punk|6c6EDGbcWdOSUvTaaUENyg|public
+Street Punk|2tlqYCJJmhwvxLrW2agDk1|public
+Electronica|6I0NsYzfoj7yHXyvkZYoRx|public
+Electropop|1BYospE2cLB28m3i84dcTV|saved
+Indietronica|0yqVOsxA2U4P260ad60QuU|public
+Jazz|5EyFMotmvSfDAZ4hSdKrbx|public
+Free Jazz|3nxdNdIA45HbkTwzlqZjQ0|public
+Folktronica|6JPd0xG3fBmhUSlxsTfPyW|public
+Freak Folk|4KgZ9ZN10RfjRxBYkj6tTK|public
+Neo Soul|2zxYQBTWiXgpQEyQggYSTm|saved
+Country Rock|2yykv7TMUr4jPHPAE8Q3vW|saved
+Country Pop|1kmPba3K0wZwyVJXktgJii|saved
+Modern Country Pop|1AmdZJ5lBBbe6SX1MyAst9|saved
+Ambient|6CIyPj34GTpAkNwoWToLNT|public
+Ambient Pop|0yRTC25xu2jLehDX24gFmH|public
+Ambient House|6nwKOBp5s1ESz8zie6WBUf|public
+Bossa Nova|62CfN1iGlw8MZDMht3P6I3|public
+Classical|3HYK6ri0GkvRcM6GkKh0hJ|public
+21st Century Classical|2HUpNZLoYHe0Sa9dglqQOg|public
+Pop|6gS3HhOiI17QNojjPuPzqc|saved
+Art Pop|5oqAgQxfCjjD5ejU76a8V3|saved
+Pop Rap|5SrYLEPXnsfmK4ZuOCIKKm|saved
+Afrobeat|2LxpkqYcJkFGJxBbDsvveK|public
+Post-Punk|20cUBDEbmqhNmklStbkQvL|public
+Shoegaze|5ydNNBQbwQJuhmcxyo8K1f|public
+Doomgaze|71zxZgihOnOsQiXXlaT5YZ|public
+Reggae|0TcXdt4sbITbwCwwFbKYyd|public
+Trip Hop|2wrc23l7JdQVcpPIcDGaed|public
+Psychedelic Rock|7mXRIC5bSB6ZWOEPNfP0hl|saved
+Psychedelic Space Rock|2dyY1R7Q8AwJZLJrczjVhn|public
+Singer-Songwriter|6gD9fCYGxsT9A8t3BHDVuj|public
+Grunge|2PNaFf1DInEl8NJSdkE4F4|public
+Hardcore Punk|4H6GLDvB0kzoCyavxb1Z4B|public
+Southern Soul|5Q3wLZoh8pyDIboX6XolLp|saved
+Soul Blues|2KMDVWnnYTOUjqt8hH2xXC|saved
+Northern Soul|5aqkOAOy9lUITs0XUJfJJa|saved
+Blues|7qACZGMjyo64TdUdKAegjp|saved
+Action Rock|3sG0wNAvyO3tqubkuSIJ5E|saved
+Anthem Emo|1dHm6fhlORhY2O1v6aO4fc|saved

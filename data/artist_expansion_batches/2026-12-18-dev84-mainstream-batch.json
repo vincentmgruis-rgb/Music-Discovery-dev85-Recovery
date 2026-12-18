@@ -1,0 +1,79 @@
+{
+  "release": "1.6.1-dev.84",
+  "date": "2026-12-18",
+  "focus": "Mainstream-first expansion across alternative rock, pop-punk, alternative metal and genre-crossing pop/rock.",
+  "artists": [
+    "Linkin Park",
+    "Korn",
+    "Muse",
+    "Gorillaz",
+    "Paramore",
+    "Twenty One Pilots",
+    "Imagine Dragons",
+    "System of a Down",
+    "Avril Lavigne",
+    "Evanescence"
+  ],
+  "relationships": [
+    {
+      "from": "Linkin Park",
+      "to": "Jay-Z",
+      "type": "collaboration",
+      "note": "The artists joined forces on the Collision Course mash-up EP, including the Grammy-winning “Numb/Encore.”",
+      "sourceName": "Recording Academy — Linkin Park",
+      "sourceUrl": "https://www.grammy.com/artists/linkin-park/4003/"
+    },
+    {
+      "from": "Gorillaz",
+      "to": "De La Soul",
+      "type": "collaboration",
+      "note": "De La Soul are featured on “Feel Good Inc.”, one of Gorillaz’s defining early singles.",
+      "sourceName": "Recording Academy — Gorillaz",
+      "sourceUrl": "https://www.grammy.com/artists/gorillaz/10597/"
+    },
+    {
+      "from": "Gorillaz",
+      "to": "Elton John",
+      "type": "collaboration",
+      "note": "Elton John appears as a guest collaborator on the Gorillaz album Song Machine, Season One: Strange Timez.",
+      "sourceName": "Gorillaz — official artist biography",
+      "sourceUrl": "https://www.nastylittleman.com/wp-content/uploads/2023/01/Gorillaz_Bio_2023.docx.pdf"
+    },
+    {
+      "from": "Paramore",
+      "to": "Taylor Swift",
+      "type": "collaboration",
+      "note": "Hayley Williams is featured on “Castles Crumbling” from Taylor Swift’s Speak Now (Taylor’s Version).",
+      "sourceName": "Recording Academy — Paramore",
+      "sourceUrl": "https://www.grammy.com/artists/paramore/7833/"
+    },
+    {
+      "from": "Imagine Dragons",
+      "to": "Kendrick Lamar",
+      "type": "collaboration",
+      "note": "The artists performed a combined version of “Radioactive” and “m.A.A.d city” at the 2014 Grammy Awards.",
+      "sourceName": "Recording Academy — Imagine Dragons",
+      "sourceUrl": "https://www.grammy.com/artists/imagine-dragons/18215/"
+    },
+    {
+      "from": "Linkin Park",
+      "to": "Paul McCartney",
+      "type": "collaboration",
+      "note": "Linkin Park performed “Yesterday” with Paul McCartney and Jay-Z at the 2006 Grammy Awards.",
+      "sourceName": "Recording Academy — Linkin Park",
+      "sourceUrl": "https://www.grammy.com/artists/linkin-park/4003/"
+    }
+  ],
+  "counts": {
+    "artistProfiles": 224,
+    "artistRelationships": 345,
+    "albumHistories": 396,
+    "researchedStyles": 230
+  },
+  "researchNotes": [
+    "African and Latin American expansion remains reserved for the final phase.",
+    "Obscure and specialist artists remain deferred.",
+    "Listening pathway sequences are empty pending exact album-history matches.",
+    "Career-period recording lists are suggested listening entry points, not claims that corresponding album-history records exist."
+  ]
+}

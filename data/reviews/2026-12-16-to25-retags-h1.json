@@ -1,0 +1,83 @@
+[
+ {
+  "key": "On Top of the World|8Ball & MJG",
+  "styles": "south memphis",
+  "conf": "high",
+  "why": "Fits Memphis Rap; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "DAYTONA|Pusha T",
+  "styles": "ec street mafioso",
+  "conf": "high",
+  "why": "Fits Mafioso Rap; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Life After Death|The Notorious B.I.G.",
+  "styles": "ec street mafioso rap",
+  "conf": "high",
+  "why": "Fits Mafioso Rap, Mainstream Rap; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Return to the 36 Chambers: The Dirty Version|Ol' Dirty Bastard",
+  "styles": "ec hardcorehh",
+  "conf": "high",
+  "why": "Fits Hardcore Hip Hop; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Dah Shinin'|Smif-n-Wessun",
+  "styles": "ec boom hardcorehh",
+  "conf": "medium",
+  "why": "Fits Hardcore Hip Hop; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Capital Punishment|Big Pun",
+  "styles": "ec street hardcorehh rap",
+  "conf": "high",
+  "why": "Fits Hardcore Hip Hop, Mainstream Rap; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Muddy Waters|Redman",
+  "styles": "ec hardcorehh",
+  "conf": "medium",
+  "why": "Fits Hardcore Hip Hop; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Black Up|Shabazz Palaces",
+  "styles": "wc abst underground",
+  "conf": "medium",
+  "why": "Fits Underground Rap; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Cosmogramma|Flying Lotus",
+  "styles": "idm expclub beats",
+  "conf": "high",
+  "why": "Fits Beat Tapes & Instrumental; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]

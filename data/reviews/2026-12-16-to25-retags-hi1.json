@@ -1,0 +1,101 @@
+[
+ {
+  "key": "Van Halen|Van Halen",
+  "styles": "hrclass arena",
+  "conf": "high",
+  "why": "Fits Arena Rock & AOR; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Back in the USA|MC5",
+  "styles": "proto punknroll actionrock",
+  "conf": "medium",
+  "why": "Fits Action Rock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Fun House|The Stooges",
+  "styles": "proto hrclass actionrock",
+  "conf": "high",
+  "why": "Fits Action Rock; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Ghosts of the Great Highway|Sun Kil Moon",
+  "styles": "ssw slow",
+  "conf": "high",
+  "why": "Fits Slowcore & Sadcore; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Lonerism|Tame Impala",
+  "styles": "psych neopsy",
+  "conf": "high",
+  "why": "Fits Neo-Psychedelia; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "The Soft Bulletin|The Flaming Lips",
+  "styles": "chpop artpop neopsy",
+  "conf": "high",
+  "why": "Fits Neo-Psychedelia; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Deserter's Songs|Mercury Rev",
+  "styles": "chpop neopsy",
+  "conf": "high",
+  "why": "Fits Neo-Psychedelia; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Room on Fire|The Strokes",
+  "styles": "modernrock revive",
+  "conf": "high",
+  "why": "Fits Post-Punk & Garage Revival; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Favourite Worst Nightmare|Arctic Monkeys",
+  "styles": "modernrock revive",
+  "conf": "high",
+  "why": "Fits Post-Punk & Garage Revival; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "The Back Room|Editors",
+  "styles": "modernrock revive",
+  "conf": "high",
+  "why": "Fits Post-Punk & Garage Revival; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Echoes|The Rapture",
+  "styles": "dpunk revive",
+  "conf": "high",
+  "why": "Fits Post-Punk & Garage Revival; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]

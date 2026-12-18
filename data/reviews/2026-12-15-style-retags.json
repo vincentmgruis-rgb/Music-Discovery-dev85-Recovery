@@ -1,0 +1,60 @@
+[
+ {
+  "key": "Diamond Life|Sade",
+  "styles": "qs sophist",
+  "conf": "high",
+  "ev": "https://en.wikipedia.org/wiki/Diamond_Life",
+  "why": "Wikipedia lists sophisti-pop among its genres; Sade's debut is a core sophisti-pop record.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Lost in the Dream|The War on Drugs",
+  "styles": "neopsy irock heartland",
+  "conf": "high",
+  "ev": "https://en.wikipedia.org/wiki/Lost_in_the_Dream",
+  "why": "Wikipedia lists heartland rock among its genres, and the album's own note already describes heartland melodies.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Guitar Town|Steve Earle",
+  "styles": "neotrad altc heartland",
+  "conf": "high",
+  "ev": "https://en.wikipedia.org/wiki/Guitar_Town",
+  "why": "Wikipedia lists heartland rock among its genres; the note already calls it heartland country.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Tres Hombres|ZZ Top",
+  "styles": "hblues srock",
+  "conf": "high",
+  "ev": "https://en.wikipedia.org/wiki/Tres_Hombres",
+  "why": "Wikipedia lists southern rock first.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Nantucket Sleighride|Mountain",
+  "styles": "hblues brock heavypsy",
+  "conf": "medium",
+  "why": "Mountain were a New York heavy blues-rock band; the album has no southern rock connection beyond big blues riffs.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ },
+ {
+  "key": "Endless Skies|Ashbury",
+  "styles": "hrclass folkrock",
+  "conf": "medium",
+  "why": "Arizona band whose twin-harmony sound follows Wishbone Ash, a British band; southern rock did not fit.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.3.0"
+ }
+]

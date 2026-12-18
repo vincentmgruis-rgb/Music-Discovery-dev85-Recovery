@@ -1,0 +1,56 @@
+[
+ {
+  "key": "Ironman|Ghostface Killah",
+  "styles": "ec street mafioso",
+  "conf": "high",
+  "why": "Ghostface's cinematic crime storytelling over soul samples is core mafioso rap.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ },
+ {
+  "key": "Fishscale|Ghostface Killah",
+  "styles": "ec street mafioso",
+  "conf": "high",
+  "why": "Ghostface's cinematic crime storytelling over soul samples is core mafioso rap.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ },
+ {
+  "key": "Melted|Ty Segall",
+  "styles": "garage psych gpunk",
+  "conf": "medium",
+  "why": "Fuzzed-out, lo-fi garage punk; fits Garage Punk alongside its garage and psych tags.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ },
+ {
+  "key": "Rum Sodomy & the Lash|The Pogues",
+  "styles": "celtic folkpunk",
+  "conf": "high",
+  "why": "The Pogues' punk-played Irish folk is a founding folk-punk record.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ },
+ {
+  "key": "Red Headed Stranger|Willie Nelson",
+  "styles": "outlaw texas western",
+  "conf": "high",
+  "why": "A cowboy concept album about a preacher on the run; western story-song tradition.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ },
+ {
+  "key": "American IV: The Man Comes Around|Johnny Cash",
+  "styles": "outlaw gothc",
+  "conf": "high",
+  "why": "Apocalyptic, death-haunted late Cash (The Man Comes Around, Hurt); a cornerstone of dark country.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ }
+]

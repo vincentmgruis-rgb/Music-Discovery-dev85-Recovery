@@ -1,0 +1,2767 @@
+[
+  {
+    "from": "Pixies",
+    "to": "Nirvana",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists the Pixies among Nirvana's influences.",
+    "sourceName": "Rock & Roll Hall of Fame — Nirvana",
+    "sourceUrl": "https://rockhall.com/inductees/nirvana/"
+  },
+  {
+    "from": "Melvins",
+    "to": "Nirvana",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists the Melvins among Nirvana's influences.",
+    "sourceName": "Rock & Roll Hall of Fame — Nirvana",
+    "sourceUrl": "https://rockhall.com/inductees/nirvana/"
+  },
+  {
+    "from": "Nirvana",
+    "to": "Sonic Youth",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Sonic Youth among Nirvana's influences.",
+    "sourceName": "Rock & Roll Hall of Fame — Nirvana",
+    "sourceUrl": "https://rockhall.com/inductees/nirvana/"
+  },
+  {
+    "from": "Nirvana",
+    "to": "Foo Fighters",
+    "type": "side_project",
+    "note": "Dave Grohl founded Foo Fighters after Nirvana; this is a member-career connection, not a continuation of Nirvana as a band.",
+    "sourceName": "Rock & Roll Hall of Fame — Nirvana",
+    "sourceUrl": "https://rockhall.com/inductees/nirvana/"
+  },
+  {
+    "from": "Nirvana",
+    "to": "Hole",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame includes Hole among artists influenced by Nirvana.",
+    "sourceName": "Rock & Roll Hall of Fame — Nirvana",
+    "sourceUrl": "https://rockhall.com/inductees/nirvana/"
+  },
+  {
+    "from": "Nirvana",
+    "to": "Paramore",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame includes Paramore among artists influenced by Nirvana.",
+    "sourceName": "Rock & Roll Hall of Fame — Nirvana",
+    "sourceUrl": "https://rockhall.com/inductees/nirvana/"
+  },
+  {
+    "from": "Nirvana",
+    "to": "Olivia Rodrigo",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame includes Olivia Rodrigo among artists influenced by Nirvana.",
+    "sourceName": "Rock & Roll Hall of Fame — Nirvana",
+    "sourceUrl": "https://rockhall.com/inductees/nirvana/"
+  },
+  {
+    "from": "David Bowie",
+    "to": "Brian Eno",
+    "type": "collaboration",
+    "note": "Bowie's official biography documents the Bowie–Eno work on the Berlin-era albums and their later reunion for Outside.",
+    "sourceName": "David Bowie official biography",
+    "sourceUrl": "https://www.davidbowie.com/about"
+  },
+  {
+    "from": "David Bowie",
+    "to": "John Lennon",
+    "type": "collaboration",
+    "note": "Bowie's official biography identifies Fame as a collaboration with John Lennon.",
+    "sourceName": "David Bowie official biography",
+    "sourceUrl": "https://www.davidbowie.com/about"
+  },
+  {
+    "from": "Brian Eno",
+    "to": "David Byrne",
+    "type": "collaboration",
+    "note": "The Museo dell'Ara Pacis biography identifies Eno's collaboration with David Byrne on My Life in the Bush of Ghosts.",
+    "sourceName": "Museo dell'Ara Pacis — Brian Eno biography",
+    "sourceUrl": "https://www.arapacis.it/en/node/13367"
+  },
+  {
+    "from": "Brian Eno",
+    "to": "U2",
+    "type": "collaboration",
+    "note": "The Museo dell'Ara Pacis biography documents Eno's producer role on The Joshua Tree, Zooropa and Achtung Baby.",
+    "sourceName": "Museo dell'Ara Pacis — Brian Eno biography",
+    "sourceUrl": "https://www.arapacis.it/en/node/13367"
+  },
+  {
+    "from": "Kraftwerk",
+    "to": "Depeche Mode",
+    "type": "influence",
+    "note": "Rock & Roll Hall of Fame library materials describe Kraftwerk's influence on synth-pop including Depeche Mode.",
+    "sourceName": "Rock Hall Library — Kraftwerk",
+    "sourceUrl": "https://library.rockhall.com/kraftwerk"
+  },
+  {
+    "from": "Kraftwerk",
+    "to": "Daft Punk",
+    "type": "influence",
+    "note": "Rock & Roll Hall of Fame library materials list Daft Punk among artists inspired by Kraftwerk.",
+    "sourceName": "Rock Hall Library — Kraftwerk",
+    "sourceUrl": "https://library.rockhall.com/kraftwerk"
+  },
+  {
+    "from": "Kraftwerk",
+    "to": "David Bowie",
+    "type": "influence",
+    "note": "Rock & Roll Hall of Fame library materials list David Bowie among artists inspired by Kraftwerk.",
+    "sourceName": "Rock Hall Library — Kraftwerk",
+    "sourceUrl": "https://library.rockhall.com/kraftwerk"
+  },
+  {
+    "from": "Nirvana",
+    "to": "Grunge",
+    "type": "movement",
+    "targetCode": "grunge",
+    "note": "The Rock & Roll Hall of Fame describes Nirvana's sound and legacy in the context of grunge and the Seattle scene.",
+    "sourceName": "Rock & Roll Hall of Fame — Nirvana",
+    "sourceUrl": "https://rockhall.com/inductees/nirvana/"
+  },
+  {
+    "from": "Brian Eno",
+    "to": "Roxy Music",
+    "type": "membership",
+    "note": "Roxy Music's official history identifies Brian Eno as a founding member who first came to prominence with the band.",
+    "sourceName": "Roxy Music — About",
+    "sourceUrl": "https://www.roxymusic.co.uk/pages/about"
+  },
+  {
+    "from": "Brian Eno",
+    "to": "Talking Heads",
+    "type": "collaboration",
+    "note": "Eno produced several key Talking Heads albums, including More Songs About Buildings and Food, Fear of Music and Remain in Light.",
+    "sourceName": "Rhino — Talking Heads",
+    "sourceUrl": "https://www.rhino.com/article/talking-heads"
+  },
+  {
+    "from": "Brian Eno",
+    "to": "Devo",
+    "type": "collaboration",
+    "note": "Eno's official information page lists Devo among the artists whose albums he produced.",
+    "sourceName": "Brian Eno — Information",
+    "sourceUrl": "https://www.brian-eno.net/information"
+  },
+  {
+    "from": "Brian Eno",
+    "to": "Coldplay",
+    "type": "collaboration",
+    "note": "Eno's official information page lists Coldplay among the artists whose albums he produced.",
+    "sourceName": "Brian Eno — Information",
+    "sourceUrl": "https://www.brian-eno.net/information"
+  },
+  {
+    "from": "Brian Eno",
+    "to": "Laurie Anderson",
+    "type": "collaboration",
+    "note": "The Museo dell'Ara Pacis biography lists Laurie Anderson among the artists who have worked with Eno.",
+    "sourceName": "Museo dell'Ara Pacis — Brian Eno biography",
+    "sourceUrl": "https://www.arapacis.it/en/node/13367"
+  },
+  {
+    "from": "Brian Eno",
+    "to": "John Cale",
+    "type": "collaboration",
+    "note": "The Museo dell'Ara Pacis biography lists John Cale among the artists who have worked with Eno.",
+    "sourceName": "Museo dell'Ara Pacis — Brian Eno biography",
+    "sourceUrl": "https://www.arapacis.it/en/node/13367"
+  },
+  {
+    "from": "Brian Eno",
+    "to": "Peter Gabriel",
+    "type": "collaboration",
+    "note": "The Museo dell'Ara Pacis biography lists Peter Gabriel among the artists who have worked with Eno.",
+    "sourceName": "Museo dell'Ara Pacis — Brian Eno biography",
+    "sourceUrl": "https://www.arapacis.it/en/node/13367"
+  },
+  {
+    "from": "Brian Eno",
+    "to": "Paul Simon",
+    "type": "collaboration",
+    "note": "The Museo dell'Ara Pacis biography lists Paul Simon among the artists who have worked with Eno.",
+    "sourceName": "Museo dell'Ara Pacis — Brian Eno biography",
+    "sourceUrl": "https://www.arapacis.it/en/node/13367"
+  },
+  {
+    "from": "David Byrne",
+    "to": "Talking Heads",
+    "type": "membership",
+    "note": "The Rock & Roll Hall of Fame identifies David Byrne as a member of Talking Heads.",
+    "sourceName": "Rock & Roll Hall of Fame — Talking Heads",
+    "sourceUrl": "https://rockhall.com/inductees/talking-heads/"
+  },
+  {
+    "from": "David Byrne",
+    "to": "Brian Eno",
+    "type": "collaboration",
+    "note": "Eno and Byrne made the collaborative album My Life in the Bush of Ghosts; Eno's work with Byrne is also noted in his institutional biography.",
+    "sourceName": "Museo dell'Ara Pacis — Brian Eno biography",
+    "sourceUrl": "https://www.arapacis.it/en/node/13367"
+  },
+  {
+    "from": "R.E.M.",
+    "to": "Pearl Jam",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Pearl Jam among artists influenced by R.E.M.",
+    "sourceName": "Rock & Roll Hall of Fame — R.E.M. influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/rem/"
+  },
+  {
+    "from": "R.E.M.",
+    "to": "Nirvana",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Nirvana among artists influenced by R.E.M.",
+    "sourceName": "Rock & Roll Hall of Fame — R.E.M. influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/rem/"
+  },
+  {
+    "from": "R.E.M.",
+    "to": "Radiohead",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Radiohead among artists influenced by R.E.M.",
+    "sourceName": "Rock & Roll Hall of Fame — R.E.M. influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/rem/"
+  },
+  {
+    "from": "R.E.M.",
+    "to": "Pixies",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Pixies among artists influenced by R.E.M.",
+    "sourceName": "Rock & Roll Hall of Fame — R.E.M. influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/rem/"
+  },
+  {
+    "from": "R.E.M.",
+    "to": "The Cranberries",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists The Cranberries among artists influenced by R.E.M.",
+    "sourceName": "Rock & Roll Hall of Fame — R.E.M. influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/rem/"
+  },
+  {
+    "from": "R.E.M.",
+    "to": "Smashing Pumpkins",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Smashing Pumpkins among artists influenced by R.E.M.",
+    "sourceName": "Rock & Roll Hall of Fame — R.E.M. influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/rem/"
+  },
+  {
+    "from": "The Cure",
+    "to": "Smashing Pumpkins",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Smashing Pumpkins among artists influenced by The Cure.",
+    "sourceName": "Rock & Roll Hall of Fame — The Cure influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/cure/"
+  },
+  {
+    "from": "The Cure",
+    "to": "My Chemical Romance",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists My Chemical Romance among artists influenced by The Cure.",
+    "sourceName": "Rock & Roll Hall of Fame — The Cure influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/cure/"
+  },
+  {
+    "from": "The Cure",
+    "to": "Echo & the Bunnymen",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Echo & the Bunnymen among artists influenced by The Cure.",
+    "sourceName": "Rock & Roll Hall of Fame — The Cure influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/cure/"
+  },
+  {
+    "from": "The Cure",
+    "to": "Nine Inch Nails",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Nine Inch Nails among artists influenced by The Cure.",
+    "sourceName": "Rock & Roll Hall of Fame — The Cure influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/cure/"
+  },
+  {
+    "from": "The Cure",
+    "to": "Oasis",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Oasis among artists influenced by The Cure.",
+    "sourceName": "Rock & Roll Hall of Fame — The Cure influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/cure/"
+  },
+  {
+    "from": "The Cure",
+    "to": "The Cranberries",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists The Cranberries among artists influenced by The Cure.",
+    "sourceName": "Rock & Roll Hall of Fame — The Cure influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/cure/"
+  },
+  {
+    "from": "The Cure",
+    "to": "CHVRCHES",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists CHVRCHES among artists influenced by The Cure.",
+    "sourceName": "Rock & Roll Hall of Fame — The Cure influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/cure/"
+  },
+  {
+    "from": "The Cure",
+    "to": "Phoebe Bridgers",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Phoebe Bridgers among artists influenced by The Cure.",
+    "sourceName": "Rock & Roll Hall of Fame — The Cure influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/cure/"
+  },
+  {
+    "from": "Kate Bush",
+    "to": "Lady Gaga",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Lady Gaga among artists influenced by Kate Bush.",
+    "sourceName": "Rock & Roll Hall of Fame — Kate Bush influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/kate-bush/"
+  },
+  {
+    "from": "Kate Bush",
+    "to": "Tori Amos",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Tori Amos among artists influenced by Kate Bush.",
+    "sourceName": "Rock & Roll Hall of Fame — Kate Bush influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/kate-bush/"
+  },
+  {
+    "from": "Kate Bush",
+    "to": "Björk",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Björk among artists influenced by Kate Bush.",
+    "sourceName": "Rock & Roll Hall of Fame — Kate Bush influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/kate-bush/"
+  },
+  {
+    "from": "Kate Bush",
+    "to": "St. Vincent",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists St. Vincent among artists influenced by Kate Bush.",
+    "sourceName": "Rock & Roll Hall of Fame — Kate Bush influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/kate-bush/"
+  },
+  {
+    "from": "Kate Bush",
+    "to": "Big Boi",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Big Boi among artists influenced by Kate Bush.",
+    "sourceName": "Rock & Roll Hall of Fame — Kate Bush influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/kate-bush/"
+  },
+  {
+    "from": "Kate Bush",
+    "to": "Fiona Apple",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Fiona Apple among artists influenced by Kate Bush.",
+    "sourceName": "Rock & Roll Hall of Fame — Kate Bush influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/kate-bush/"
+  },
+  {
+    "from": "Kate Bush",
+    "to": "Joanna Newsom",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Joanna Newsom among artists influenced by Kate Bush.",
+    "sourceName": "Rock & Roll Hall of Fame — Kate Bush influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/kate-bush/"
+  },
+  {
+    "from": "Run-D.M.C.",
+    "to": "Salt-N-Pepa",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Salt-N-Pepa among artists influenced by RUN DMC.",
+    "sourceName": "Rock & Roll Hall of Fame — RUN DMC influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/run-dmc/"
+  },
+  {
+    "from": "Run-D.M.C.",
+    "to": "Rage Against the Machine",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Rage Against the Machine among artists influenced by RUN DMC.",
+    "sourceName": "Rock & Roll Hall of Fame — RUN DMC influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/run-dmc/"
+  },
+  {
+    "from": "Run-D.M.C.",
+    "to": "Public Enemy",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Public Enemy among artists influenced by RUN DMC.",
+    "sourceName": "Rock & Roll Hall of Fame — RUN DMC influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/run-dmc/"
+  },
+  {
+    "from": "Run-D.M.C.",
+    "to": "LL Cool J",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists LL COOL J among artists influenced by RUN DMC.",
+    "sourceName": "Rock & Roll Hall of Fame — RUN DMC influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/run-dmc/"
+  },
+  {
+    "from": "Run-D.M.C.",
+    "to": "Beastie Boys",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Beastie Boys among artists influenced by RUN DMC.",
+    "sourceName": "Rock & Roll Hall of Fame — RUN DMC influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/run-dmc/"
+  },
+  {
+    "from": "Run-D.M.C.",
+    "to": "Eminem",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Eminem among artists influenced by RUN DMC.",
+    "sourceName": "Rock & Roll Hall of Fame — RUN DMC influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/run-dmc/"
+  },
+  {
+    "from": "Run-D.M.C.",
+    "to": "Wu-Tang Clan",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Wu-Tang Clan among artists influenced by RUN DMC.",
+    "sourceName": "Rock & Roll Hall of Fame — RUN DMC influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/run-dmc/"
+  },
+  {
+    "from": "Beastie Boys",
+    "to": "Eminem",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Eminem among artists influenced by the Beastie Boys.",
+    "sourceName": "Rock & Roll Hall of Fame — Beastie Boys influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/beastie-boys/"
+  },
+  {
+    "from": "Beastie Boys",
+    "to": "Beck",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Beck among artists influenced by the Beastie Boys.",
+    "sourceName": "Rock & Roll Hall of Fame — Beastie Boys influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/beastie-boys/"
+  },
+  {
+    "from": "Beastie Boys",
+    "to": "OutKast",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists OutKast among artists influenced by the Beastie Boys.",
+    "sourceName": "Rock & Roll Hall of Fame — Beastie Boys influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/beastie-boys/"
+  },
+  {
+    "from": "Beastie Boys",
+    "to": "Sublime",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Sublime among artists influenced by the Beastie Boys.",
+    "sourceName": "Rock & Roll Hall of Fame — Beastie Boys influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/beastie-boys/"
+  },
+  {
+    "from": "Beastie Boys",
+    "to": "Public Enemy",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Public Enemy among artists influenced by the Beastie Boys.",
+    "sourceName": "Rock & Roll Hall of Fame — Beastie Boys influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/beastie-boys/"
+  },
+  {
+    "from": "Beastie Boys",
+    "to": "LL Cool J",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists LL COOL J among artists influenced by the Beastie Boys.",
+    "sourceName": "Rock & Roll Hall of Fame — Beastie Boys influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/beastie-boys/"
+  },
+  {
+    "from": "Beastie Boys",
+    "to": "Fatboy Slim",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Fatboy Slim among artists influenced by the Beastie Boys.",
+    "sourceName": "Rock & Roll Hall of Fame — Beastie Boys influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/beastie-boys/"
+  },
+  {
+    "from": "Kraftwerk",
+    "to": "U2",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame Library identifies U2 as an artist inspired by Kraftwerk.",
+    "sourceName": "Rock & Roll Hall of Fame Library — Kraftwerk influence overview",
+    "sourceUrl": "https://rockhall.com/inductees/kraftwerk/"
+  },
+  {
+    "from": "Joy Division",
+    "to": "U2",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists U2 among artists influenced by the combined Joy Division/New Order legacy; this edge represents the documented post-punk/electronic lineage, not a claim that the influence came only from one era.",
+    "sourceName": "Rock & Roll Hall of Fame — Joy Division/New Order influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/joy-division-new-order/"
+  },
+  {
+    "from": "Joy Division",
+    "to": "The Cure",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists The Cure among artists influenced by the combined Joy Division/New Order legacy; this edge represents the documented post-punk/electronic lineage, not a claim that the influence came only from one era.",
+    "sourceName": "Rock & Roll Hall of Fame — Joy Division/New Order influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/joy-division-new-order/"
+  },
+  {
+    "from": "Joy Division",
+    "to": "Nine Inch Nails",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Nine Inch Nails among artists influenced by the combined Joy Division/New Order legacy; this edge represents the documented post-punk/electronic lineage, not a claim that the influence came only from one era.",
+    "sourceName": "Rock & Roll Hall of Fame — Joy Division/New Order influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/joy-division-new-order/"
+  },
+  {
+    "from": "Joy Division",
+    "to": "CHVRCHES",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists CHVRCHES among artists influenced by the combined Joy Division/New Order legacy; this edge represents the documented post-punk/electronic lineage, not a claim that the influence came only from one era.",
+    "sourceName": "Rock & Roll Hall of Fame — Joy Division/New Order influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/joy-division-new-order/"
+  },
+  {
+    "from": "The Beatles",
+    "to": "The Byrds",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists The Byrds among artists influenced by The Beatles.",
+    "sourceName": "Rock & Roll Hall of Fame — The Beatles influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/beatles/"
+  },
+  {
+    "from": "The Beatles",
+    "to": "Bob Dylan",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Bob Dylan among artists influenced by The Beatles.",
+    "sourceName": "Rock & Roll Hall of Fame — The Beatles influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/beatles/"
+  },
+  {
+    "from": "The Beatles",
+    "to": "The Yardbirds",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists The Yardbirds among artists influenced by The Beatles.",
+    "sourceName": "Rock & Roll Hall of Fame — The Beatles influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/beatles/"
+  },
+  {
+    "from": "The Beatles",
+    "to": "The Animals",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists The Animals among artists influenced by The Beatles.",
+    "sourceName": "Rock & Roll Hall of Fame — The Beatles influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/beatles/"
+  },
+  {
+    "from": "The Beatles",
+    "to": "The Kinks",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists The Kinks among artists influenced by The Beatles.",
+    "sourceName": "Rock & Roll Hall of Fame — The Beatles influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/beatles/"
+  },
+  {
+    "from": "The Beatles",
+    "to": "Bruce Springsteen",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Bruce Springsteen among artists influenced by The Beatles.",
+    "sourceName": "Rock & Roll Hall of Fame — The Beatles influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/beatles/"
+  },
+  {
+    "from": "The Beatles",
+    "to": "Pink Floyd",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Pink Floyd among artists influenced by The Beatles.",
+    "sourceName": "Rock & Roll Hall of Fame — The Beatles influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/beatles/"
+  },
+  {
+    "from": "The Beatles",
+    "to": "Heart",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Heart among artists influenced by The Beatles.",
+    "sourceName": "Rock & Roll Hall of Fame — The Beatles influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/beatles/"
+  },
+  {
+    "from": "Jay-Z",
+    "to": "Kanye West",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Kanye West among artists influenced by Jay-Z.",
+    "sourceName": "Rock & Roll Hall of Fame — Jay-Z influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/jay-z/"
+  },
+  {
+    "from": "Jay-Z",
+    "to": "Drake",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Drake among artists influenced by Jay-Z.",
+    "sourceName": "Rock & Roll Hall of Fame — Jay-Z influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/jay-z/"
+  },
+  {
+    "from": "Jay-Z",
+    "to": "Beyoncé",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Beyoncé among artists influenced by Jay-Z.",
+    "sourceName": "Rock & Roll Hall of Fame — Jay-Z influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/jay-z/"
+  },
+  {
+    "from": "Jay-Z",
+    "to": "Kendrick Lamar",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Kendrick Lamar among artists influenced by Jay-Z.",
+    "sourceName": "Rock & Roll Hall of Fame — Jay-Z influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/jay-z/"
+  },
+  {
+    "from": "Jay-Z",
+    "to": "Pusha T",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Pusha T among artists influenced by Jay-Z.",
+    "sourceName": "Rock & Roll Hall of Fame — Jay-Z influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/jay-z/"
+  },
+  {
+    "from": "Jay-Z",
+    "to": "Travis Scott",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Travis Scott among artists influenced by Jay-Z.",
+    "sourceName": "Rock & Roll Hall of Fame — Jay-Z influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/jay-z/"
+  },
+  {
+    "from": "Ozzy Osbourne",
+    "to": "Guns N' Roses",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Guns N' Roses among artists influenced by Ozzy Osbourne.",
+    "sourceName": "Rock & Roll Hall of Fame — Ozzy Osbourne influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/ozzy-osbourne/"
+  },
+  {
+    "from": "Ozzy Osbourne",
+    "to": "Mötley Crüe",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Mötley Crüe among artists influenced by Ozzy Osbourne.",
+    "sourceName": "Rock & Roll Hall of Fame — Ozzy Osbourne influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/ozzy-osbourne/"
+  },
+  {
+    "from": "Ozzy Osbourne",
+    "to": "Pearl Jam",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Pearl Jam among artists influenced by Ozzy Osbourne.",
+    "sourceName": "Rock & Roll Hall of Fame — Ozzy Osbourne influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/ozzy-osbourne/"
+  },
+  {
+    "from": "Ozzy Osbourne",
+    "to": "Nirvana",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Nirvana among artists influenced by Ozzy Osbourne.",
+    "sourceName": "Rock & Roll Hall of Fame — Ozzy Osbourne influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/ozzy-osbourne/"
+  },
+  {
+    "from": "Ozzy Osbourne",
+    "to": "Soundgarden",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Soundgarden among artists influenced by Ozzy Osbourne.",
+    "sourceName": "Rock & Roll Hall of Fame — Ozzy Osbourne influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/ozzy-osbourne/"
+  },
+  {
+    "from": "Ozzy Osbourne",
+    "to": "Alice in Chains",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Alice in Chains among artists influenced by Ozzy Osbourne.",
+    "sourceName": "Rock & Roll Hall of Fame — Ozzy Osbourne influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/ozzy-osbourne/"
+  },
+  {
+    "from": "Ozzy Osbourne",
+    "to": "Metallica",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Metallica among artists influenced by Ozzy Osbourne.",
+    "sourceName": "Rock & Roll Hall of Fame — Ozzy Osbourne influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/ozzy-osbourne/"
+  },
+  {
+    "from": "Ozzy Osbourne",
+    "to": "Megadeth",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Megadeth among artists influenced by Ozzy Osbourne.",
+    "sourceName": "Rock & Roll Hall of Fame — Ozzy Osbourne influence profile",
+    "sourceUrl": "https://rockhall.com/inductees/ozzy-osbourne/"
+  },
+  {
+    "from": "Sly and the Family Stone",
+    "to": "Earth, Wind & Fire",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Sly and the Family Stone among Earth, Wind & Fire’s influences.",
+    "sourceName": "Rock & Roll Hall of Fame — Earth, Wind & Fire",
+    "sourceUrl": "https://rockhall.com/inductees/earth-wind-and-fire/"
+  },
+  {
+    "from": "James Brown",
+    "to": "Earth, Wind & Fire",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists James Brown among Earth, Wind & Fire’s influences.",
+    "sourceName": "Rock & Roll Hall of Fame — Earth, Wind & Fire",
+    "sourceUrl": "https://rockhall.com/inductees/earth-wind-and-fire/"
+  },
+  {
+    "from": "Stevie Wonder",
+    "to": "Earth, Wind & Fire",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Stevie Wonder among Earth, Wind & Fire’s influences.",
+    "sourceName": "Rock & Roll Hall of Fame — Earth, Wind & Fire",
+    "sourceUrl": "https://rockhall.com/inductees/earth-wind-and-fire/"
+  },
+  {
+    "from": "Curtis Mayfield",
+    "to": "Earth, Wind & Fire",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Curtis Mayfield among Earth, Wind & Fire’s influences.",
+    "sourceName": "Rock & Roll Hall of Fame — Earth, Wind & Fire",
+    "sourceUrl": "https://rockhall.com/inductees/earth-wind-and-fire/"
+  },
+  {
+    "from": "The Beatles",
+    "to": "Earth, Wind & Fire",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists The Beatles among Earth, Wind & Fire’s influences.",
+    "sourceName": "Rock & Roll Hall of Fame — Earth, Wind & Fire",
+    "sourceUrl": "https://rockhall.com/inductees/earth-wind-and-fire/"
+  },
+  {
+    "from": "Dionne Warwick",
+    "to": "Earth, Wind & Fire",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Dionne Warwick among Earth, Wind & Fire’s influences.",
+    "sourceName": "Rock & Roll Hall of Fame — Earth, Wind & Fire",
+    "sourceUrl": "https://rockhall.com/inductees/earth-wind-and-fire/"
+  },
+  {
+    "from": "The Temptations",
+    "to": "Earth, Wind & Fire",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists The Temptations among Earth, Wind & Fire’s influences.",
+    "sourceName": "Rock & Roll Hall of Fame — Earth, Wind & Fire",
+    "sourceUrl": "https://rockhall.com/inductees/earth-wind-and-fire/"
+  },
+  {
+    "from": "Parliament-Funkadelic",
+    "to": "Earth, Wind & Fire",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Parliament-Funkadelic among Earth, Wind & Fire’s influences.",
+    "sourceName": "Rock & Roll Hall of Fame — Earth, Wind & Fire",
+    "sourceUrl": "https://rockhall.com/inductees/earth-wind-and-fire/"
+  },
+  {
+    "from": "Earth, Wind & Fire",
+    "to": "Prince",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Prince among artists influenced by Earth, Wind & Fire.",
+    "sourceName": "Rock & Roll Hall of Fame — Earth, Wind & Fire",
+    "sourceUrl": "https://rockhall.com/inductees/earth-wind-and-fire/"
+  },
+  {
+    "from": "Earth, Wind & Fire",
+    "to": "Michael Jackson",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Michael Jackson among artists influenced by Earth, Wind & Fire.",
+    "sourceName": "Rock & Roll Hall of Fame — Earth, Wind & Fire",
+    "sourceUrl": "https://rockhall.com/inductees/earth-wind-and-fire/"
+  },
+  {
+    "from": "Earth, Wind & Fire",
+    "to": "Kool & the Gang",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Kool & the Gang among artists influenced by Earth, Wind & Fire.",
+    "sourceName": "Rock & Roll Hall of Fame — Earth, Wind & Fire",
+    "sourceUrl": "https://rockhall.com/inductees/earth-wind-and-fire/"
+  },
+  {
+    "from": "Earth, Wind & Fire",
+    "to": "Mary J. Blige",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Mary J. Blige among artists influenced by Earth, Wind & Fire.",
+    "sourceName": "Rock & Roll Hall of Fame — Earth, Wind & Fire",
+    "sourceUrl": "https://rockhall.com/inductees/earth-wind-and-fire/"
+  },
+  {
+    "from": "Earth, Wind & Fire",
+    "to": "Chic",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Chic among artists influenced by Earth, Wind & Fire.",
+    "sourceName": "Rock & Roll Hall of Fame — Earth, Wind & Fire",
+    "sourceUrl": "https://rockhall.com/inductees/earth-wind-and-fire/"
+  },
+  {
+    "from": "Earth, Wind & Fire",
+    "to": "Beyoncé",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Beyoncé among artists influenced by Earth, Wind & Fire.",
+    "sourceName": "Rock & Roll Hall of Fame — Earth, Wind & Fire",
+    "sourceUrl": "https://rockhall.com/inductees/earth-wind-and-fire/"
+  },
+  {
+    "from": "Earth, Wind & Fire",
+    "to": "Bruno Mars",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Bruno Mars among artists influenced by Earth, Wind & Fire.",
+    "sourceName": "Rock & Roll Hall of Fame — Earth, Wind & Fire",
+    "sourceUrl": "https://rockhall.com/inductees/earth-wind-and-fire/"
+  },
+  {
+    "from": "Earth, Wind & Fire",
+    "to": "D’Angelo",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists D’Angelo among artists influenced by Earth, Wind & Fire.",
+    "sourceName": "Rock & Roll Hall of Fame — Earth, Wind & Fire",
+    "sourceUrl": "https://rockhall.com/inductees/earth-wind-and-fire/"
+  },
+  {
+    "from": "Kraftwerk",
+    "to": "Afrika Bambaataa",
+    "type": "influence",
+    "note": "Music scholarship traces the use of Kraftwerk’s Trans-Europe Express in Afrika Bambaataa and the Soulsonic Force’s Planet Rock, a key early hip-hop/electro connection. This is a documented musical borrowing pathway, not a claim of formal collaboration.",
+    "sourceName": "Cambridge University Press — The story of Orch5",
+    "sourceUrl": "https://www.cambridge.org/core/journals/popular-music/article/abs/story-of-orch5-or-the-classical-ghost-in-the-hiphop-machine/D87079C034B6E20504E0B59CCCFFFEB7"
+  },
+  {
+    "from": "Kraftwerk",
+    "to": "Juan Atkins",
+    "type": "influence",
+    "note": "The Detroit Historical Society identifies Kraftwerk among the electronic influences absorbed by Juan Atkins as Detroit techno took shape.",
+    "sourceName": "Detroit Historical Society — Juan Atkins",
+    "sourceUrl": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/atkins-juan"
+  },
+  {
+    "from": "Kraftwerk",
+    "to": "Derrick May",
+    "type": "influence",
+    "note": "The Detroit Historical Society records Kraftwerk among the artists whose electronic music influenced Derrick May and the emerging Detroit techno sound.",
+    "sourceName": "Detroit Historical Society — Derrick May",
+    "sourceUrl": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/may-derrick"
+  },
+  {
+    "from": "Chicago House",
+    "to": "Derrick May",
+    "type": "influence",
+    "note": "The Detroit Historical Society notes that May absorbed ideas from Chicago’s developing house scene and incorporated them into his own style. This records a cross-scene influence, not a claim that house and techno are the same genre.",
+    "sourceName": "Detroit Historical Society — Derrick May",
+    "sourceUrl": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/may-derrick"
+  },
+  {
+    "from": "Frankie Knuckles",
+    "to": "Chicago House",
+    "type": "movement",
+    "targetCode": "house",
+    "note": "The HistoryMakers biography and Oxford scholarship place Knuckles at the center of the Warehouse scene and the emergence and spread of Chicago house. The movement label reflects his documented association, not sole authorship of a collective genre.",
+    "sourceName": "The HistoryMakers — Frankie Knuckles biography",
+    "sourceUrl": "https://www.thehistorymakers.org/biography/frankie-knuckles"
+  },
+  {
+    "from": "Juan Atkins",
+    "to": "Detroit Techno",
+    "type": "movement",
+    "targetCode": "techno",
+    "note": "The Detroit Historical Society identifies Atkins as a foundational Detroit techno pioneer and documents his role in the early local scene.",
+    "sourceName": "Detroit Historical Society — Juan Atkins",
+    "sourceUrl": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/atkins-juan"
+  },
+  {
+    "from": "Derrick May",
+    "to": "Detroit Techno",
+    "type": "movement",
+    "targetCode": "techno",
+    "note": "The Detroit Historical Society identifies May as one of the Belleville Three and a central pioneer in Detroit techno’s development.",
+    "sourceName": "Detroit Historical Society — Derrick May",
+    "sourceUrl": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/may-derrick"
+  },
+  {
+    "from": "Kevin Saunderson",
+    "to": "Detroit Techno",
+    "type": "movement",
+    "targetCode": "techno",
+    "note": "The Detroit Historical Society documents Saunderson’s role as one of the earliest contributors to Detroit techno and a member of the Belleville Three.",
+    "sourceName": "Detroit Historical Society — Kevin Saunderson",
+    "sourceUrl": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/saunderson-kevin"
+  },
+  {
+    "from": "Juan Atkins",
+    "to": "Derrick May",
+    "type": "collaboration",
+    "note": "The Detroit Historical Society documents their shared work through the Deep Space Soundworks DJ collective in the early Detroit techno scene.",
+    "sourceName": "Detroit Historical Society — Derrick May",
+    "sourceUrl": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/may-derrick"
+  },
+  {
+    "from": "OutKast",
+    "to": "Janelle Monáe",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Janelle Monáe among artists influenced by OutKast.",
+    "sourceName": "Rock & Roll Hall of Fame — OutKast",
+    "sourceUrl": "https://rockhall.com/inductees/outkast/"
+  },
+  {
+    "from": "OutKast",
+    "to": "Kendrick Lamar",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Kendrick Lamar among artists influenced by OutKast.",
+    "sourceName": "Rock & Roll Hall of Fame — OutKast",
+    "sourceUrl": "https://rockhall.com/inductees/outkast/"
+  },
+  {
+    "from": "OutKast",
+    "to": "Tyler, the Creator",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Tyler, the Creator among artists influenced by OutKast.",
+    "sourceName": "Rock & Roll Hall of Fame — OutKast",
+    "sourceUrl": "https://rockhall.com/inductees/outkast/"
+  },
+  {
+    "from": "Tupac Shakur",
+    "to": "Kendrick Lamar",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Kendrick Lamar among artists influenced by Tupac Shakur.",
+    "sourceName": "Rock & Roll Hall of Fame — Tupac Shakur",
+    "sourceUrl": "https://rockhall.com/inductees/tupac-shakur/"
+  },
+  {
+    "from": "Tupac Shakur",
+    "to": "J. Cole",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists J. Cole among artists influenced by Tupac Shakur.",
+    "sourceName": "Rock & Roll Hall of Fame — Tupac Shakur",
+    "sourceUrl": "https://rockhall.com/inductees/tupac-shakur/"
+  },
+  {
+    "from": "Tupac Shakur",
+    "to": "Drake",
+    "type": "influence",
+    "note": "The Rock & Roll Hall of Fame lists Drake among artists influenced by Tupac Shakur.",
+    "sourceName": "Rock & Roll Hall of Fame — Tupac Shakur",
+    "sourceUrl": "https://rockhall.com/inductees/tupac-shakur/"
+  },
+  {
+    "from": "N.W.A",
+    "to": "Dr. Dre",
+    "type": "membership",
+    "note": "Dr. Dre was a member of N.W.A and co-produced Straight Outta Compton.",
+    "sourceName": "Library of Congress — Straight Outta Compton essay",
+    "sourceUrl": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/StraightOuttaCompton.pdf"
+  },
+  {
+    "from": "N.W.A",
+    "to": "Ice Cube",
+    "type": "membership",
+    "note": "Ice Cube was a member of N.W.A and contributed lyrics to the group's landmark 1988 album.",
+    "sourceName": "Library of Congress — Straight Outta Compton essay",
+    "sourceUrl": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/StraightOuttaCompton.pdf"
+  },
+  {
+    "from": "N.W.A",
+    "to": "Eazy-E",
+    "type": "membership",
+    "note": "Eazy-E was a founding member of N.W.A and co-founded Ruthless Records.",
+    "sourceName": "GRAMMY.com — N.W.A Are Straight Outta Compton",
+    "sourceUrl": "https://www.grammy.com/news/nwa-are-straight-outta-compton-record/"
+  },
+  {
+    "from": "N.W.A",
+    "to": "MC Ren",
+    "type": "membership",
+    "note": "MC Ren was part of the featured N.W.A lineup on Straight Outta Compton.",
+    "sourceName": "GRAMMY.com — N.W.A Are Straight Outta Compton",
+    "sourceUrl": "https://www.grammy.com/news/nwa-are-straight-outta-compton-record/"
+  },
+  {
+    "from": "Missy Elliott",
+    "to": "Timbaland",
+    "type": "collaboration",
+    "note": "The Rock & Roll Hall of Fame's induction essay documents their early creative partnership and Timbaland's role in shaping the sound of Supa Dupa Fly.",
+    "sourceName": "Rock & Roll Hall of Fame — Missy Elliott induction essay",
+    "sourceUrl": "https://rockhall.com/wp-content/uploads/2024/03/Missy_Elliott_Induction_Essay.pdf"
+  },
+  {
+    "from": "OutKast",
+    "to": "Southern Hip Hop",
+    "type": "movement",
+    "note": "Rock Hall and University of North Carolina Press histories describe OutKast as a central force in the visibility and artistic development of Southern hip-hop.",
+    "sourceName": "UNC Press — Letting the Stank Out: OutKast and the Rise of the Hip-Hop South",
+    "sourceUrl": "https://uncpressblog.com/2021/02/24/letting-the-stank-out-outkast-and-the-rise-of-the-hip-hop-south/"
+  },
+  {
+    "from": "Madlib",
+    "to": "MF DOOM",
+    "type": "collaboration",
+    "note": "Madlib and MF DOOM recorded together as Madvillain; Stones Throw documents their meeting, studio process and the making of Madvillainy.",
+    "sourceName": "Stones Throw Records — Madvillainy: how it happened",
+    "sourceUrl": "https://www.stonesthrow.com/news/madvillain-madvillainy/"
+  },
+  {
+    "from": "Havoc",
+    "to": "Mobb Deep",
+    "type": "membership",
+    "note": "Havoc and Prodigy formed the Queensbridge duo Mobb Deep; the album-making retrospective documents Havoc’s production role within the group.",
+    "sourceName": "Complex — The Making of Mobb Deep’s The Infamous",
+    "sourceUrl": "https://www.complex.com/music/a/insanulahmed/the-making-of-mobb-deep-the-infamous"
+  },
+  {
+    "from": "Raekwon",
+    "to": "Ghostface Killah",
+    "type": "collaboration",
+    "note": "Ghostface Killah is a major co-performer on Only Built 4 Cuban Linx...; the official Wu-Tang discography describes the album’s film-like Raekwon/Ghostface pairing.",
+    "sourceName": "Wu-Tang Collective — Only Built 4 Cuban Linx",
+    "sourceUrl": "https://wutang.co/wu-tang-clan/raekwon/only-built-4-cuban-linx/"
+  },
+  {
+    "from": "GZA",
+    "to": "Wu-Tang Clan",
+    "type": "membership",
+    "note": "GZA is a founding member of Wu-Tang Clan; the official group discography identifies Liquid Swords as a solo album by a Clan member and documents the group’s contributions.",
+    "sourceName": "Wu-Tang Collective — Liquid Swords",
+    "sourceUrl": "https://wutang.co/wu-tang-clan/gza/liquid-swords/"
+  },
+  {
+    "from": "Skepta",
+    "to": "UK Grime",
+    "type": "movement",
+    "note": "Skepta is a central grime artist; Konnichiwa’s editorial history describes the album as a key moment in grime’s late-2010s international resurgence.",
+    "sourceName": "Apple Music — Konnichiwa editorial album description",
+    "sourceUrl": "https://music.apple.com/us/album/konnichiwa/1168936007"
+  },
+  {
+    "from": "Racionais MC's",
+    "to": "Brazilian Hip Hop",
+    "type": "movement",
+    "note": "Academic research identifies Sobrevivendo no Inferno as a major reference point in the development of Brazilian hip-hop, especially in relation to São Paulo's working-class periphery.",
+    "sourceName": "Bloomsbury Academic — Racionais MCs’ Sobrevivendo no Inferno",
+    "sourceUrl": "https://www.bloomsbury.com/us/racionais-mcs-sobrevivendo-no-inferno-9781501338854/"
+  },
+  {
+    "from": "Goodie Mob",
+    "to": "Southern Hip Hop",
+    "type": "movement",
+    "note": "Goodie Mob emerged from Atlanta’s Dungeon Family and helped articulate a socially conscious Southern rap identity.",
+    "sourceName": "St. James Encyclopedia of Hip Hop Culture — Dungeon Family entry",
+    "sourceUrl": "https://attachments.are.na/46598160/eadecb57cefa0824124eec1e5513ddb3.pdf#page=157"
+  },
+  {
+    "from": "MC Solaar",
+    "to": "French Hip Hop",
+    "type": "movement",
+    "note": "MC Solaar was a prominent figure in the development and international recognition of French-language hip-hop.",
+    "sourceName": "Oxford Bibliographies — Rap/Hip-Hop",
+    "sourceUrl": "https://academic.oup.com/reference/62400/reference-article-abstract/555393653"
+  },
+  {
+    "from": "Dave",
+    "to": "UK Hip Hop",
+    "type": "movement",
+    "note": "Dave represents a prominent contemporary generation of British rap artists whose work broadened the international profile of UK hip-hop.",
+    "sourceName": "Mercury Prize — 2019 shortlist",
+    "sourceUrl": "https://www.mercuryprize.com/previous-shortlists/2019"
+  },
+  {
+    "from": "Nujabes",
+    "to": "Japanese Hip Hop",
+    "type": "movement",
+    "note": "Nujabes is a major reference point in Japanese hip-hop’s international development, particularly through jazz-influenced production.",
+    "sourceName": "University of California, Irvine — History of Hip Hop reading guide",
+    "sourceUrl": "https://guides.lib.uci.edu/music/49HipHop"
+  },
+  {
+    "from": "The Pharcyde",
+    "to": "Alternative Hip Hop",
+    "type": "movement",
+    "note": "The group’s debut became a lasting example of playful, sample-rich alternative hip-hop from Los Angeles.",
+    "sourceName": "Pitchfork — Bizarre Ride II the Pharcyde retrospective",
+    "sourceUrl": "https://pitchfork.com/reviews/albums/the-pharcyde-bizarre-ride-ii-the-pharcyde/"
+  },
+  {
+    "from": "Aretha Franklin",
+    "to": "Stevie Wonder",
+    "type": "collaboration",
+    "note": "Wonder wrote Until You Come Back to Me, which Franklin recorded; the song became a major entry in her 1970s repertoire.",
+    "sourceName": "American Academy of Arts and Sciences — Aretha Franklin",
+    "sourceUrl": "https://www.amacad.org/person/aretha-franklin"
+  },
+  {
+    "from": "Joni Mitchell",
+    "to": "Charles Mingus",
+    "type": "collaboration",
+    "note": "Mitchell collaborated with composer and bassist Charles Mingus on the album Mingus, completing and recording material connected to his final compositions.",
+    "sourceName": "Joni Mitchell official site — Biography",
+    "sourceUrl": "https://www.jonimitchell.com/biography/"
+  },
+  {
+    "from": "Prince",
+    "to": "The Revolution",
+    "type": "band_member",
+    "note": "The Revolution was Prince’s central performing band during the Purple Rain era and shaped the arrangements and live presentation of that period.",
+    "sourceName": "Rock & Roll Hall of Fame — Prince",
+    "sourceUrl": "https://rockhall.com/inductees/prince/"
+  },
+  {
+    "from": "Stevie Wonder",
+    "to": "Motown",
+    "type": "label_association",
+    "note": "Wonder was signed to Motown as a child performer and developed his early recording career within the label’s system.",
+    "sourceName": "Library of Congress — Stevie Wonder biography",
+    "sourceUrl": "https://www.loc.gov/item/n50013801/steve-wonder/"
+  },
+  {
+    "from": "Fela Kuti",
+    "to": "Africa 70",
+    "type": "band_member",
+    "note": "Africa 70 was the ensemble identity associated with Kuti’s major Afrobeat recordings during the 1970s.",
+    "sourceName": "Rock & Roll Hall of Fame — Fela Kuti",
+    "sourceUrl": "https://rockhall.com/inductees/fela-kuti/"
+  },
+  {
+    "from": "Patti Smith",
+    "to": "Lou Reed",
+    "type": "influence",
+    "note": "Smith publicly recognized Reed’s importance and inducted him into the Rock & Roll Hall of Fame.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://rockhall.com/inductees/lou-reed/"
+  },
+  {
+    "from": "Robert Plant",
+    "to": "Led Zeppelin",
+    "type": "band_member",
+    "note": "Plant was the lead vocalist of Led Zeppelin.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://rockhall.com/inductees/led-zeppelin/"
+  },
+  {
+    "from": "Ronnie James Dio",
+    "to": "Black Sabbath",
+    "type": "band_member",
+    "note": "Dio fronted Black Sabbath during the Heaven and Hell era.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://rockhall.com/inductees/black-sabbath/"
+  },
+  {
+    "from": "André 3000",
+    "to": "OutKast",
+    "type": "band_member",
+    "note": "André 3000 formed and recorded as one half of OutKast with Big Boi.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://rockhall.com/inductees/outkast/"
+  },
+  {
+    "from": "MF DOOM",
+    "to": "Madlib",
+    "type": "collaboration",
+    "note": "DOOM and Madlib created the collaborative project Madvillain.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://www.stonesthrow.com/madvillain/"
+  },
+  {
+    "from": "JAY-Z",
+    "to": "Roc-A-Fella Records",
+    "type": "label_association",
+    "note": "JAY-Z co-founded Roc-A-Fella Records.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://rockhall.com/inductees/jay-z/"
+  },
+  {
+    "from": "Pusha T",
+    "to": "Clipse",
+    "type": "band_member",
+    "note": "Pusha T formed Clipse with his brother Malice (later No Malice).",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://www.britannica.com/biography/Clipse"
+  },
+  {
+    "from": "Marvin Gaye",
+    "to": "Motown",
+    "type": "label_association",
+    "note": "Gaye’s defining early and mid-career recordings were released through Motown.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://www.motownmuseum.org/artist/marvin-gaye/"
+  },
+  {
+    "from": "Curtis Mayfield",
+    "to": "The Impressions",
+    "type": "band_member",
+    "note": "Mayfield was a founding member and principal songwriter of the Impressions.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://www.georgiaencyclopedia.org/articles/arts-culture/curtis-mayfield-1942-1999/"
+  },
+  {
+    "from": "D’Angelo",
+    "to": "The Soulquarians",
+    "type": "collective_member",
+    "note": "D’Angelo was closely associated with the Soulquarians collaborative studio circle.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://www.grammy.com/artists/dangelo/"
+  },
+  {
+    "from": "Erykah Badu",
+    "to": "The Soulquarians",
+    "type": "collective_member",
+    "note": "Badu collaborated within the Soulquarians studio community.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://www.grammy.com/artists/erykah-badu/"
+  },
+  {
+    "from": "Aphex Twin",
+    "to": "Rephlex Records",
+    "type": "label_association",
+    "note": "Richard D. James co-founded Rephlex Records.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://www.rephlex.com/"
+  },
+  {
+    "from": "Autechre",
+    "to": "Warp Records",
+    "type": "label_association",
+    "note": "Autechre became a defining act on Warp Records.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://warp.net/artists/autechre"
+  },
+  {
+    "from": "The Chemical Brothers",
+    "to": "Astralwerks",
+    "type": "label_association",
+    "note": "The duo’s international releases helped establish their profile in electronic dance music.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://www.thechemicalbrothers.com/"
+  },
+  {
+    "from": "Burial",
+    "to": "Hyperdub",
+    "type": "label_association",
+    "note": "Burial’s defining releases appeared on Hyperdub.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://hyperdub.net/"
+  },
+  {
+    "from": "Giorgio Moroder",
+    "to": "Donna Summer",
+    "type": "collaboration",
+    "note": "Moroder produced landmark electronic disco recordings with Donna Summer.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://www.britannica.com/biography/Giorgio-Moroder"
+  },
+  {
+    "from": "John Coltrane",
+    "to": "Thelonious Monk",
+    "type": "collaboration",
+    "note": "Coltrane’s 1957 work with Monk was a formative musical collaboration.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://www.johncoltrane.com/biography"
+  },
+  {
+    "from": "Alice Coltrane",
+    "to": "John Coltrane",
+    "type": "collaboration",
+    "note": "Alice Coltrane joined John Coltrane’s later ensembles and continued an independent musical path after his death.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://www.britannica.com/biography/Alice-Coltrane"
+  },
+  {
+    "from": "Youssou N’Dour",
+    "to": "Étoile de Dakar",
+    "type": "band_member",
+    "note": "N’Dour formed and performed with Étoile de Dakar during the emergence of modern mbalax.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://academic.oup.com/reference/62400/reference-article-abstract/561714377"
+  },
+  {
+    "from": "King Sunny Adé",
+    "to": "African Beats",
+    "type": "band_member",
+    "note": "Adé led the African Beats, the ensemble central to his international juju recordings.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://www.britannica.com/biography/King-Sunny-Ade"
+  },
+  {
+    "from": "Lou Reed",
+    "to": "The Velvet Underground",
+    "type": "band_member",
+    "note": "Reed co-founded the Velvet Underground and served as its principal songwriter and vocalist.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://www.pbs.org/wnet/americanmasters/lou-reed-about-lou-reed/687/"
+  },
+  {
+    "from": "Neil Young",
+    "to": "Buffalo Springfield",
+    "type": "band_member",
+    "note": "Young was a member of Buffalo Springfield.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://www.britannica.com/biography/Neil-Young"
+  },
+  {
+    "from": "Robert Plant",
+    "to": "Alison Krauss",
+    "type": "collaboration",
+    "note": "Plant and Krauss recorded and toured together, including the album Raising Sand.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://www.grammy.com/artists/robert-plant/"
+  },
+  {
+    "from": "Rakim",
+    "to": "Eric B.",
+    "type": "collaboration",
+    "note": "Rakim and DJ Eric B. formed the influential duo Eric B. & Rakim.",
+    "sourceName": "Documented artist, institutional or label reference",
+    "sourceUrl": "https://rockhall.com/inductees/eric-b-rakim/"
+  },
+  {
+    "from": "Brian Eno",
+    "to": "Roxy Music",
+    "type": "band_member",
+    "note": "Eno played synthesizer and tape treatments on Roxy Music’s first two albums.",
+    "sourceName": "EBSCO Research Starters",
+    "sourceUrl": "https://www.ebsco.com/research-starters/music/brian-eno/"
+  },
+  {
+    "from": "Brian Eno",
+    "to": "Robert Fripp",
+    "type": "collaborator",
+    "note": "Eno and Fripp developed tape-delay and ambient-oriented collaborative recordings.",
+    "sourceName": "Sound On Sound — Brian Eno",
+    "sourceUrl": "https://www.soundonsound.com/people/brian-eno"
+  },
+  {
+    "from": "Brian Eno",
+    "to": "David Byrne",
+    "type": "collaborator",
+    "note": "Eno and Byrne collaborated on My Life in the Bush of Ghosts and Talking Heads’ Remain in Light.",
+    "sourceName": "Library of Congress — David Byrne interview",
+    "sourceUrl": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/DavidByrneInterview.pdf"
+  },
+  {
+    "from": "Brian Eno",
+    "to": "Talking Heads",
+    "type": "producer",
+    "note": "Eno produced the band’s albums More Songs About Buildings and Food, Fear of Music and Remain in Light.",
+    "sourceName": "Library of Congress — Remain in Light essay",
+    "sourceUrl": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/RemainInLight.pdf"
+  },
+  {
+    "from": "PJ Harvey",
+    "to": "John Parish",
+    "type": "collaborator",
+    "note": "Parish has been a recurring collaborator across Harvey’s catalogue, including Let England Shake.",
+    "sourceName": "PJ Harvey — Official biography",
+    "sourceUrl": "https://pjharvey.net/biog/"
+  },
+  {
+    "from": "PJ Harvey",
+    "to": "Flood",
+    "type": "producer",
+    "note": "Flood worked with Harvey on Let England Shake.",
+    "sourceName": "PJ Harvey — Official biography",
+    "sourceUrl": "https://pjharvey.net/biog/"
+  },
+  {
+    "from": "PJ Harvey",
+    "to": "Mick Harvey",
+    "type": "collaborator",
+    "note": "Mick Harvey was among the long-standing collaborators on Let England Shake.",
+    "sourceName": "PJ Harvey — Official biography",
+    "sourceUrl": "https://pjharvey.net/biog/"
+  },
+  {
+    "from": "The Cure",
+    "to": "Robert Smith",
+    "type": "band_member",
+    "note": "Robert Smith is the band’s founding member, vocalist, guitarist and principal songwriter.",
+    "sourceName": "The Cure — official biography",
+    "sourceUrl": "https://www.thecure.com/bio/"
+  },
+  {
+    "from": "The Cure",
+    "to": "Simon Gallup",
+    "type": "band_member",
+    "note": "Gallup joined The Cure in 1980 and became a long-running bassist in the group.",
+    "sourceName": "The Cure — official biography",
+    "sourceUrl": "https://www.thecure.com/bio/"
+  },
+  {
+    "from": "The Cure",
+    "to": "David M. Allen",
+    "type": "producer",
+    "note": "Allen co-produced Disintegration with Robert Smith.",
+    "sourceName": "The Cure — Disintegration release details",
+    "sourceUrl": "https://www.thecure.com/release/disintegration/"
+  },
+  {
+    "from": "The Cure",
+    "to": "Fiction Records",
+    "type": "label",
+    "note": "The Cure signed to Chris Parry’s Fiction label in the late 1970s.",
+    "sourceName": "The Cure — official biography",
+    "sourceUrl": "https://www.thecure.com/bio/"
+  },
+  {
+    "from": "Cocteau Twins",
+    "to": "Elizabeth Fraser",
+    "type": "band_member",
+    "note": "Fraser was the group’s vocalist and lyricist.",
+    "sourceName": "Cocteau Twins — official profile",
+    "sourceUrl": "https://cocteautwins.com/elizabeth-fraser.html"
+  },
+  {
+    "from": "Cocteau Twins",
+    "to": "Robin Guthrie",
+    "type": "band_member",
+    "note": "Guthrie was guitarist and producer in the trio.",
+    "sourceName": "Cocteau Twins — Heaven or Las Vegas",
+    "sourceUrl": "https://cocteautwins.com/heaven-or-las-vegas.html"
+  },
+  {
+    "from": "Cocteau Twins",
+    "to": "Simon Raymonde",
+    "type": "band_member",
+    "note": "Raymonde played bass and keyboards on Heaven or Las Vegas.",
+    "sourceName": "Cocteau Twins — Heaven or Las Vegas",
+    "sourceUrl": "https://cocteautwins.com/heaven-or-las-vegas.html"
+  },
+  {
+    "from": "Cocteau Twins",
+    "to": "4AD",
+    "type": "label",
+    "note": "The band’s key releases, including Heaven or Las Vegas, were issued through 4AD.",
+    "sourceName": "Cocteau Twins — Heaven or Las Vegas",
+    "sourceUrl": "https://cocteautwins.com/heaven-or-las-vegas.html"
+  },
+  {
+    "from": "R.E.M.",
+    "to": "Peter Buck",
+    "type": "band_member",
+    "note": "Buck was the band’s guitarist and one of its founding members.",
+    "sourceName": "New Georgia Encyclopedia — R.E.M.",
+    "sourceUrl": "https://www.georgiaencyclopedia.org/articles/arts-culture/r-e-m/"
+  },
+  {
+    "from": "R.E.M.",
+    "to": "Mike Mills",
+    "type": "band_member",
+    "note": "Mills was the band’s bassist and backing vocalist from its formation.",
+    "sourceName": "New Georgia Encyclopedia — R.E.M.",
+    "sourceUrl": "https://www.georgiaencyclopedia.org/articles/arts-culture/r-e-m/"
+  },
+  {
+    "from": "R.E.M.",
+    "to": "Michael Stipe",
+    "type": "band_member",
+    "note": "Stipe was the band’s vocalist and a founding member.",
+    "sourceName": "New Georgia Encyclopedia — R.E.M.",
+    "sourceUrl": "https://www.georgiaencyclopedia.org/articles/arts-culture/r-e-m/"
+  },
+  {
+    "from": "R.E.M.",
+    "to": "Bill Berry",
+    "type": "band_member",
+    "note": "Berry was the band’s drummer and a founding member.",
+    "sourceName": "New Georgia Encyclopedia — R.E.M.",
+    "sourceUrl": "https://www.georgiaencyclopedia.org/articles/arts-culture/r-e-m/"
+  },
+  {
+    "from": "R.E.M.",
+    "to": "I.R.S. Records",
+    "type": "label",
+    "note": "R.E.M. released its early albums through I.R.S. before moving to Warner Bros.",
+    "sourceName": "New Georgia Encyclopedia — R.E.M.",
+    "sourceUrl": "https://www.georgiaencyclopedia.org/articles/arts-culture/r-e-m/"
+  },
+  {
+    "from": "David Byrne",
+    "to": "Talking Heads",
+    "type": "band_member",
+    "note": "Byrne co-founded Talking Heads and served as vocalist and guitarist.",
+    "sourceName": "Rock & Roll Hall of Fame — Talking Heads",
+    "sourceUrl": "https://rockhall.com/inductees/talking-heads/"
+  },
+  {
+    "from": "David Byrne",
+    "to": "Brian Eno",
+    "type": "collaborator",
+    "note": "Byrne and Eno collaborated on My Life in the Bush of Ghosts and Remain in Light.",
+    "sourceName": "Library of Congress — David Byrne interview",
+    "sourceUrl": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/DavidByrneInterview.pdf"
+  },
+  {
+    "from": "Björk",
+    "to": "The Sugarcubes",
+    "type": "band_member",
+    "note": "Björk was the lead singer of the Icelandic alternative band the Sugarcubes before her solo career.",
+    "sourceName": "AllMusic — Björk biography",
+    "sourceUrl": "https://www.allmusic.com/artist/bjork-mn0000769444/biography"
+  },
+  {
+    "from": "Björk",
+    "to": "Nellee Hooper",
+    "type": "producer",
+    "note": "Hooper worked with Björk on her early solo work, including Debut.",
+    "sourceName": "AllMusic — Björk biography",
+    "sourceUrl": "https://www.allmusic.com/artist/bjork-mn0000769444/biography"
+  },
+  {
+    "from": "Björk",
+    "to": "Mark Bell",
+    "type": "collaborator",
+    "note": "Bell was a major long-term collaborator in Björk’s electronic production work.",
+    "sourceName": "AllMusic — Björk biography",
+    "sourceUrl": "https://www.allmusic.com/artist/bjork-mn0000769444/biography"
+  },
+  {
+    "from": "Sonic Youth",
+    "to": "Kim Gordon",
+    "type": "band_member",
+    "note": "Gordon was a founding member, bassist and vocalist in Sonic Youth.",
+    "sourceName": "Sonic Youth — Daydream Nation credits",
+    "sourceUrl": "https://sonicyouth.bandcamp.com/album/daydream-nation"
+  },
+  {
+    "from": "Sonic Youth",
+    "to": "Thurston Moore",
+    "type": "band_member",
+    "note": "Moore was a founding member, guitarist and vocalist in Sonic Youth.",
+    "sourceName": "Sonic Youth — Daydream Nation credits",
+    "sourceUrl": "https://sonicyouth.bandcamp.com/album/daydream-nation"
+  },
+  {
+    "from": "Sonic Youth",
+    "to": "Lee Ranaldo",
+    "type": "band_member",
+    "note": "Ranaldo was a guitarist and vocalist in Sonic Youth.",
+    "sourceName": "Sonic Youth — Daydream Nation credits",
+    "sourceUrl": "https://sonicyouth.bandcamp.com/album/daydream-nation"
+  },
+  {
+    "from": "Sonic Youth",
+    "to": "Steve Shelley",
+    "type": "band_member",
+    "note": "Shelley played drums on Daydream Nation and became the band’s long-running drummer.",
+    "sourceName": "Sonic Youth — Daydream Nation credits",
+    "sourceUrl": "https://sonicyouth.bandcamp.com/album/daydream-nation"
+  },
+  {
+    "from": "Sonic Youth",
+    "to": "Nicholas Sansano",
+    "type": "producer",
+    "note": "Sansano co-produced and engineered Daydream Nation.",
+    "sourceName": "Sonic Youth — Daydream Nation credits",
+    "sourceUrl": "https://sonicyouth.bandcamp.com/album/daydream-nation"
+  },
+  {
+    "from": "Sonic Youth",
+    "to": "Enigma Records",
+    "type": "label",
+    "note": "Daydream Nation was released on Enigma before the band signed with Geffen.",
+    "sourceName": "Sonic Youth — Daydream Nation archive",
+    "sourceUrl": "https://sonicyouth.bandcamp.com/album/daydream-nation"
+  },
+  {
+    "from": "Kate Bush",
+    "to": "Peter Gabriel",
+    "type": "collaboration",
+    "note": "Bush and Gabriel recorded the duet “Don’t Give Up,” linking two major British art-pop artists through a documented studio collaboration.",
+    "sourceName": "Rock & Roll Hall of Fame — Kate Bush",
+    "sourceUrl": "https://rockhall.com/inductees/kate-bush/"
+  },
+  {
+    "from": "Depeche Mode",
+    "to": "Vince Clarke",
+    "type": "membership",
+    "note": "Clarke was a founding member and songwriter on the group’s early synth-pop recordings before leaving in 1981.",
+    "sourceName": "Official Charts — Depeche Mode",
+    "sourceUrl": "https://www.officialcharts.com/artist/20192/depeche-mode/"
+  },
+  {
+    "from": "Fela Kuti",
+    "to": "Tony Allen",
+    "type": "collaboration",
+    "note": "Tony Allen’s drumming and musical direction were central to the development of Fela’s Afrobeat ensemble sound.",
+    "sourceName": "Trinity Laban — Fela Kuti history",
+    "sourceUrl": "https://www.trinitylaban.ac.uk/about-us/our-history/fela-kuti/"
+  },
+  {
+    "from": "Lauryn Hill",
+    "to": "Fugees",
+    "type": "membership",
+    "note": "Hill was a founding member of the Fugees and contributed as rapper, singer and songwriter to The Score.",
+    "sourceName": "Academy of Achievement — Lauryn Hill",
+    "sourceUrl": "https://achievement.org/achiever/lauryn-hill/"
+  },
+  {
+    "from": "New Order",
+    "to": "Joy Division",
+    "type": "membership",
+    "note": "New Order formed from the remaining members of Joy Division, with Gillian Gilbert joining the lineup.",
+    "sourceName": "Universal Music Publishing — New Order biography",
+    "sourceUrl": "https://www.umusicpub.com/uk/artists/new-order"
+  },
+  {
+    "from": "New Order",
+    "to": "Factory Records",
+    "type": "label_association",
+    "note": "New Order was a flagship band for Manchester-based Factory Records during its classic period.",
+    "sourceName": "Factory Records archive — New Order",
+    "sourceUrl": "https://www.factoryrecords.org/new-order.php"
+  },
+  {
+    "from": "Nick Cave and the Bad Seeds",
+    "to": "The Birthday Party",
+    "type": "membership",
+    "note": "The Bad Seeds formed after the conclusion of the Birthday Party, with Nick Cave and Mick Harvey continuing their creative partnership.",
+    "sourceName": "Western Australian Museum — Nick Cave history",
+    "sourceUrl": "https://museum.wa.gov.au/whats-on/nick-cave/history/index.html"
+  },
+  {
+    "from": "Nick Cave and the Bad Seeds",
+    "to": "Warren Ellis",
+    "type": "collaboration",
+    "note": "Warren Ellis became a key multi-instrumental collaborator whose violin, loops and textural arrangements shaped later Bad Seeds recordings.",
+    "sourceName": "Western Australian Museum — Nick Cave history",
+    "sourceUrl": "https://museum.wa.gov.au/whats-on/nick-cave/history/index.html"
+  },
+  {
+    "from": "Greenwich Village folk revival",
+    "to": "Bob Dylan",
+    "type": "scene",
+    "note": "Dylan emerged as a songwriter and performer within the early-1960s Greenwich Village folk revival.",
+    "sourceName": "Oxford Bibliographies — Bob Dylan",
+    "sourceUrl": "https://academic.oup.com/reference/62335/reference-article-abstract/554028428"
+  },
+  {
+    "from": "Stanley Donwood",
+    "to": "Radiohead",
+    "type": "collaboration",
+    "note": "Stanley Donwood and Thom Yorke developed a long-running visual collaboration around Radiohead releases.",
+    "sourceName": "Ashmolean Museum — Donwood, Yorke & Radiohead",
+    "sourceUrl": "https://ashmolean.web.ox.ac.uk/node/4594826"
+  },
+  {
+    "from": "Robert Kirby",
+    "to": "Nick Drake",
+    "type": "collaboration",
+    "note": "Robert Kirby arranged strings for key recordings on Five Leaves Left and Bryter Layter.",
+    "sourceName": "Encyclopaedia Britannica — Nick Drake",
+    "sourceUrl": "https://www.britannica.com/biography/Nick-Drake"
+  },
+  {
+    "from": "Jimmy Jam and Terry Lewis",
+    "to": "Janet Jackson",
+    "type": "collaboration",
+    "note": "The production partnership with Jimmy Jam and Terry Lewis shaped the sound and direction of Control and Rhythm Nation 1814.",
+    "sourceName": "EBSCO Research Starters — Janet Jackson",
+    "sourceUrl": "https://www.ebsco.com/research-starters/biography/janet-jackson/"
+  },
+  {
+    "from": "A.B. Quintanilla",
+    "to": "Selena",
+    "type": "collaboration",
+    "note": "A.B. Quintanilla was a central songwriter and producer in Selena y Los Dinos and Selena’s recording career.",
+    "sourceName": "Texas State Historical Association — Selena",
+    "sourceUrl": "https://www.tshaonline.org/handbook/entries/quintanilla-perez-selena-selena"
+  },
+  {
+    "from": "South Texas Tejano scene",
+    "to": "Selena",
+    "type": "scene",
+    "note": "Selena developed within the Tejano performance circuit of South Texas, including Corpus Christi venues and regional dance audiences.",
+    "sourceName": "Texas State Historical Association — Selena",
+    "sourceUrl": "https://www.tshaonline.org/handbook/entries/quintanilla-perez-selena-selena"
+  },
+  {
+    "from": "Miller Williams",
+    "to": "Lucinda Williams",
+    "type": "family",
+    "note": "Poet Miller Williams was Lucinda Williams’s father; her upbringing among writers is relevant context for her literary songwriting.",
+    "sourceName": "Encyclopedia of Arkansas — Lucinda Williams",
+    "sourceUrl": "https://encyclopediaofarkansas.net/entries/lucinda-williams-3012/"
+  },
+  {
+    "from": "Alt-country movement",
+    "to": "Lucinda Williams",
+    "type": "scene",
+    "note": "Williams is frequently discussed as a leading figure in the alt-country movement, though her music also draws deeply on blues, folk and rock.",
+    "sourceName": "Encyclopedia of Arkansas — Lucinda Williams",
+    "sourceUrl": "https://encyclopediaofarkansas.net/entries/lucinda-williams-3012/"
+  },
+  {
+    "from": "New Wave of British Heavy Metal",
+    "to": "Iron Maiden",
+    "type": "scene",
+    "note": "Iron Maiden emerged from the New Wave of British Heavy Metal and helped define its international reach.",
+    "sourceName": "Iron Maiden official band history",
+    "sourceUrl": "https://www.ironmaiden.com/the-band/"
+  },
+  {
+    "from": "Bruce Dickinson",
+    "to": "Iron Maiden",
+    "type": "member",
+    "note": "Dickinson joined as lead vocalist for The Number of the Beast, marking a major change in the band’s vocal identity.",
+    "sourceName": "Iron Maiden official band history",
+    "sourceUrl": "https://www.ironmaiden.com/the-band/"
+  },
+  {
+    "from": "The Bomb Squad",
+    "to": "Public Enemy",
+    "type": "producer",
+    "note": "The Bomb Squad’s sample-collage production is central to Public Enemy’s defining late-1980s sound.",
+    "sourceName": "Public Enemy official legacy",
+    "sourceUrl": "https://www.publicenemy.com/legacy"
+  },
+  {
+    "from": "Flavor Flav",
+    "to": "Public Enemy",
+    "type": "member",
+    "note": "Flavor Flav’s contrasting vocal and performance role is a defining part of Public Enemy’s group identity.",
+    "sourceName": "Public Enemy official legacy",
+    "sourceUrl": "https://www.publicenemy.com/legacy"
+  },
+  {
+    "from": "Minneapolis sound",
+    "to": "Prince",
+    "type": "scene",
+    "note": "Prince’s work helped establish the Minneapolis sound, a hybrid of funk, R&B, synth-pop and rock.",
+    "sourceName": "Rock Hall Library — Prince",
+    "sourceUrl": "https://library.rockhall.com/prince"
+  },
+  {
+    "from": "The Revolution",
+    "to": "Prince",
+    "type": "member",
+    "note": "The Revolution became a major collaborative band context for Prince’s mid-1980s recordings and performances.",
+    "sourceName": "Rock & Roll Hall of Fame — Prince",
+    "sourceUrl": "https://rockhall.com/inductees/prince/"
+  },
+  {
+    "from": "William Orbit",
+    "to": "Madonna",
+    "type": "producer",
+    "note": "Orbit’s production work is central to the electronic atmosphere and sonic direction of Ray of Light.",
+    "sourceName": "Rock & Roll Hall of Fame — Madonna",
+    "sourceUrl": "https://rockhall.com/inductees/madonna/"
+  },
+  {
+    "from": "Gordon Raphael",
+    "to": "The Strokes",
+    "type": "producer",
+    "note": "Raphael produced Is This It, shaping the debut’s concise and immediate recorded sound.",
+    "sourceName": "GRAMMY — Is This It at 20",
+    "sourceUrl": "https://www.grammy.com/news/the-strokes-20th-anniversary-is-this-it-album-roundtable/"
+  },
+  {
+    "from": "French house",
+    "to": "Daft Punk",
+    "type": "scene",
+    "note": "Daft Punk became one of the best-known acts associated with the international visibility of French house.",
+    "sourceName": "Daft Punk official — Homework",
+    "sourceUrl": "https://www.daftpunk.com/homework/"
+  },
+  {
+    "from": "Nile Rodgers",
+    "to": "Daft Punk",
+    "type": "collaboration",
+    "note": "Rodgers contributed guitar to Random Access Memories, connecting the album to disco and funk performance traditions.",
+    "sourceName": "Daft Punk official — Random Access Memories",
+    "sourceUrl": "https://www.daftpunk.com/randomaccessmemories/"
+  },
+  {
+    "from": "Giorgio Moroder",
+    "to": "Daft Punk",
+    "type": "collaboration",
+    "note": "Moroder appears on Random Access Memories in a collaboration that explicitly reflects on electronic dance music history.",
+    "sourceName": "Daft Punk official — Random Access Memories",
+    "sourceUrl": "https://www.daftpunk.com/randomaccessmemories/"
+  },
+  {
+    "from": "Butch Vig",
+    "to": "The Smashing Pumpkins",
+    "type": "producer",
+    "note": "Vig produced Gish and Siamese Dream, helping shape the early band’s layered guitar sound.",
+    "sourceName": "Napalm Records — band biography",
+    "sourceUrl": "https://label.napalmrecords.com/the-smashing-pumpkins/"
+  },
+  {
+    "from": "Bon Scott",
+    "to": "AC/DC",
+    "type": "member",
+    "note": "Bon Scott was the band’s lead vocalist during its formative Australian and international breakthrough period, through Highway to Hell.",
+    "sourceName": "Official Charts — AC/DC biography",
+    "sourceUrl": "https://www.officialcharts.com/artist/16970/ac-dc/"
+  },
+  {
+    "from": "Black Sabbath",
+    "to": "Metallica",
+    "type": "influence",
+    "note": "Metallica have identified Black Sabbath among the formative influences behind their heavy-metal approach.",
+    "sourceName": "Rock & Roll Hall of Fame — Metallica",
+    "sourceUrl": "https://rockhall.com/inductees/metallica/"
+  },
+  {
+    "from": "Black Sabbath",
+    "to": "Van Halen",
+    "type": "influence",
+    "note": "Black Sabbath’s heavy-rock and metal vocabulary forms part of the earlier tradition from which later hard-rock and metal bands developed; this is a broad historical influence link, not a claim of direct collaboration.",
+    "sourceName": "Rock & Roll Hall of Fame — Black Sabbath",
+    "sourceUrl": "https://rockhall.com/inductees/black-sabbath/"
+  },
+  {
+    "from": "Dr. Dre",
+    "to": "Snoop Dogg",
+    "type": "collaboration",
+    "note": "Dre featured Snoop prominently on The Chronic, helping introduce him to a broad audience; Dre also produced Snoop’s debut Doggystyle.",
+    "sourceName": "GRAMMY — Dr. Dre’s The Chronic",
+    "sourceUrl": "https://www.grammy.com/news/dr-dres-chronic-record/"
+  },
+  {
+    "from": "Dr. Dre",
+    "to": "N.W.A",
+    "type": "band_member",
+    "note": "Dr. Dre was a member of N.W.A. before beginning his solo and Death Row-era production career.",
+    "sourceName": "Library of Congress — The Chronic essay",
+    "sourceUrl": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/the-chronic.pdf"
+  },
+  {
+    "from": "The Prodigy",
+    "to": "The Chemical Brothers",
+    "type": "influence",
+    "note": "Both acts helped define 1990s British electronic crossover; this edge records a shared scene and stylistic lineage rather than asserting a specific direct influence.",
+    "sourceName": "AllMusic — The Prodigy biography",
+    "sourceUrl": "https://www.allmusic.com/artist/the-prodigy-mn0000492162"
+  },
+  {
+    "from": "Moby",
+    "to": "The Prodigy",
+    "type": "scene",
+    "note": "Both artists moved from early-1990s rave and electronic dance networks toward wider album and mainstream audiences, though from different scenes and production approaches.",
+    "sourceName": "GRAMMY — Moby and Play",
+    "sourceUrl": "https://www.grammy.com/news/trouble-so-hard-moby-his-new-memoir-20th-anniversary-play/"
+  },
+  {
+    "from": "George Michael",
+    "to": "Wham!",
+    "type": "band_member",
+    "note": "George Michael co-founded and performed in Wham! with Andrew Ridgeley before establishing his solo career.",
+    "sourceName": "Sony Music UK — George Michael",
+    "sourceUrl": "https://www.sonymusic.co.uk/artist/george-michael/"
+  },
+  {
+    "from": "Van Halen",
+    "to": "Michael Jackson",
+    "type": "collaboration",
+    "note": "Eddie Van Halen performed the guitar solo on Michael Jackson’s “Beat It,” a documented cross-genre studio collaboration.",
+    "sourceName": "Marshall — Eddie Van Halen guitar history",
+    "sourceUrl": "https://www.marshall.com/us/en/backstage/guitar-heroes/eddie-van-halen"
+  },
+  {
+    "from": "The Velvet Underground",
+    "to": "The Doors",
+    "type": "scene",
+    "note": "Both groups emerged from mid-1960s American countercultural music environments; this is a contextual parallel, not a claim of direct influence.",
+    "sourceName": "Rock & Roll Hall of Fame — The Velvet Underground",
+    "sourceUrl": "https://rockhall.com/inductees/velvet-underground/"
+  },
+  {
+    "from": "The Velvet Underground",
+    "to": "Television",
+    "type": "scene",
+    "note": "The Velvet Underground’s New York art-rock and experimental legacy forms part of the context for later New York guitar groups; this is a broad lineage rather than a documented one-way influence claim.",
+    "sourceName": "Rock & Roll Hall of Fame — The Velvet Underground",
+    "sourceUrl": "https://rockhall.com/inductees/velvet-underground/"
+  },
+  {
+    "from": "The Velvet Underground",
+    "to": "The Smiths",
+    "type": "scene",
+    "note": "The Velvet Underground are identified in the broader post-punk and alternative lineage that informed later guitar-based independent music.",
+    "sourceName": "Rock & Roll Hall of Fame — The Velvet Underground",
+    "sourceUrl": "https://rockhall.com/inductees/velvet-underground/"
+  },
+  {
+    "from": "The Byrds",
+    "to": "Grateful Dead",
+    "type": "scene",
+    "note": "Both groups were important California bands whose music connected folk and rock traditions in the 1960s and early 1970s.",
+    "sourceName": "Rock & Roll Hall of Fame — Grateful Dead",
+    "sourceUrl": "https://rockhall.com/inductees/grateful-dead/"
+  },
+  {
+    "from": "The Byrds",
+    "to": "Creedence Clearwater Revival",
+    "type": "scene",
+    "note": "Both bands developed distinctive forms of American roots-oriented rock during the late 1960s, though from different regional and musical contexts.",
+    "sourceName": "Rock & Roll Hall of Fame — Creedence Clearwater Revival",
+    "sourceUrl": "https://rockhall.com/inductees/creedence-clearwater-revival/"
+  },
+  {
+    "from": "Ramones",
+    "to": "The Clash",
+    "type": "movement",
+    "note": "Both groups were central to the emergence and international development of punk, with different approaches to musical range and political subject matter.",
+    "sourceName": "Rock & Roll Hall of Fame — Ramones",
+    "sourceUrl": "https://rockhall.com/inductees/ramones/"
+  },
+  {
+    "from": "Television",
+    "to": "The Ramones",
+    "type": "scene",
+    "note": "Television and the Ramones were part of the New York underground network around CBGB in the 1970s.",
+    "sourceName": "AllMusic — Television biography",
+    "sourceUrl": "https://www.allmusic.com/artist/television-mn0000019701/biography"
+  },
+  {
+    "from": "Joy Division",
+    "to": "New Order",
+    "type": "member-transition",
+    "note": "Following Joy Division’s end in 1980, surviving members continued as New Order, developing a new electronic and dance-oriented direction.",
+    "sourceName": "Rock & Roll Hall of Fame — Joy Division / New Order",
+    "sourceUrl": "https://rockhall.com/inductees/joy-division-new-order/"
+  },
+  {
+    "from": "Joy Division",
+    "to": "The Smiths",
+    "type": "scene",
+    "note": "Both groups are central to the history of Manchester music, representing different phases and approaches within the city’s post-punk and independent scenes.",
+    "sourceName": "Rock & Roll Hall of Fame — Joy Division / New Order",
+    "sourceUrl": "https://rockhall.com/inductees/joy-division-new-order/"
+  },
+  {
+    "from": "Roxy Music",
+    "to": "Yellow Magic Orchestra",
+    "type": "scene",
+    "note": "Both groups helped expand electronic and art-pop possibilities; this edge denotes a shared historical field, not a documented direct influence.",
+    "sourceName": "Los Angeles Philharmonic — Yellow Magic Orchestra",
+    "sourceUrl": "https://www.laphil.com/people/yellow-magic-orchestra"
+  },
+  {
+    "from": "Yellow Magic Orchestra",
+    "to": "Kraftwerk",
+    "type": "influence",
+    "note": "The Los Angeles Philharmonic identifies Kraftwerk among YMO’s influences.",
+    "sourceName": "Los Angeles Philharmonic — Yellow Magic Orchestra",
+    "sourceUrl": "https://www.laphil.com/people/yellow-magic-orchestra"
+  },
+  {
+    "from": "Os Mutantes",
+    "to": "The Velvet Underground",
+    "type": "scene",
+    "note": "Both groups combined rock songwriting with experimental studio ideas in distinct local art and countercultural contexts.",
+    "sourceName": "Luaka Bop — Os Mutantes",
+    "sourceUrl": "https://www.luakabop.com/artists/os-mutantes"
+  },
+  {
+    "from": "Serge Gainsbourg",
+    "to": "Os Mutantes",
+    "type": "scene",
+    "note": "Both artists used studio experimentation and stylistic mixture to expand popular music, though in separate national scenes and traditions.",
+    "sourceName": "Universal Music France — Serge Gainsbourg",
+    "sourceUrl": "https://www.universalmusic.fr/artistes/20000103696"
+  },
+  {
+    "from": "The Doors",
+    "to": "The Grateful Dead",
+    "type": "scene",
+    "note": "Both groups emerged from the late-1960s American counterculture but developed distinct approaches to psychedelic rock and live performance.",
+    "sourceName": "Rock & Roll Hall of Fame — The Doors",
+    "sourceUrl": "https://rockhall.com/inductees/doors/"
+  },
+  {
+    "from": "The Byrds",
+    "to": "Roxy Music",
+    "type": "scene",
+    "note": "The Byrds’ folk-rock and country-rock innovations belong to the broader lineage of guitar-based pop later reinterpreted by art-rock groups; this is a contextual lineage, not a direct influence claim.",
+    "sourceName": "Rock & Roll Hall of Fame — The Byrds",
+    "sourceUrl": "https://rockhall.com/inductees/byrds/"
+  },
+  {
+    "from": "Dinosaur Jr.",
+    "to": "Sonic Youth",
+    "type": "scene",
+    "note": "Dinosaur Jr. developed in the same American underground network as Sonic Youth; Sonic Youth’s touring support helped expose the younger band to a wider audience.",
+    "sourceName": "The Music Museum of New England — Dinosaur Jr.",
+    "sourceUrl": "https://www.mmone.org/dinosaur-jr/"
+  },
+  {
+    "from": "Dinosaur Jr.",
+    "to": "Pixies",
+    "type": "scene",
+    "note": "Both bands helped shape late-1980s American alternative guitar music through contrasting combinations of melody, noise and dynamic contrast. This is a scene relationship, not a claim of direct influence.",
+    "sourceName": "AllMusic — Dinosaur Jr. biography",
+    "sourceUrl": "https://www.allmusic.com/artist/dinosaur-jr-mn0000219483/biography"
+  },
+  {
+    "from": "The Replacements",
+    "to": "Hüsker Dü",
+    "type": "scene",
+    "note": "The two groups were central to the Twin Cities underground and developed alongside one another through local venues, independent labels and touring.",
+    "sourceName": "Minnesota Historical Society — The Replacements",
+    "sourceUrl": "https://www.mnhs.org/mnopedia/search/index/group/replacements-band"
+  },
+  {
+    "from": "Pavement",
+    "to": "The Replacements",
+    "type": "influence",
+    "note": "Pavement’s independent-rock lineage follows the earlier American underground model exemplified by the Replacements; this is a broad stylistic lineage rather than a documented direct influence claim.",
+    "sourceName": "Domino — Pavement biography",
+    "sourceUrl": "https://www.dominomusic.com/artists/pavement"
+  },
+  {
+    "from": "Swans",
+    "to": "Sonic Youth",
+    "type": "scene",
+    "note": "Both groups emerged from New York’s early-1980s experimental and no-wave environment, sharing an interest in dense textures and unconventional performance.",
+    "sourceName": "Young God Records — Swans history",
+    "sourceUrl": "https://younggodrecords.com/blogs/press/14183221-swans-michael-gira-is-searching-for-god-wondering-sound-interview"
+  },
+  {
+    "from": "Swans",
+    "to": "Jarboe",
+    "type": "collaboration",
+    "note": "Jarboe became a major long-term contributor to Swans from 1986, broadening its vocal, melodic and arrangement possibilities.",
+    "sourceName": "Young God Records — Swans official history",
+    "sourceUrl": "https://younggodrecords.com/pages/swans"
+  },
+  {
+    "from": "Scott Walker",
+    "to": "Jacques Brel",
+    "type": "influence",
+    "note": "Walker recorded several Brel compositions during his early solo period, making Brel a documented part of his artistic development.",
+    "sourceName": "Scott Walker Music — official archive",
+    "sourceUrl": "https://www.scottwalkermusic.com/"
+  },
+  {
+    "from": "Boards of Canada",
+    "to": "Aphex Twin",
+    "type": "scene",
+    "note": "Both artists are central reference points in the 1990s Warp-associated electronic landscape; this edge indicates shared label-era context rather than a one-way influence.",
+    "sourceName": "Resident Advisor — Boards of Canada",
+    "sourceUrl": "https://ra.co/dj/boardsofcanada"
+  },
+  {
+    "from": "Squarepusher",
+    "to": "Warp Records",
+    "type": "label_association",
+    "note": "Squarepusher’s long-running association with Warp Records helped place his work within the label’s influential experimental electronic catalog.",
+    "sourceName": "Warp Publishing — Squarepusher",
+    "sourceUrl": "https://warppublishing.net/artists/squarepusher/"
+  },
+  {
+    "from": "Oneohtrix Point Never",
+    "to": "Warp Records",
+    "type": "label_association",
+    "note": "Lopatin’s releases for Warp connect his experimental electronic work with the label’s wider contemporary catalog.",
+    "sourceName": "Universal Music Publishing — Oneohtrix Point Never",
+    "sourceUrl": "https://www.umusicpub.com/uk/artists/oneohtrix-point-never"
+  },
+  {
+    "from": "Al Green",
+    "to": "Willie Mitchell",
+    "type": "producer",
+    "note": "Willie Mitchell produced and helped shape Green’s classic Hi Records sound, working closely with the Hi Rhythm Section.",
+    "sourceName": "Rock & Roll Hall of Fame — Al Green",
+    "sourceUrl": "https://rockhall.com/inductees/al-green/"
+  },
+  {
+    "from": "Isaac Hayes",
+    "to": "David Porter",
+    "type": "collaboration",
+    "note": "Hayes and Porter formed a major Stax songwriting partnership, writing songs for Sam & Dave and other label artists.",
+    "sourceName": "Songwriters Hall of Fame — Isaac Hayes",
+    "sourceUrl": "https://www.songhall.org/profiles/isaac-hayes"
+  },
+  {
+    "from": "Minnie Riperton",
+    "to": "Rotary Connection",
+    "type": "band_member",
+    "note": "Riperton was the lead vocalist of the experimental soul group Rotary Connection from 1967 to 1971.",
+    "sourceName": "Wise Music Creative — Minnie Riperton",
+    "sourceUrl": "https://wisemusiccreative.com/us/writers/minnie-riperton/"
+  },
+  {
+    "from": "Judas Priest",
+    "to": "Black Sabbath",
+    "type": "scene",
+    "note": "Both groups emerged from the Birmingham heavy-rock environment and helped establish British heavy metal, though their musical approaches differ.",
+    "sourceName": "TIDAL — Judas Priest biography",
+    "sourceUrl": "https://tidal.com/artist/judas-priest/701"
+  },
+  {
+    "from": "Slayer",
+    "to": "Metallica",
+    "type": "scene",
+    "note": "Slayer and Metallica were central bands in the American thrash-metal movement; the relationship records shared scene context, not a claim that one created the other.",
+    "sourceName": "AllMusic — Slayer biography",
+    "sourceUrl": "https://www.allmusic.com/artist/p5453/biography"
+  },
+  {
+    "from": "Motörhead",
+    "to": "Hawkwind",
+    "type": "band_member",
+    "note": "Lemmy Kilmister was a member of Hawkwind before forming Motörhead, carrying forward a love of volume and force while moving toward a more direct power-trio format.",
+    "sourceName": "AllMusic — Motörhead biography",
+    "sourceUrl": "https://www.allmusic.com/artist/mot%C3%B6rhead-mn0000501407"
+  },
+  {
+    "from": "Motörhead",
+    "to": "Girlschool",
+    "type": "collaboration",
+    "note": "Motörhead and Girlschool recorded together as Headgirl, linking two important British hard-rock and metal acts.",
+    "sourceName": "AllMusic — Motörhead biography",
+    "sourceUrl": "https://www.allmusic.com/artist/mot%C3%B6rhead-mn0000501407"
+  },
+  {
+    "from": "Hüsker Dü",
+    "to": "The Replacements",
+    "type": "scene",
+    "note": "The two bands shared the Twin Cities punk and alternative ecosystem and helped make Minneapolis a major center of American independent rock.",
+    "sourceName": "Minnesota Historical Society — Hüsker Dü",
+    "sourceUrl": "https://www.mnhs.org/mnopedia/search/index/group/h-sker-d"
+  },
+  {
+    "from": "My Bloody Valentine",
+    "to": "Slowdive",
+    "type": "scene",
+    "note": "Both groups were central to the British shoegaze movement, developing different approaches to layered guitar, blended vocals and studio texture.",
+    "sourceName": "Dead Oceans — Slowdive",
+    "sourceUrl": "https://deadoceans.com/artists/slowdive/"
+  },
+  {
+    "from": "Wire",
+    "to": "Roxy Music",
+    "type": "scene",
+    "note": "Wire’s official history places the group within a broader British art-school lineage that also includes Roxy Music; this is contextual rather than a direct collaboration claim.",
+    "sourceName": "Pinkflag — Wire official history",
+    "sourceUrl": "https://www.pinkflag.com/us.php"
+  },
+  {
+    "from": "Can",
+    "to": "Neu!",
+    "type": "scene",
+    "note": "Can and Neu! emerged from the interconnected West German experimental music environment, but developed distinct approaches to rhythm, improvisation and studio construction.",
+    "sourceName": "AllMusic — Can biography",
+    "sourceUrl": "https://www.allmusic.com/artist/can-mn0000645612/biography"
+  },
+  {
+    "from": "Can",
+    "to": "Faust",
+    "type": "scene",
+    "note": "Can and Faust were part of the broader West German experimental-rock landscape; this records shared historical context rather than direct collaboration.",
+    "sourceName": "Faust official site — band history",
+    "sourceUrl": "https://www.faust.com/music/rock/faust-band/"
+  },
+  {
+    "from": "Neu!",
+    "to": "Kraftwerk",
+    "type": "band_member",
+    "note": "Michael Rother and Klaus Dinger were involved in early Kraftwerk lineups before forming Neu! together.",
+    "sourceName": "AllMusic — Neu! biography",
+    "sourceUrl": "https://www.allmusic.com/artist/mn0000387815/biography"
+  },
+  {
+    "from": "Neu!",
+    "to": "David Bowie",
+    "type": "influence",
+    "note": "Neu! became a documented reference point for later artists including David Bowie, reflecting its wider influence on art rock and electronic music.",
+    "sourceName": "AllMusic — Neu! biography",
+    "sourceUrl": "https://www.allmusic.com/artist/mn0000387815/biography"
+  },
+  {
+    "from": "Neu!",
+    "to": "Sonic Youth",
+    "type": "influence",
+    "note": "Neu! is identified as an influence on Sonic Youth and other later experimental rock artists.",
+    "sourceName": "AllMusic — Neu! biography",
+    "sourceUrl": "https://www.allmusic.com/artist/mn0000387815/biography"
+  },
+  {
+    "from": "Tangerine Dream",
+    "to": "Kraftwerk",
+    "type": "scene",
+    "note": "Both groups helped establish distinct forms of German electronic music in the 1970s, with different approaches to sequencing, rhythm and long-form composition.",
+    "sourceName": "Tangerine Dream official biography",
+    "sourceUrl": "https://www.tangerinedreammusic.com/en/biography/"
+  },
+  {
+    "from": "The Fall",
+    "to": "Joy Division",
+    "type": "scene",
+    "note": "The Fall and Joy Division emerged from the Manchester post-punk environment, developing different but historically connected approaches to rhythm, guitar and vocal delivery.",
+    "sourceName": "AllMusic — The Fall biography",
+    "sourceUrl": "https://www.allmusic.com/artist/the-fall-mn0000051376/biography"
+  },
+  {
+    "from": "Gang of Four",
+    "to": "The Clash",
+    "type": "scene",
+    "note": "Both groups emerged from the British punk era and developed politically engaged approaches, though Gang of Four pursued a more angular and funk-influenced post-punk sound.",
+    "sourceName": "Gang of Four biography",
+    "sourceUrl": "https://www.musicglue.com/gang-of-four/bio"
+  },
+  {
+    "from": "Gang of Four",
+    "to": "Talking Heads",
+    "type": "scene",
+    "note": "Both groups explored the intersection of art-rock ideas, dance rhythms and post-punk song structures; this is contextual rather than a direct influence claim.",
+    "sourceName": "AllMusic — Gang of Four biography",
+    "sourceUrl": "https://www.allmusic.com/artist/gang-of-four-mn0000197475/biography"
+  },
+  {
+    "from": "Siouxsie and the Banshees",
+    "to": "The Cure",
+    "type": "scene",
+    "note": "The Banshees and The Cure were central to British post-punk and the emergence of gothic and alternative music, with overlapping audiences and historical contexts.",
+    "sourceName": "Cambridge University Press — Siouxsie and the Banshees",
+    "sourceUrl": "https://www.cambridge.org/core/books/abs/art-of-darkness/spellbound/E88A1CAA64CDF97BA4955EFF8F399539"
+  },
+  {
+    "from": "Bauhaus",
+    "to": "The Cure",
+    "type": "scene",
+    "note": "Bauhaus and The Cure helped shape atmospheric and gothic strands of British post-punk, developing distinct approaches to guitar texture and vocal performance.",
+    "sourceName": "Stones Throw Records — Bauhaus history",
+    "sourceUrl": "https://www.stonesthrow.com/artist/bauhaus/"
+  },
+  {
+    "from": "Bauhaus",
+    "to": "Siouxsie and the Banshees",
+    "type": "scene",
+    "note": "Both groups emerged from British post-punk and helped establish musical and visual vocabulary associated with gothic rock.",
+    "sourceName": "Cambridge University Press — post-punk and goth history",
+    "sourceUrl": "https://www.cambridge.org/core/books/abs/art-of-darkness/spellbound/E88A1CAA64CDF97BA4955EFF8F399539"
+  },
+  {
+    "from": "Echo & the Bunnymen",
+    "to": "The Teardrop Explodes",
+    "type": "scene",
+    "note": "Both groups emerged from Liverpool’s late-1970s post-punk scene and shared members of the local musical network around the Crucial Three.",
+    "sourceName": "London Records — Echo & the Bunnymen biography",
+    "sourceUrl": "https://londonrecords.co.uk/artists/echo-the-bunnymen/"
+  },
+  {
+    "from": "Parliament",
+    "to": "Funkadelic",
+    "type": "scene",
+    "note": "Parliament and Funkadelic were interconnected recording identities under George Clinton, sharing musicians and a broader P-Funk creative enterprise.",
+    "sourceName": "George Clinton official biography",
+    "sourceUrl": "https://georgeclinton.com/bio/"
+  },
+  {
+    "from": "Parliament",
+    "to": "Sly and the Family Stone",
+    "type": "influence",
+    "note": "George Clinton’s official biography identifies Sly Stone as a major influence on the development of the Parliament-Funkadelic sound.",
+    "sourceName": "George Clinton official biography",
+    "sourceUrl": "https://georgeclinton.com/bio/"
+  },
+  {
+    "from": "Parliament",
+    "to": "Dr. Dre",
+    "type": "influence",
+    "note": "Parliament-Funkadelic recordings became a major source for hip-hop sampling, including the G-funk production lineage associated with Dr. Dre.",
+    "sourceName": "North Carolina Department of Natural and Cultural Resources — George Clinton",
+    "sourceUrl": "https://www.dncr.nc.gov/node/3237"
+  },
+  {
+    "from": "Donny Hathaway",
+    "to": "Roberta Flack",
+    "type": "collaboration",
+    "note": "Hathaway and Flack recorded and performed together, producing a major body of duet work and a live album that documents their musical partnership.",
+    "sourceName": "AllMusic — Donny Hathaway biography",
+    "sourceUrl": "https://www.allmusic.com/artist/donny-hathaway-mn0000174506/biography"
+  },
+  {
+    "from": "Megadeth",
+    "to": "Metallica",
+    "type": "band_member",
+    "note": "Dave Mustaine was a member of Metallica before forming Megadeth in 1983.",
+    "sourceName": "Megadeth official timeline",
+    "sourceUrl": "https://www.megadeth.com/pages/timeline"
+  },
+  {
+    "from": "Megadeth",
+    "to": "Slayer",
+    "type": "scene",
+    "note": "Megadeth and Slayer were leading groups in the American thrash-metal scene and toured together as part of the Clash of the Titans bill.",
+    "sourceName": "Megadeth official timeline",
+    "sourceUrl": "https://www.megadeth.com/pages/timeline"
+  },
+  {
+    "from": "Anthrax",
+    "to": "Metallica",
+    "type": "scene",
+    "note": "Anthrax and Metallica were among the leading American thrash-metal groups and shared major tours and genre history.",
+    "sourceName": "Anthrax official 40th anniversary history",
+    "sourceUrl": "https://www.anthrax.com/news/40th-anniversary-celebrations"
+  },
+  {
+    "from": "Anthrax",
+    "to": "Slayer",
+    "type": "scene",
+    "note": "Anthrax and Slayer were part of the core American thrash-metal movement alongside Metallica and Megadeth.",
+    "sourceName": "Anthrax official 40th anniversary history",
+    "sourceUrl": "https://www.anthrax.com/news/40th-anniversary-celebrations"
+  },
+  {
+    "from": "Anthrax",
+    "to": "Megadeth",
+    "type": "scene",
+    "note": "Anthrax and Megadeth were recognized as leading American thrash-metal bands, sharing touring and genre history.",
+    "sourceName": "Anthrax official 40th anniversary history",
+    "sourceUrl": "https://www.anthrax.com/news/40th-anniversary-celebrations"
+  },
+  {
+    "from": "Haruomi Hosono",
+    "to": "Yellow Magic Orchestra",
+    "type": "member",
+    "note": "Hosono co-founded Yellow Magic Orchestra with Ryuichi Sakamoto and Yukihiro Takahashi.",
+    "sourceName": "Nippon.com — Hosono Haruomi",
+    "sourceUrl": "https://www.nippon.com/en/japan-topics/c03712/"
+  },
+  {
+    "from": "Ryuichi Sakamoto",
+    "to": "Yellow Magic Orchestra",
+    "type": "member",
+    "note": "Sakamoto co-founded Yellow Magic Orchestra in 1978.",
+    "sourceName": "Red Bull Music Academy — Ryuichi Sakamoto and YMO",
+    "sourceUrl": "https://www.youtube.com/watch?v=Zc992Vn29UQ"
+  },
+  {
+    "from": "Yukihiro Takahashi",
+    "to": "Yellow Magic Orchestra",
+    "type": "member",
+    "note": "Takahashi co-founded Yellow Magic Orchestra with Hosono and Sakamoto.",
+    "sourceName": "Barbican — Japanese Innovators",
+    "sourceUrl": "https://www.barbican.org.uk/s/japaneseunderground/"
+  },
+  {
+    "from": "Haruomi Hosono",
+    "to": "Happy End",
+    "type": "member",
+    "note": "Hosono was a founding member of Happy End, an important Japanese-language rock group.",
+    "sourceName": "Nippon.com — Hosono Haruomi",
+    "sourceUrl": "https://www.nippon.com/en/japan-topics/c03712/"
+  },
+  {
+    "from": "Yukihiro Takahashi",
+    "to": "Sadistic Mika Band",
+    "type": "member",
+    "note": "Takahashi played with Sadistic Mika Band before co-founding YMO.",
+    "sourceName": "Barbican — Japanese Innovators",
+    "sourceUrl": "https://www.barbican.org.uk/s/japaneseunderground/"
+  },
+  {
+    "from": "Phew",
+    "to": "Aunt Sally",
+    "type": "member",
+    "note": "Phew emerged from the Osaka underground as the singer of Aunt Sally.",
+    "sourceName": "Barbican — Japanese Innovators",
+    "sourceUrl": "https://www.barbican.org.uk/s/japaneseunderground/"
+  },
+  {
+    "from": "Ryuichi Sakamoto",
+    "to": "Phew",
+    "type": "producer",
+    "note": "The Barbican history notes Sakamoto's production work with Phew in the Japanese new-wave period.",
+    "sourceName": "Barbican — Japanese Innovators",
+    "sourceUrl": "https://www.barbican.org.uk/s/japaneseunderground/"
+  },
+  {
+    "from": "Merzbow",
+    "to": "Boredoms",
+    "type": "scene",
+    "note": "Both projects are discussed within histories of Japan's experimental underground; this records shared scene context, not a claim of direct influence.",
+    "sourceName": "Barbican — Japanese Innovators",
+    "sourceUrl": "https://www.barbican.org.uk/s/japaneseunderground/"
+  },
+  {
+    "from": "Cornelius",
+    "to": "Flipper's Guitar",
+    "type": "member",
+    "note": "Keigo Oyamada was a member of Flipper's Guitar before beginning the Cornelius project.",
+    "sourceName": "AllMusic — Cornelius biography",
+    "sourceUrl": "https://www.allmusic.com/artist/cornelius-mn0000099449"
+  },
+  {
+    "from": "Haruomi Hosono",
+    "to": "Ryuichi Sakamoto",
+    "type": "collaborator",
+    "note": "The two musicians co-founded YMO and collaborated across its electronic-pop work.",
+    "sourceName": "Nippon.com — Hosono Haruomi",
+    "sourceUrl": "https://www.nippon.com/en/japan-topics/c03712/"
+  },
+  {
+    "from": "Haruomi Hosono",
+    "to": "Yukihiro Takahashi",
+    "type": "collaborator",
+    "note": "The two musicians co-founded YMO and worked together across its recordings and related projects.",
+    "sourceName": "Nippon.com — Hosono Haruomi",
+    "sourceUrl": "https://www.nippon.com/en/japan-topics/c03712/"
+  },
+  {
+    "from": "Ryuichi Sakamoto",
+    "to": "Yukihiro Takahashi",
+    "type": "collaborator",
+    "note": "The two musicians co-founded YMO with Haruomi Hosono.",
+    "sourceName": "Red Bull Music Academy — Ryuichi Sakamoto and YMO",
+    "sourceUrl": "https://www.youtube.com/watch?v=Zc992Vn29UQ"
+  },
+  {
+    "from": "U2",
+    "to": "Brian Eno",
+    "type": "collaborator",
+    "note": "U2’s official history identifies a long-running studio collaboration with Brian Eno, beginning in the period around The Unforgettable Fire.",
+    "sourceName": "U2 — The Band",
+    "sourceUrl": "https://www.u2.com/pages/band"
+  },
+  {
+    "from": "Red Hot Chili Peppers",
+    "to": "George Clinton",
+    "type": "producer",
+    "note": "George Clinton produced the group’s album Freaky Styley, a direct studio collaboration reflecting their funk foundations.",
+    "sourceName": "Rock & Roll Hall of Fame — Red Hot Chili Peppers",
+    "sourceUrl": "https://rockhall.com/inductees/red-hot-chili-peppers/"
+  },
+  {
+    "from": "Beyoncé",
+    "to": "JAY-Z",
+    "type": "collaborator",
+    "note": "Beyoncé and JAY-Z have collaborated on recordings and released the joint project Everything Is Love.",
+    "sourceName": "Sony Music UK — Beyoncé",
+    "sourceUrl": "https://www.sonymusic.co.uk/artist/beyonc%C3%A9/"
+  },
+  {
+    "from": "Taylor Swift",
+    "to": "Kendrick Lamar",
+    "type": "collaborator",
+    "note": "Kendrick Lamar appeared on the remix of Taylor Swift’s “Bad Blood.”",
+    "sourceName": "GRAMMY.com — Taylor Swift Album Guide",
+    "sourceUrl": "https://www.grammy.com/news/taylor-swift-albums-guide-eras-discography/"
+  },
+  {
+    "from": "Eminem",
+    "to": "Dr. Dre",
+    "type": "producer",
+    "note": "Dr. Dre produced and helped introduce Eminem’s major-label breakthrough, and remained a significant collaborator.",
+    "sourceName": "Rock & Roll Hall of Fame — Eminem",
+    "sourceUrl": "https://rockhall.com/inductees/eminem/"
+  },
+  {
+    "from": "Eminem",
+    "to": "Snoop Dogg",
+    "type": "collaborator",
+    "note": "Eminem and Snoop Dogg have collaborated on recordings and performances.",
+    "sourceName": "Rock & Roll Hall of Fame — Eminem",
+    "sourceUrl": "https://rockhall.com/inductees/eminem/"
+  },
+  {
+    "from": "Drake",
+    "to": "Lil Wayne",
+    "type": "collaborator",
+    "note": "Lil Wayne was an early mentor and collaborator in Drake’s career.",
+    "sourceName": "GRAMMY.com — Drake",
+    "sourceUrl": "https://www.grammy.com/artists/drake/12370"
+  },
+  {
+    "from": "Drake",
+    "to": "Future",
+    "type": "collaborator",
+    "note": "Drake and Future collaborated on the joint mixtape What a Time to Be Alive.",
+    "sourceName": "GRAMMY.com — Drake",
+    "sourceUrl": "https://www.grammy.com/artists/drake/12370"
+  },
+  {
+    "from": "Michael Jackson",
+    "to": "Quincy Jones",
+    "type": "producer",
+    "note": "Quincy Jones produced Off the Wall, Thriller and Bad, a defining creative partnership in Jackson’s solo career.",
+    "sourceName": "Rock & Roll Hall of Fame — Michael Jackson",
+    "sourceUrl": "https://rockhall.com/inductees/michael-jackson/"
+  },
+  {
+    "from": "Michael Jackson",
+    "to": "Paul McCartney",
+    "type": "collaborator",
+    "note": "Jackson and McCartney recorded the duets “The Girl Is Mine” and “Say Say Say.”",
+    "sourceName": "GRAMMY.com — Michael Jackson",
+    "sourceUrl": "https://www.grammy.com/artists/michael-jackson/12386"
+  },
+  {
+    "from": "Mariah Carey",
+    "to": "Jermaine Dupri",
+    "type": "producer",
+    "note": "Dupri became a major producer and collaborator during Carey’s later-1990s and 2000s R&B period.",
+    "sourceName": "GRAMMY.com — Mariah Carey",
+    "sourceUrl": "https://www.grammy.com/artists/mariah-carey/856"
+  },
+  {
+    "from": "Rihanna",
+    "to": "Jay-Z",
+    "type": "collaborator",
+    "note": "Jay-Z appeared on “Umbrella,” a major early breakthrough single in Rihanna’s international career.",
+    "sourceName": "GRAMMY.com — Rihanna",
+    "sourceUrl": "https://www.grammy.com/artists/rihanna/5943"
+  },
+  {
+    "from": "Jay-Z",
+    "to": "Kanye West",
+    "type": "collaborator",
+    "note": "West produced tracks for Jay-Z and the two artists released the collaborative album Watch the Throne.",
+    "sourceName": "GRAMMY.com — Jay-Z",
+    "sourceUrl": "https://www.grammy.com/artists/jay-z/9815"
+  },
+  {
+    "from": "Kanye West",
+    "to": "Jay-Z",
+    "type": "collaborator",
+    "note": "West and Jay-Z worked together across production and the collaborative album Watch the Throne.",
+    "sourceName": "GRAMMY.com — Kanye West",
+    "sourceUrl": "https://www.grammy.com/artists/kanye-west/6900"
+  },
+  {
+    "from": "Lady Gaga",
+    "to": "Beyoncé",
+    "type": "collaborator",
+    "note": "Beyoncé appeared on the remix of “Video Phone,” while Gaga appeared on “Telephone,” linking the two artists in a major pop collaboration.",
+    "sourceName": "GRAMMY.com — Lady Gaga",
+    "sourceUrl": "https://www.grammy.com/artists/lady-gaga/3611"
+  },
+  {
+    "from": "Justin Timberlake",
+    "to": "Timbaland",
+    "type": "producer",
+    "note": "Timbaland was a central producer on Justified and FutureSex/LoveSounds.",
+    "sourceName": "GRAMMY.com — Justin Timberlake",
+    "sourceUrl": "https://www.grammy.com/artists/justin-timberlake/10270"
+  },
+  {
+    "from": "Bruno Mars",
+    "to": "Anderson .Paak",
+    "type": "collaborator",
+    "note": "Mars and Anderson .Paak formed Silk Sonic and released An Evening with Silk Sonic.",
+    "sourceName": "GRAMMY.com — Bruno Mars",
+    "sourceUrl": "https://www.grammy.com/artists/bruno-mars/5082"
+  },
+  {
+    "from": "Billie Eilish",
+    "to": "Finneas",
+    "type": "collaborator",
+    "note": "Finneas is Eilish’s close songwriting and production collaborator across her early releases and albums.",
+    "sourceName": "GRAMMY.com — Billie Eilish",
+    "sourceUrl": "https://www.grammy.com/artists/billie-eilish/251741"
+  },
+  {
+    "from": "Adele",
+    "to": "Paul Epworth",
+    "type": "producer",
+    "note": "Paul Epworth produced and co-wrote material on Adele’s 21, including “Rolling in the Deep.”",
+    "sourceName": "GRAMMY.com — Adele",
+    "sourceUrl": "https://www.grammy.com/artists/adele/5903"
+  },
+  {
+    "from": "Britney Spears",
+    "to": "Max Martin",
+    "type": "producer",
+    "note": "Max Martin co-wrote and produced key early Britney Spears singles, helping define the sound of her late-1990s breakthrough.",
+    "sourceName": "AllMusic — Britney Spears",
+    "sourceUrl": "https://www.allmusic.com/artist/p320976"
+  },
+  {
+    "from": "Ariana Grande",
+    "to": "Max Martin",
+    "type": "producer",
+    "note": "Max Martin co-wrote and produced songs on Ariana Grande releases, contributing to her polished pop sound.",
+    "sourceName": "AllMusic — Ariana Grande",
+    "sourceUrl": "https://www.allmusic.com/artist/grande-mn0002264745"
+  },
+  {
+    "from": "Katy Perry",
+    "to": "Max Martin",
+    "type": "producer",
+    "note": "Max Martin co-wrote and produced multiple Katy Perry hits, including material from Teenage Dream and Prism.",
+    "sourceName": "GRAMMY.com — Katy Perry",
+    "sourceUrl": "https://www.grammy.com/artists/katy-perry/5726"
+  },
+  {
+    "from": "Justin Bieber",
+    "to": "Usher",
+    "type": "mentor",
+    "note": "Usher supported and mentored Justin Bieber early in his career, helping introduce him to the music industry.",
+    "sourceName": "EBSCO — Usher biography",
+    "sourceUrl": "https://www.ebsco.com/research-starters/biography/usher/"
+  },
+  {
+    "from": "Usher",
+    "to": "Alicia Keys",
+    "type": "collaborator",
+    "note": "Usher and Alicia Keys recorded the duet “My Boo,” a prominent collaboration from the Confessions era.",
+    "sourceName": "Biography.com — Usher",
+    "sourceUrl": "https://www.biography.com/musicians/usher"
+  },
+  {
+    "from": "Mary J. Blige",
+    "to": "Dr. Dre",
+    "type": "producer",
+    "note": "Dr. Dre produced material for Mary J. Blige, connecting her hip-hop-soul foundations with later contemporary production.",
+    "sourceName": "Rock & Roll Hall of Fame — Mary J. Blige",
+    "sourceUrl": "https://rockhall.com/inductees/mary-j-blige/"
+  },
+  {
+    "from": "Frank Ocean",
+    "to": "Jay-Z",
+    "type": "collaborator",
+    "note": "Frank Ocean appeared with Jay-Z and Kanye West on “No Church in the Wild.”",
+    "sourceName": "GRAMMY.com — Frank Ocean",
+    "sourceUrl": "https://www.grammy.com/artists/frank-ocean/15669/"
+  },
+  {
+    "from": "50 Cent",
+    "to": "Eminem",
+    "type": "collaborator",
+    "note": "Eminem signed 50 Cent to Shady Records and collaborated with him during the breakthrough period.",
+    "sourceName": "AllMusic — 50 Cent",
+    "sourceUrl": "https://www.allmusic.com/artist/50-cent-mn0000919805"
+  },
+  {
+    "from": "Travis Scott",
+    "to": "Kanye West",
+    "type": "collaborator",
+    "note": "Travis Scott’s early career included work and affiliation with Kanye West’s GOOD Music, a documented professional connection.",
+    "sourceName": "AllMusic — Travis Scott",
+    "sourceUrl": "https://www.allmusic.com/artist/travis-scott-mn0002998422"
+  },
+  {
+    "from": "Ed Sheeran",
+    "to": "Taylor Swift",
+    "type": "collaborator",
+    "note": "Ed Sheeran and Taylor Swift collaborated on recordings and toured together, forming a prominent pop songwriting partnership.",
+    "sourceName": "Biography.com — Ed Sheeran",
+    "sourceUrl": "https://www.biography.com/musicians/ed-sheeran"
+  },
+  {
+    "from": "Foo Fighters",
+    "to": "Nirvana",
+    "type": "member-transition",
+    "note": "Dave Grohl moved from drummer in Nirvana to founder and frontman of Foo Fighters; this is a personnel transition, not a claim that the bands share the same sound.",
+    "sourceName": "Rock & Roll Hall of Fame — Foo Fighters",
+    "sourceUrl": "https://rockhall.com/inductees/foo-fighters/"
+  },
+  {
+    "from": "The Weeknd",
+    "to": "Daft Punk",
+    "type": "collaboration",
+    "note": "Daft Punk collaborated with The Weeknd on “Starboy” and “I Feel It Coming,” bringing their electronic production into his pop-R&B sound.",
+    "sourceName": "GRAMMY.com — The Weeknd",
+    "sourceUrl": "https://www.grammy.com/artists/the-weeknd/24884/"
+  },
+  {
+    "from": "Kendrick Lamar",
+    "to": "SZA",
+    "type": "collaboration",
+    "note": "The artists collaborated on “All the Stars” and later shared prominent credits on “luther.”",
+    "sourceName": "GRAMMY.com — Kendrick Lamar",
+    "sourceUrl": "https://www.grammy.com/artists/kendrick-lamar/"
+  },
+  {
+    "from": "Nicki Minaj",
+    "to": "Drake",
+    "type": "collaboration",
+    "note": "The two artists have collaborated on multiple recordings, including “Moment 4 Life” and “Make Me Proud.”",
+    "sourceName": "GRAMMY.com — Nicki Minaj",
+    "sourceUrl": "https://www.grammy.com/artists/nicki-minaj/"
+  },
+  {
+    "from": "Post Malone",
+    "to": "21 Savage",
+    "type": "collaboration",
+    "note": "The artists collaborated on “rockstar,” a major single from Beerbongs & Bentleys.",
+    "sourceName": "GRAMMY.com — Post Malone",
+    "sourceUrl": "https://www.grammy.com/artists/post-malone/"
+  },
+  {
+    "from": "Miley Cyrus",
+    "to": "Dolly Parton",
+    "type": "collaboration",
+    "note": "Cyrus and Parton have performed and recorded together; Parton has also been a recurring musical influence and collaborator in Cyrus’s career.",
+    "sourceName": "GRAMMY.com — Miley Cyrus",
+    "sourceUrl": "https://www.grammy.com/artists/miley-cyrus/"
+  },
+  {
+    "from": "Harry Styles",
+    "to": "One Direction",
+    "type": "member",
+    "note": "Styles became internationally known as a member of One Direction before beginning his solo recording career.",
+    "sourceName": "GRAMMY.com — Harry Styles",
+    "sourceUrl": "https://www.grammy.com/artists/harry-styles/"
+  },
+  {
+    "from": "Olivia Rodrigo",
+    "to": "Dan Nigro",
+    "type": "producer",
+    "note": "Dan Nigro is a key producer and co-writer on SOUR and GUTS.",
+    "sourceName": "GRAMMY.com — Olivia Rodrigo",
+    "sourceUrl": "https://www.grammy.com/artists/olivia-rodrigo/"
+  },
+  {
+    "from": "Lana Del Rey",
+    "to": "The Weeknd",
+    "type": "collaboration",
+    "note": "The artists collaborated on “Lust for Life,” connecting Del Rey’s cinematic pop with The Weeknd’s alternative R&B approach.",
+    "sourceName": "AllMusic — The Weeknd",
+    "sourceUrl": "https://www.allmusic.com/artist/the-weeknd-mn0002674162/biography"
+  },
+  {
+    "from": "Linkin Park",
+    "to": "Jay-Z",
+    "type": "collaboration",
+    "note": "The artists joined forces on the Collision Course mash-up EP, including the Grammy-winning “Numb/Encore.”",
+    "sourceName": "Recording Academy — Linkin Park",
+    "sourceUrl": "https://www.grammy.com/artists/linkin-park/4003/"
+  },
+  {
+    "from": "Gorillaz",
+    "to": "De La Soul",
+    "type": "collaboration",
+    "note": "De La Soul are featured on “Feel Good Inc.”, one of Gorillaz’s defining early singles.",
+    "sourceName": "Recording Academy — Gorillaz",
+    "sourceUrl": "https://www.grammy.com/artists/gorillaz/10597/"
+  },
+  {
+    "from": "Gorillaz",
+    "to": "Elton John",
+    "type": "collaboration",
+    "note": "Elton John appears as a guest collaborator on the Gorillaz album Song Machine, Season One: Strange Timez.",
+    "sourceName": "Gorillaz — official artist biography",
+    "sourceUrl": "https://www.nastylittleman.com/wp-content/uploads/2023/01/Gorillaz_Bio_2023.docx.pdf"
+  },
+  {
+    "from": "Paramore",
+    "to": "Taylor Swift",
+    "type": "collaboration",
+    "note": "Hayley Williams is featured on “Castles Crumbling” from Taylor Swift’s Speak Now (Taylor’s Version).",
+    "sourceName": "Recording Academy — Paramore",
+    "sourceUrl": "https://www.grammy.com/artists/paramore/7833/"
+  },
+  {
+    "from": "Imagine Dragons",
+    "to": "Kendrick Lamar",
+    "type": "collaboration",
+    "note": "The artists performed a combined version of “Radioactive” and “m.A.A.d city” at the 2014 Grammy Awards.",
+    "sourceName": "Recording Academy — Imagine Dragons",
+    "sourceUrl": "https://www.grammy.com/artists/imagine-dragons/18215/"
+  },
+  {
+    "from": "Linkin Park",
+    "to": "Paul McCartney",
+    "type": "collaboration",
+    "note": "Linkin Park performed “Yesterday” with Paul McCartney and Jay-Z at the 2006 Grammy Awards.",
+    "sourceName": "Recording Academy — Linkin Park",
+    "sourceUrl": "https://www.grammy.com/artists/linkin-park/4003/"
+  }
+]

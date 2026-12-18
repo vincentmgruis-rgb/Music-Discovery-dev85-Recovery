@@ -1,0 +1,11 @@
+const fs=require('fs'),assert=require('assert');
+const main=fs.readFileSync('app/main.js','utf8');
+const template=fs.readFileSync('app/main.template.js','utf8');
+const html=fs.readFileSync('app/index.template.html','utf8');
+assert(main.includes('function renderPathways(selected)'),'pathway list/detail renderer exists');
+assert(main.includes('Explore pathway →')&&main.includes('#/pathways/'),'pathway cards link to dedicated detail pages');
+assert(main.includes('function canonContextHtml(r)'),'canon context section exists');
+assert(main.includes('Canon guide')&&main.includes('canonContextHtml(r)+albumConnectionsHtml(r)'),'canon guide is included in album profiles');
+assert(template.includes('renderPathways(location.hash'),'pathway progress keeps current pathway open');
+assert(html.includes('.pathway-grid')&&html.includes('pathway-card'),'responsive pathway card styling exists');
+console.log('dev.17 pathway navigation and canon-guide checks passed.');

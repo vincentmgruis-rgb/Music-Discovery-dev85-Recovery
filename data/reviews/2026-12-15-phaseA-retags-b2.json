@@ -1,0 +1,47 @@
+[
+ {
+  "key": "Maxwell's Urban Hang Suite|Maxwell",
+  "styles": "neo qs",
+  "conf": "high",
+  "why": "A slow, sensual late-night concept album; quiet storm in the Smokey Robinson tradition.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ },
+ {
+  "key": "Desire, I Want to Turn Into You|Caroline Polachek",
+  "styles": "artpop altpop",
+  "conf": "high",
+  "why": "Art-pop made outside the mainstream mould: alt-pop as the style defines it.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ },
+ {
+  "key": "Elastica|Elastica",
+  "styles": "post britpop",
+  "conf": "high",
+  "why": "A defining mid-'90s Britpop debut.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ },
+ {
+  "key": "Here Are the Sonics|The Sonics",
+  "styles": "garage proto",
+  "conf": "high",
+  "why": "Mid-'60s garage rock widely cited as proto-punk.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ },
+ {
+  "key": "Silent Alarm|Bloc Party",
+  "styles": "revive post modernrock dpunk",
+  "conf": "medium",
+  "why": "Angular post-punk revival built on dance rhythms; dance-punk.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-15",
+  "ver": "1.4.0"
+ }
+]

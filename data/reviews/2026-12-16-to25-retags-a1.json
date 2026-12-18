@@ -1,0 +1,29 @@
+[
+ {
+  "key": "Mother Earth's Plantasia|Mort Garson",
+  "styles": "modular newage",
+  "conf": "medium",
+  "why": "Fits New Age; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "The Blue Notebooks|Max Richter",
+  "styles": "minim contemp neoclass",
+  "conf": "high",
+  "why": "Fits Neo-Classical & Piano Ambient; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ },
+ {
+  "key": "Heaven or Las Vegas|Cocteau Twins",
+  "styles": "dream ambpop",
+  "conf": "high",
+  "why": "Fits Ambient Pop; already in the collection, so it gets the style tag instead of a second entry.",
+  "status": "ai-reviewed",
+  "rev": "2026-12-16",
+  "ver": "1.5.0"
+ }
+]
