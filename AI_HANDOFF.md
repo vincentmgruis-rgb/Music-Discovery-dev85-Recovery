@@ -1,108 +1,126 @@
-\## Current release: 1.6.1-dev.85
+## \## Current release: 1.6.1-dev.85
 
+## 
 
+## \### Working baseline
 
-\### Working baseline
+## \- Active development repository: `Music-Discovery-dev85-Recovery`, branch `main`.
 
-\- Active development repository: `Music-Discovery-dev85-Recovery`, branch `main`.
+## \- Preserve dev.71 and v1.5.0 as historical references. Do not overwrite them.
 
-\- Preserve dev.71 and v1.5.0 as historical references. Do not overwrite them.
+## 
 
+## \### Verified dataset totals
 
+## \- Artist profiles: 231
 
-\### Verified dataset totals
+## \- Typed artist relationships: 345
 
-\- Artist profiles: \*\*231\*\*
+## \- Album histories: 396
 
-\- Typed artist relationships: \*\*345\*\*
+## \- Researched styles: 230
 
-\- Album histories: \*\*396\*\*
+## 
 
-\- Researched styles: \*\*230\*\*
+## \### dev.85 artist additions
 
+## \- Arctic Monkeys
 
+## \- blink-182
 
-\### dev.85 artist additions
+## \- My Chemical Romance
 
-\- Arctic Monkeys
+## \- Fall Out Boy
 
-\- blink-182
+## \- Nine Inch Nails
 
-\- My Chemical Romance
+## \- Deftones
 
-\- Fall Out Boy
+## \- Avicii
 
-\- Nine Inch Nails
+## 
 
-\- Deftones
+## Foo Fighters already existed and must not be duplicated.
 
-\- Avicii
+## 
 
+## \### Key project files
 
+## \- `README.md`
 
-Foo Fighters already existed and must not be duplicated.
+## \- `CHANGELOG.md`
 
+## \- `TEST\_REPORT\_v1.6.1-dev.85.md`
 
+## \- `MANUAL\_TEST\_CHECKLIST\_v1.6.1-dev.85.md`
 
-\### Key project files
+## \- `package.json` and `package-lock.json`
 
-\- `README.md`
+## \- `Music-Discovery-v1.6.1-dev.85-offline.html`
 
-\- `CHANGELOG.md`
+## \- `data/artist\_profiles.json`
 
-\- `TEST\_REPORT\_v1.6.1-dev.85.md`
+## \- `data/artist\_relationships.json`
 
-\- `MANUAL\_TEST\_CHECKLIST\_v1.6.1-dev.85.md`
+## \- `data/album\_history.json`
 
-\- `package.json` and `package-lock.json`
+## \- `data/style\_research.json`
 
-\- `Music-Discovery-v1.6.1-dev.85-offline.html`
+## \- `data/artist\_expansion\_batches/2026-12-18-dev85-mainstream-batch.json`
 
-\- `data/artist\_profiles.json`
+## \- `tests/check\_dev85.js`
 
-\- `data/artist\_relationships.json`
+## 
 
-\- `data/album\_history.json`
+## \### Build and test status
 
-\- `data/style\_research.json`
+## \- `npm run build` is recorded as passing in the existing test report.
 
-\- `data/artist\_expansion\_batches/2026-12-18-dev85-mainstream-batch.json`
+## \- The complete automated test suite still needs a clean verification.
 
-\- `tests/check\_dev85.js`
+## \- Run `npm ci` from the repository root, then `npm test`.
 
+## \- `jsdom` is declared in `package.json` and `package-lock.json`; a previous missing-module error indicates dependencies were not installed in that environment.
 
+## \- Browser manual QA and independent verification of external source URLs remain outstanding.
 
-\### Build and test status
+## 
 
-\- `npm run build` is recorded as passing in the existing test report.
+## \### Recovery and reconciliation
 
-\- The complete automated test suite still needs a clean verification.
+## \- The recovery repository is the active working source of truth.
 
-\- Run `npm ci` from the repository root, then `npm test`.
+## \- Comparison with dev.71 found 298 exact Git blob objects preserved, although some files were reorganized.
 
-\- `jsdom` is declared in `package.json` and `package-lock.json`; a previous missing-module error indicates dependencies were not installed in that environment.
+## \- The canonical datasets and current README, CHANGELOG, and test report agree on the totals above.
 
-\- Browser manual QA and independent verification of external source URLs remain outstanding.
+## \- Continue checking dev.71 and v1.5.0 for unique material. Do not assume a file is missing merely because its path changed.
 
+## 
 
+## \### Remaining release work
 
-\### Recovery and reconciliation
+## 1\. Complete the comparison against dev.71 and v1.5.0.
 
-\- The recovery repository is the active working source of truth.
+## 2\. Install dependencies and run the complete automated test suite.
 
-\- Comparison with dev.71 found 298 exact Git blob objects preserved, although some files were reorganized.
+## 3\. Complete browser manual QA and verify external source URLs.
 
-\- The canonical datasets and current README, CHANGELOG, and test report agree on the totals above.
+## 4\. Generate and verify a complete source-code ZIP.
 
-\- Continue checking dev.71 and v1.5.0 for unique material. Do not assume a file is missing merely because its path changed.
+## 5\. Verify the offline application build.
 
+## 6\. Update release documentation for any changes.
 
+## 
 
-\### Remaining release work
+## \### Development direction
 
-1\. Complete the comparison against dev.71 and v1.5.0.
+## Continue from dev.85 rather than rebuilding from scratch. Keep the mainstream-first expansion approach, with African and Latin American expansion planned for a later phase.
 
-2
+## 
+
+## Every future numbered release must include a complete source ZIP, runnable application build, README, CHANGELOG, and AI-transfer documentation. Preserve all prior numbered releases.
 
 ## Current release: 1.6.1-dev.76
 
